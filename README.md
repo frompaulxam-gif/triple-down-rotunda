@@ -4,7 +4,7 @@ White portfolio concept with a rotating 3D project gallery and ten case studies.
 
 ## Versions
 
-- **V2 — current selected version:** `dist/v2/`. Brand logos trigger matching card arrivals. The circle builds to medium size, expands through an accelerating spin to 110%, then settles to its normal size.
+- **V2 — current selected version:** `dist/v2/`. Brand logos trigger matching card arrivals, with extra acceleration as the circle reaches 85% full. The circle builds to medium size, expands through an accelerating spin to 110%, then settles to its normal size while smoothly decelerating into continuous slow rotation.
 - **V1 — preserved version:** `dist/`. The original intro and gallery remain unchanged.
 
 Both versions share images, fonts and styles from `dist/`.

@@ -225,3 +225,20 @@ test('a rejected final acknowledgement returns the same attempt reference used i
   const mime=mock.writes.find(value=>value.startsWith('From:'));
   assert.ok(mime.includes(`Message-ID: <${expected}@morecro.com>`));
 });
+
+test('lost final SMTP acknowledgement after DATA retains the client-known reference without success', async () => {
+  const mock=smtpMock({finalReply:''});const worker=(await loadWorker(mock,true)).default;
+  const bindings=env();const body=await freshEnquiry(worker,bindings,{test:true});const expected=body.nonce.split('.')[1];
+  const result=await worker.fetch(request('/enquiry',{body}),bindings);const json=await result.json();
+  assert.equal(result.status,502);assert.equal(json.ok,false);assert.equal(json.id,expected);
+  assert.ok(mock.writes.some(v=>v.startsWith('From:')&&v.includes(`Message-ID: <${expected}@morecro.com>`)));
+  assert.equal(mock.closeCount,1);
+});
+
+test('successful response and SMTP Message-ID use the signed nonce attempt reference', async () => {
+  const mock=smtpMock();const worker=(await loadWorker(mock)).default;const bindings=env();
+  const body=await freshEnquiry(worker,bindings);const expected=body.nonce.split('.')[1];
+  const result=await worker.fetch(request('/enquiry',{body}),bindings);const json=await result.json();
+  assert.equal(result.status,200);assert.equal(json.id,expected);
+  assert.ok(mock.writes.some(v=>v.startsWith('From:')&&v.includes(`Message-ID: <${expected}@morecro.com>`)));
+});

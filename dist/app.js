@@ -131,9 +131,10 @@
   function draw(t){
     raf=0;
     const dt=lastTime?Math.min((t-lastTime)/16.667,3):1;lastTime=t;
-    let spread=1,spin=0;
+    let spread=1,spin=0,introElapsed=Infinity;
     if(intro){
       const elapsed=t-startTime,p=Math.min(elapsed/introDuration,1);
+      introElapsed=elapsed;
       const motion=introMotion(elapsed);
       // The reel and ring share one clock. The ring waits, then turns three times faster.
       spread=.72+.28*Math.min(motion.distance/4,1);
@@ -156,11 +157,15 @@
     cards.forEach((el,i)=>{
       const theta=(i*step+angle+spin)*Math.PI/180;
       const cos=Math.cos(theta),sin=Math.sin(theta),r=radius*spread;
-      const x=sin*r,y=cos*r*.165,z=cos*r*.986;
-      el.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotateY(${i*step+angle+spin}deg) rotateX(-9.5deg)`;
+      const order=i===0?0:i<=slots/2?i*2-1:(slots-i)*2;
+      const entrance=Math.max(0,Math.min((introElapsed-110-order*32)/300,1));
+      const arrived=1-Math.pow(1-entrance,3);
+      const x=sin*r*(.92+.08*arrived),y=cos*r*.165+(1-arrived)*74,z=cos*r*.986-(1-arrived)*100;
+      el.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotateY(${i*step+angle+spin}deg) rotateX(-9.5deg) scale(${.82+.18*arrived})`;
+      el.style.opacity=String(Math.min(1,entrance*3));
       el.querySelector('.wash').style.opacity=String(Math.max(0,(-cos+.15)*.65));
       // The back half remains visible, with the front faces taking pointer priority.
-      el.style.pointerEvents=cos>-.2?'auto':'none';
+      el.style.pointerEvents=cos>-.2&&entrance>.85?'auto':'none';
     });
     status();
     if(!reduced.matches || intro || Math.abs(target-angle)>.005)wake();

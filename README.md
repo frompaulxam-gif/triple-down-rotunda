@@ -23,6 +23,10 @@ Serve the whole `dist/` directory so V2 can load its shared assets. Scroll, drag
 
 ## Preview
 
-The [private V2 preview](https://triple-down-rotunda.lusheel4097.chatgpt.site/v2/) is hosted separately through Sites and requires the owner's sign-in. This repository upload does not change the existing business website at `tripledown.group`.
+Share the [live V2 preview](https://frompaulxam-gif.github.io/triple-down-rotunda-preview/v2/) with coworkers. It opens without a sign-in. The [preserved V1 preview](https://frompaulxam-gif.github.io/triple-down-rotunda-preview/) is also available.
+
+This source repository stays private. The public `triple-down-rotunda-preview` repository contains only the contents of `dist/` and an empty `.nojekyll` file. GitHub Pages publishes its `main` branch from the repository root. The local `preview` remote and `public-preview` branch track that publication; future preview updates should export `dist/` rather than pushing this source branch there.
+
+The older private Sites preview is separate. The existing business website at `tripledown.group` is unchanged.
 
 Font licence files are included in `dist/assets/`. Project imagery and client marks belong to their respective owners.

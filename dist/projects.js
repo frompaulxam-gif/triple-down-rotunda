@@ -156,7 +156,8 @@ window.PROJECTS = [
       "assets/audrey-detail-2.webp"
     ],
     "source": "https://tripledown.group/audrey",
-    "logo": "assets/logo-audrey.png"
+    "logo": "assets/logo-audrey.png",
+    "cardLogo": "assets/logo-audrey-wordmark.png"
   },
   {
     "slug": "sophy",

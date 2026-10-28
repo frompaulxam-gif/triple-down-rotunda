@@ -9,36 +9,84 @@
   let angle = 0, target = 0, selected = 0, radius = 410, cardW = 190, cardH = 250;
   let raf = 0, lastTime = 0, startTime = performance.now(), intro = !reduced.matches;
   let drag = null, dragged = false, snapTimer = 0, returnFocus = null, currentProject = 0;
-  let lastInteract=performance.now()+2100, keyboardMode=false, lockupAnimations=[];
+  let lastInteract=performance.now()+4400, keyboardMode=false, lockupAnimations=[], introTimer=0;
   const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const mod = (n,m) => ((n%m)+m)%m;
   const logo = (p,cls='brand-logo') => p.logo ? `<img class="client-logo ${cls}" data-brand="${p.slug}" src="${p.logo}" alt="${escape(p.title)}">` : `<span class="plain-wordmark">${escape(p.title)}</span>`;
+  const cardLogo=p=>logo(p.cardLogo?{...p,logo:p.cardLogo}:p);
+  const introDuration=4400;
+  const reel=$('#logo-reel'),cross=$('.intro-cross');
+  let reelSlot=100;
   function finishLockup(){document.body.classList.remove('in-intro');$('#intro-lockup').hidden=true;}
+  function cancelIntro(){clearTimeout(introTimer);lockupAnimations.forEach(a=>a.cancel());finishLockup();}
+  function updateBrandReel(elapsed){
+    const p=Math.max(0,Math.min((elapsed-1120)/2100,1));
+    // Smootherstep gives the reel a still start, rising speed, and a gradual stop.
+    const travel=p*p*p*(p*(p*6-15)+10);
+    const speed=16*p*p*(1-p)*(1-p);
+    reel.style.transform=`translateY(${-travel*(count*3-1)*reelSlot}px)`;
+    reel.style.filter=`blur(${(speed*3.2).toFixed(2)}px)`;
+    cross.style.filter=`blur(${(speed*.8).toFixed(2)}px)`;
+  }
   function brandIntro(){
     if(reduced.matches){finishLockup();return;}
     document.body.classList.add('in-intro');
-    const mobile=innerWidth<701, slot=mobile?80:100;
-    $('#logo-reel').innerHTML=projects.map(p=>`<div class="intro-logo">${logo(p,'')}</div>`).join('');
-    const frames=[];
-    projects.forEach((p,i)=>{const base=i/projects.length;frames.push({transform:`translateY(${-i*slot}px)`,offset:base});frames.push({transform:`translateY(${-i*slot}px)`,offset:Math.min(base+.032,1)});});
-    frames.push({transform:`translateY(${-(projects.length-1)*slot}px)`,offset:1});
-    lockupAnimations.push($('#logo-reel').animate(frames,{duration:1250,fill:'forwards',easing:'linear'}));
+    const mobile=innerWidth<701,at=ms=>ms/introDuration;
+    reelSlot=mobile?80:100;
+    const brands=Array.from({length:3},()=>projects).flat();
+    reel.innerHTML=brands.map(p=>`<div class="intro-logo">${logo(p,'')}</div>`).join('');
+    reel.dataset.cycles='3';updateBrandReel(0);
     const header=$('.header .wordmark img').getBoundingClientRect(),fly=$('.intro-tdg');
     Object.assign(fly.style,{left:header.x+'px',top:header.y+'px',width:header.width+'px',height:header.height+'px'});
-    const scale=mobile?2:2.7,dx=innerWidth*.5-(mobile?145:230)-header.x,dy=innerHeight*.27-header.y;
-    const transform=`translate(${dx}px,${dy}px) scale(${scale})`;
-    lockupAnimations.push(fly.animate([{transform,offset:0},{transform,offset:.6},{transform:'translate(0,0) scale(1)',offset:1}],{duration:2000,fill:'forwards',easing:'cubic-bezier(.7,0,.2,1)'}));
-    for(const el of [$('.logo-window'),$('.intro-cross')])lockupAnimations.push(el.animate([{opacity:1,offset:0},{opacity:1,offset:.68},{opacity:0,offset:1}],{duration:1600,fill:'forwards'}));
-    setTimeout(finishLockup,2050);
+    const scale=mobile?2:2.7,rowY=innerHeight*.29;
+    const centreX=innerWidth*.5-header.width*scale*.5-header.x;
+    const centreY=rowY-header.height*scale*.5-header.y;
+    const leftX=centreX-(mobile?80:130);
+    const centred=`translate(${centreX}px,${centreY}px) scale(${scale})`;
+    const left=`translate(${leftX}px,${centreY}px) scale(${scale})`;
+    lockupAnimations.push(fly.animate([
+      {transform:`translate(${centreX}px,${centreY+8}px) scale(${scale*.9})`,opacity:0,filter:'invert(1) blur(7px)',offset:0,easing:'ease-out'},
+      {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(250)},
+      {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(380),easing:'cubic-bezier(.22,1,.36,1)'},
+      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(760)},
+      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(3750),easing:'cubic-bezier(.22,1,.36,1)'},
+      {transform:'translate(0,0) scale(1)',opacity:1,filter:'invert(1) blur(0px)',offset:1}
+    ],{duration:introDuration,fill:'both',easing:'linear'}));
+    lockupAnimations.push(cross.animate([
+      {opacity:0,transform:'translateX(-8px)',offset:0},
+      {opacity:0,transform:'translateX(-8px)',offset:at(720),easing:'ease-out'},
+      {opacity:1,transform:'translateX(0)',offset:at(860)},
+      {opacity:1,transform:'translateX(0)',offset:at(3350),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-5px)',offset:at(3580)},
+      {opacity:0,offset:1}
+    ],{duration:introDuration,fill:'both',easing:'linear'}));
+    lockupAnimations.push($('.logo-window').animate([
+      {opacity:0,offset:0},{opacity:0,offset:at(800),easing:'ease-out'},{opacity:1,offset:at(860)},
+      {opacity:1,transform:'translateY(0)',filter:'blur(0px)',offset:at(3350),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-9px)',filter:'blur(3px)',offset:at(3580)},
+      {opacity:0,offset:1}
+    ],{duration:introDuration,fill:'both',easing:'linear'}));
+    const textTarget=$('.header .logo-type').getBoundingClientRect(),name=$('.intro-name');
+    Object.assign(name.style,{left:textTarget.x+'px',top:textTarget.y+'px'});
+    const textX=innerWidth*.5+(mobile?17:12)-textTarget.x,textY=rowY-textTarget.height*scale*.5-textTarget.y;
+    const textPose=`translate(${textX}px,${textY}px) scale(${scale})`;
+    lockupAnimations.push(name.animate([
+      {opacity:0,transform:textPose,filter:'blur(4px)',offset:0},
+      {opacity:0,transform:`translate(${textX}px,${textY+8}px) scale(${scale})`,filter:'blur(4px)',offset:at(3400),easing:'ease-out'},
+      {opacity:1,transform:textPose,filter:'blur(0px)',offset:at(3660)},
+      {opacity:1,transform:textPose,offset:at(3750),easing:'cubic-bezier(.22,1,.36,1)'},
+      {opacity:1,transform:'translate(0,0) scale(1)',offset:1}
+    ],{duration:introDuration,fill:'both',easing:'linear'}));
+    introTimer=setTimeout(finishLockup,introDuration);
   }
   const cards = [...projects,...projects].map((p,i) => {
     const projectIndex=i%count; const photo=i<count?p.cover:p.images[0];
     const el = document.createElement('button');
     el.className = 'project-card'; el.dataset.project = p.slug;
     el.setAttribute('aria-label', `Open ${p.title} case study`);
-    el.innerHTML = `<img src="${photo}" alt="${escape(p.title)} project" draggable="false" fetchpriority="${i<3?'high':'auto'}"><span class="wash"></span><span class="card-caption"><span class="kind">${escape(p.category)}</span><span class="name">${logo(p)}</span></span>`;
+    el.innerHTML = `<img class="card-photo" src="${photo}" alt="${escape(p.title)} project" draggable="false" fetchpriority="${i<3?'high':'auto'}"><span class="wash"></span><span class="card-caption"><span class="name">${cardLogo(p)}</span></span>`;
     el.addEventListener('click', () => {if (!dragged) openProject(projectIndex, el);});
-    el.addEventListener('focus',()=>{ if (!drag && document.activeElement===el){intro=false;target=-i*step+Math.round((angle+i*step)/360)*360;wake();} });
+    el.addEventListener('focus',()=>{ if (!drag && document.activeElement===el){stopIntro();target=-i*step+Math.round((angle+i*step)/360)*360;wake();} });
     ring.append(el); return el;
   });
   $('#project-list').innerHTML = projects.map((p,i)=>`<button class="project-row" data-index="${i}"><img src="${p.cover}" alt="" loading="lazy"><strong class="index-title">${logo(p,'row-logo')}</strong><span class="row-kind">${escape(p.category)}</span><span class="row-arrow" aria-hidden="true">→</span></button>`).join('');
@@ -67,9 +115,12 @@
     const dt=lastTime?Math.min((t-lastTime)/16.667,3):1;lastTime=t;
     let spread=1,spin=0;
     if(intro){
-      const p=Math.min((t-startTime)/2100,1);
+      const elapsed=t-startTime,p=Math.min(elapsed/introDuration,1);
       const ease=1-Math.pow(1-p,4);
-      spread=.25+.75*ease;spin=1550*Math.pow(1-p,3);
+      spread=.25+.75*ease;
+      const cruiseEnd=3220,deceleration=introDuration-cruiseEnd,speed=.85;
+      spin=elapsed<cruiseEnd ? (cruiseEnd-elapsed)*speed+speed*deceleration/3 : speed*deceleration/3*Math.pow(1-Math.min((elapsed-cruiseEnd)/deceleration,1),3);
+      updateBrandReel(elapsed);
       if(p===1){intro=false;finishLockup();}
     }
     const idle=!intro&&!drag&&!dialog.open&&!about.open&&index.hidden&&!reduced.matches&&performance.now()-lastInteract>1800&&!(keyboardMode&&stage.contains(document.activeElement));
@@ -89,7 +140,7 @@
     if(!reduced.matches || intro || Math.abs(target-angle)>.005)wake();
   }
   function wake(){if(!raf)raf=requestAnimationFrame(draw);}
-  function stopIntro(){lastInteract=performance.now();if(intro){intro=false;angle=target;lockupAnimations.forEach(a=>a.cancel());finishLockup();}}
+  function stopIntro(){lastInteract=performance.now();if(intro){intro=false;angle=target;cancelIntro();}}
   function move(d){stopIntro();target=Math.round(target/step)*step+d*step;wake();}
   function snap(){target=Math.round(target/step)*step;wake();}
   stage.addEventListener('wheel',e=>{
@@ -153,8 +204,8 @@
   dialog.addEventListener('close',()=>{history.replaceState(null,'',location.pathname+location.search);target=-currentProject*step+Math.round((angle+currentProject*step)/360)*360;wake();returnFocus?.focus({preventScroll:true});});
   $('#about-button').onclick=()=>about.showModal();$('.close-about').onclick=()=>about.close();
   about.addEventListener('click',e=>{if(e.target===about){const r=about.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right)about.close();}});
-  reduced.addEventListener('change',()=>{if(reduced.matches){intro=false;angle=target;}wake();});
+  reduced.addEventListener('change',()=>{if(reduced.matches){intro=false;angle=target;cancelIntro();}wake();});
   window.addEventListener('resize',size);brandIntro();size();status();
   const hash=location.hash.slice(1),hashIndex=projects.findIndex(x=>x.slug===hash);
-  if(hashIndex>=0){intro=false;finishLockup();target=angle=-hashIndex*step;openProject(hashIndex);}
+  if(hashIndex>=0){intro=false;cancelIntro();target=angle=-hashIndex*step;openProject(hashIndex);}
 })();

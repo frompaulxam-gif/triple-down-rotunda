@@ -6,40 +6,44 @@
   const dialog = $('#project-dialog'), about = $('#about-dialog'), index = $('#work-index');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const count = projects.length, slots = count * 2, step = 360 / slots;
+  const introPasses=3,introSteps=count*introPasses;
+  const introStart=900,initialSpeed=4,buildSpeed=6,peakSpeed=22;
+  const buildSeconds=slots*2/(initialSpeed+buildSpeed),rushSeconds=.5;
+  const rushDistance=(buildSpeed+peakSpeed)*rushSeconds/2;
+  const brakeSeconds=(introSteps-slots-rushDistance)*2/peakSpeed;
+  const motionEnd=introStart+(buildSeconds+rushSeconds+brakeSeconds)*1000;
+  const introDuration=motionEnd+1050;
   let angle = 0, target = 0, selected = 0, radius = 410, cardW = 190, cardH = 250;
   let raf = 0, lastTime = 0, startTime = performance.now(), intro = !reduced.matches;
   let drag = null, dragged = false, snapTimer = 0, returnFocus = null, currentProject = 0;
-  let lastInteract=performance.now()+4500, keyboardMode=false, lockupAnimations=[], introTimer=0, lastVisualRotation=null;
+  let lastInteract=performance.now()+introDuration, keyboardMode=false, lockupAnimations=[], introTimer=0, lastVisualRotation=null;
   const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const mod = (n,m) => ((n%m)+m)%m;
   const logo = (p,cls='brand-logo') => p.logo ? `<img class="client-logo ${cls}" data-brand="${p.slug}" src="${p.logo}" alt="${escape(p.title)}">` : `<span class="plain-wordmark">${escape(p.title)}</span>`;
   const cardLogo=p=>logo(p.cardLogo?{...p,logo:p.cardLogo}:p);
-  const introDuration=4500;
-  const introPasses=3,introSteps=count*introPasses;
   const reel=$('#logo-reel'),cross=$('.intro-cross'),photoBlurNode=$('#card-directional-blur');
   let lastBlurValue='',lastBlurEnabled=null;
   let reelSlot=100;
   function finishLockup(){document.body.classList.remove('in-intro');$('#intro-lockup').hidden=true;}
   function cancelIntro(){clearTimeout(introTimer);lockupAnimations.forEach(a=>a.cancel());finishLockup();}
   function introMotion(elapsed){
-    const t=(elapsed-900)/1000;
-    const initial=2.5,peak=18,read=0,ramp=2,cruise=.1,brake=.45;
-    const rawDistance=initial*read+(initial+peak)*ramp/2+peak*cruise+peak*brake/2;
-    const scale=introSteps/rawDistance;
+    const t=(elapsed-introStart)/1000;
     let distance=0,speed=0;
-    if(t>0&&t<=read){distance=initial*t;speed=initial;}
-    else if(t>read&&t<=read+ramp){
-      const q=(t-read)/ramp;
-      distance=initial*read+ramp*(initial*q+(peak-initial)*(q*q*q-.5*q*q*q*q));
-      speed=initial+(peak-initial)*q*q*(3-2*q);
-    }else if(t>read+ramp&&t<=read+ramp+cruise){
-      distance=initial*read+(initial+peak)*ramp/2+peak*(t-read-ramp);speed=peak;
-    }else if(t>read+ramp+cruise&&t<read+ramp+cruise+brake){
-      const q=(t-read-ramp-cruise)/brake;
-      distance=initial*read+(initial+peak)*ramp/2+peak*cruise+peak*brake*(q-q*q*q+.5*q*q*q*q);
-      speed=peak*(1-q*q*(3-2*q));
-    }else if(t>=read+ramp+cruise+brake){distance=rawDistance;}
-    return {distance:distance*scale,speed:speed*scale,normalisedSpeed:speed/peak};
+    // Give the first two complete sets a readable, gently tightening cadence.
+    if(t>0&&t<=buildSeconds){
+      const q=t/buildSeconds;
+      distance=initialSpeed*t+(buildSpeed-initialSpeed)*buildSeconds*(q*q*q-.5*q*q*q*q);
+      speed=initialSpeed+(buildSpeed-initialSpeed)*q*q*(3-2*q);
+    }else if(t>buildSeconds&&t<=buildSeconds+rushSeconds){
+      const q=(t-buildSeconds)/rushSeconds;
+      distance=slots+rushSeconds*(buildSpeed*q+(peakSpeed-buildSpeed)*(q*q*q-.5*q*q*q*q));
+      speed=buildSpeed+(peakSpeed-buildSpeed)*q*q*(3-2*q);
+    }else if(t>buildSeconds+rushSeconds&&t<buildSeconds+rushSeconds+brakeSeconds){
+      const q=(t-buildSeconds-rushSeconds)/brakeSeconds;
+      distance=slots+rushDistance+peakSpeed*brakeSeconds*(q-q*q*q+.5*q*q*q*q);
+      speed=peakSpeed*(1-q*q*(3-2*q));
+    }else if(t>=buildSeconds+rushSeconds+brakeSeconds){distance=introSteps;}
+    return {distance,speed,normalisedSpeed:speed/peakSpeed};
   }
   function updateBrandReel(motion){
     reel.style.transform=`translateY(${-motion.distance*reelSlot}px)`;
@@ -67,21 +71,21 @@
       {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(250)},
       {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(380),easing:'cubic-bezier(.22,1,.36,1)'},
       {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(760)},
-      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(3900),easing:'cubic-bezier(.22,1,.36,1)'},
+      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(motionEnd+450),easing:'cubic-bezier(.22,1,.36,1)'},
       {transform:'translate(0,0) scale(1)',opacity:1,filter:'invert(1) blur(0px)',offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     lockupAnimations.push(cross.animate([
       {opacity:0,transform:'translateX(-8px)',offset:0},
       {opacity:0,transform:'translateX(-8px)',offset:at(720),easing:'ease-out'},
       {opacity:1,transform:'translateX(0)',offset:at(860)},
-      {opacity:1,transform:'translateX(0)',offset:at(3500),easing:'ease-out'},
-      {opacity:0,transform:'translateY(-5px)',offset:at(3740)},
+      {opacity:1,transform:'translateX(0)',offset:at(motionEnd+50),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-5px)',offset:at(motionEnd+290)},
       {opacity:0,offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     lockupAnimations.push($('.logo-window').animate([
       {opacity:0,offset:0},{opacity:0,offset:at(800),easing:'ease-out'},{opacity:1,offset:at(860)},
-      {opacity:1,transform:'translateY(0)',filter:'blur(0px)',offset:at(3500),easing:'ease-out'},
-      {opacity:0,transform:'translateY(-9px)',filter:'blur(3px)',offset:at(3740)},
+      {opacity:1,transform:'translateY(0)',filter:'blur(0px)',offset:at(motionEnd+50),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-9px)',filter:'blur(3px)',offset:at(motionEnd+290)},
       {opacity:0,offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     const textTarget=$('.header .logo-type').getBoundingClientRect(),name=$('.intro-name');
@@ -90,9 +94,9 @@
     const textPose=`translate(${textX}px,${textY}px) scale(${scale})`;
     lockupAnimations.push(name.animate([
       {opacity:0,transform:textPose,filter:'blur(4px)',offset:0},
-      {opacity:0,transform:`translate(${textX}px,${textY+8}px) scale(${scale})`,filter:'blur(4px)',offset:at(3540),easing:'ease-out'},
-      {opacity:1,transform:textPose,filter:'blur(0px)',offset:at(3800)},
-      {opacity:1,transform:textPose,offset:at(3900),easing:'cubic-bezier(.22,1,.36,1)'},
+      {opacity:0,transform:`translate(${textX}px,${textY+8}px) scale(${scale})`,filter:'blur(4px)',offset:at(motionEnd+90),easing:'ease-out'},
+      {opacity:1,transform:textPose,filter:'blur(0px)',offset:at(motionEnd+350)},
+      {opacity:1,transform:textPose,offset:at(motionEnd+450),easing:'cubic-bezier(.22,1,.36,1)'},
       {opacity:1,transform:'translate(0,0) scale(1)',offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     introTimer=setTimeout(finishLockup,introDuration);

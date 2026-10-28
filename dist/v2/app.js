@@ -6,12 +6,12 @@
   const dialog = $('#project-dialog'), about = $('#about-dialog'), index = $('#work-index');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const count = projects.length, slots = count * 2, step = 360 / slots;
-  const introPasses=3,introSteps=count*introPasses;
-  const introStart=900,initialSpeed=4,buildSpeed=6,peakSpeed=22;
-  const buildSeconds=slots*2/(initialSpeed+buildSpeed),rushSeconds=.5;
+  const introPasses=4,introSteps=count*introPasses;
+  const introStart=900,initialSpeed=3.5,buildSpeed=4.5,peakSpeed=22;
+  const buildSeconds=slots*2/(initialSpeed+buildSpeed),rushSeconds=1,brakeSeconds=.45;
   const rushDistance=(buildSpeed+peakSpeed)*rushSeconds/2;
-  const brakeSeconds=(introSteps-slots-rushDistance)*2/peakSpeed;
-  const motionEnd=introStart+(buildSeconds+rushSeconds+brakeSeconds)*1000;
+  const cruiseSeconds=(introSteps-slots-rushDistance-peakSpeed*brakeSeconds/2)/peakSpeed;
+  const motionEnd=introStart+(buildSeconds+rushSeconds+cruiseSeconds+brakeSeconds)*1000;
   const introDuration=motionEnd+1050;
   let angle = 0, target = 0, selected = 0, radius = 410, cardW = 190, cardH = 250;
   let raf = 0, lastTime = 0, startTime = performance.now(), intro = !reduced.matches;
@@ -38,11 +38,13 @@
       const q=(t-buildSeconds)/rushSeconds;
       distance=slots+rushSeconds*(buildSpeed*q+(peakSpeed-buildSpeed)*(q*q*q-.5*q*q*q*q));
       speed=buildSpeed+(peakSpeed-buildSpeed)*q*q*(3-2*q);
-    }else if(t>buildSeconds+rushSeconds&&t<buildSeconds+rushSeconds+brakeSeconds){
-      const q=(t-buildSeconds-rushSeconds)/brakeSeconds;
-      distance=slots+rushDistance+peakSpeed*brakeSeconds*(q-q*q*q+.5*q*q*q*q);
+    }else if(t>buildSeconds+rushSeconds&&t<=buildSeconds+rushSeconds+cruiseSeconds){
+      distance=slots+rushDistance+peakSpeed*(t-buildSeconds-rushSeconds);speed=peakSpeed;
+    }else if(t>buildSeconds+rushSeconds+cruiseSeconds&&t<buildSeconds+rushSeconds+cruiseSeconds+brakeSeconds){
+      const q=(t-buildSeconds-rushSeconds-cruiseSeconds)/brakeSeconds;
+      distance=slots+rushDistance+peakSpeed*cruiseSeconds+peakSpeed*brakeSeconds*(q-q*q*q+.5*q*q*q*q);
       speed=peakSpeed*(1-q*q*(3-2*q));
-    }else if(t>=buildSeconds+rushSeconds+brakeSeconds){distance=introSteps;}
+    }else if(t>=buildSeconds+rushSeconds+cruiseSeconds+brakeSeconds){distance=introSteps;}
     return {distance,speed,normalisedSpeed:speed/peakSpeed};
   }
   function updateBrandReel(motion){
@@ -140,10 +142,13 @@
       const elapsed=t-startTime,p=Math.min(elapsed/introDuration,1);
       introElapsed=elapsed;
       const motion=introMotion(elapsed);
-      // Populate the inner ring while its radius and shared angular speed increase.
+      // Populate a medium ring, then expand through the longer fast spin.
       buildDistance=motion.distance;
-      const expansion=Math.max(0,Math.min(motion.distance/(slots-.28),1));
-      spread=.26+.74*expansion;
+      const built=Math.max(0,Math.min(motion.distance/(slots-.28),1));
+      const growth=Math.max(0,Math.min((elapsed-introStart-buildSeconds*1000)/((rushSeconds+cruiseSeconds)*1000),1));
+      spread=.26+.4*built+.44*growth*growth*(3-2*growth);
+      const settle=Math.max(0,Math.min((elapsed-motionEnd+120)/400,1));
+      spread+=(1-spread)*(1-Math.pow(1-settle,3));
       spin=-motion.distance*step*3;
       updateBrandReel(motion);
       if(p===1){angle+=spin;target+=spin;spin=0;intro=false;finishLockup();}

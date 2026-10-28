@@ -1,0 +1,3617 @@
+{
+  "source": {
+    "filename": "Triple_Down_Website_Copy_and_Content_Structure.docx",
+    "sha256": "a0b9d7aebd859eaa22cffee5208dc61765d862b4cd8afcb0dc05df37e81b6943"
+  },
+  "blocks": [
+    {
+      "id": 0,
+      "style": "Title",
+      "text": "Triple Down website copy & content structure"
+    },
+    {
+      "id": 1,
+      "style": "",
+      "text": "Complete website copy for build"
+    },
+    {
+      "id": 2,
+      "style": "",
+      "text": "October 2026"
+    },
+    {
+      "id": 3,
+      "style": "",
+      "text": "This document contains the proposed website structure and copy for Triple Down. It deliberately does not prescribe visual design or layout, so the website can be interpreted around the final creative direction."
+    },
+    {
+      "id": 4,
+      "style": "",
+      "text": "The core proposition, service structure and language are grounded in the Triple Down internal team deck, including the five service areas and the emphasis on structure, strategy, systems and accountable delivery."
+    },
+    {
+      "id": 5,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 6,
+      "style": "Heading1",
+      "text": "1 Website structure"
+    },
+    {
+      "id": 7,
+      "style": "",
+      "text": "Main navigation: Clients | Projects | Services | How we work | About | Talk to us"
+    },
+    {
+      "id": 8,
+      "style": "",
+      "text": "The logo links to the homepage. Talk to us links to Contact."
+    },
+    {
+      "id": 9,
+      "style": "Heading2",
+      "text": "Core pages"
+    },
+    {
+      "id": 10,
+      "type": "table",
+      "rows": [
+        [
+          "Page",
+          "URL",
+          "Job"
+        ],
+        [
+          "Home",
+          "/",
+          "Explain the proposition, introduce services and show selected work"
+        ],
+        [
+          "Services",
+          "/services/",
+          "Make the whole offer easy to understand"
+        ],
+        [
+          "Programming and Experience",
+          "/services/programming-experience/",
+          "Explain concepts, programming, production and experience design"
+        ],
+        [
+          "Growth and Revenue Strategy",
+          "/services/growth-revenue-strategy/",
+          "Explain marketing, sales, measurement and commercial improvement"
+        ],
+        [
+          "Venue and Space Development",
+          "/services/venue-space-development/",
+          "Explain space, operations, management and infrastructure planning"
+        ],
+        [
+          "Brand and Positioning",
+          "/services/brand-positioning/",
+          "Explain identity, audience relevance and creative direction"
+        ],
+        [
+          "Community and Expansion",
+          "/services/community-expansion/",
+          "Explain audience development, partnerships and responsible expansion"
+        ],
+        [
+          "How we work",
+          "/how-we-work/",
+          "Explain the relationship, process and accountability"
+        ],
+        [
+          "About",
+          "/about/",
+          "Introduce the people, experience and principles"
+        ],
+        [
+          "Clients",
+          "/clients/",
+          "Show who we work with through a simple visual grid"
+        ],
+        [
+          "Projects",
+          "/projects/",
+          "Present individual project stories in an editorial format"
+        ],
+        [
+          "Contact",
+          "/contact/",
+          "Capture an enquiry and offer direct email"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 12,
+      "style": "Heading1",
+      "text": "2 Home page"
+    },
+    {
+      "id": 13,
+      "style": "Heading2",
+      "text": "Hero"
+    },
+    {
+      "id": 14,
+      "style": "",
+      "text": "Eyebrow: A culture-led hospitality and events agency"
+    },
+    {
+      "id": 15,
+      "style": "Heading1",
+      "text": "H1: Hospitality isn't one department. Neither are we."
+    },
+    {
+      "id": 16,
+      "style": "",
+      "text": "We help venues, hospitality brands, festivals and cultural projects grow by connecting programming, operations, marketing and commercial strategy."
+    },
+    {
+      "id": 17,
+      "style": "",
+      "text": "From the first idea to the systems behind it, we bring the thinking and practical experience to make things happen."
+    },
+    {
+      "id": 18,
+      "style": "",
+      "text": "Primary button: Talk to us"
+    },
+    {
+      "id": 19,
+      "style": "",
+      "text": "Secondary link: Explore our projects"
+    },
+    {
+      "id": 20,
+      "style": "",
+      "text": "Supporting brand line: Structure. Strategy. Systems. For serious growth."
+    },
+    {
+      "id": 21,
+      "style": "Heading2",
+      "text": "Selected clients"
+    },
+    {
+      "id": 22,
+      "style": "Heading2",
+      "text": "H2: Who we work with."
+    },
+    {
+      "id": 23,
+      "style": "",
+      "text": "Venues, hospitality businesses and cultural projects with something worth building."
+    },
+    {
+      "id": 24,
+      "style": "",
+      "text": "Link: View our clients"
+    },
+    {
+      "id": 25,
+      "style": "Heading2",
+      "text": "Featured project"
+    },
+    {
+      "id": 26,
+      "style": "Heading2",
+      "text": "H2: Behind the projects."
+    },
+    {
+      "id": 27,
+      "style": "",
+      "text": "A closer look at the briefs, ideas and decisions behind the work we deliver."
+    },
+    {
+      "id": 28,
+      "style": "",
+      "text": "Featured title: Moonshine: a website that feels like the venue"
+    },
+    {
+      "id": 29,
+      "style": "",
+      "text": "Featured excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search."
+    },
+    {
+      "id": 30,
+      "style": "",
+      "text": "Article link: Read the project"
+    },
+    {
+      "id": 31,
+      "style": "",
+      "text": "Section link: Explore our projects"
+    },
+    {
+      "id": 32,
+      "style": "Heading2",
+      "text": "Services"
+    },
+    {
+      "id": 33,
+      "style": "Heading2",
+      "text": "H2: The whole business in view."
+    },
+    {
+      "id": 34,
+      "style": "",
+      "text": "A programme affects the audience. The audience shapes the offer. The operation determines how well it all works. We connect those decisions across five areas."
+    },
+    {
+      "id": 35,
+      "style": "",
+      "text": "Programming & Experience"
+    },
+    {
+      "id": 36,
+      "style": "",
+      "text": "Concepts, artist programming and event delivery that give people a reason to come and an experience worth returning for."
+    },
+    {
+      "id": 37,
+      "style": "",
+      "text": "Growth & Revenue Strategy"
+    },
+    {
+      "id": 38,
+      "style": "",
+      "text": "Marketing, sales and practical commercial planning, with clear priorities and a way to measure progress."
+    },
+    {
+      "id": 39,
+      "style": "",
+      "text": "Venue & Space Development"
+    },
+    {
+      "id": 40,
+      "style": "",
+      "text": "The spaces, processes and day-to-day operations that help a venue work for its team and its guests."
+    },
+    {
+      "id": 41,
+      "style": "",
+      "text": "Brand & Positioning"
+    },
+    {
+      "id": 42,
+      "style": "",
+      "text": "A clear place in the market, a recognisable identity and a consistent way to show up."
+    },
+    {
+      "id": 43,
+      "style": "",
+      "text": "Community & Expansion"
+    },
+    {
+      "id": 44,
+      "style": "",
+      "text": "Audience development, relevant partnerships and a considered plan for what comes next."
+    },
+    {
+      "id": 45,
+      "style": "",
+      "text": "Link: Explore our services"
+    },
+    {
+      "id": 46,
+      "style": "Heading2",
+      "text": "Practical experience"
+    },
+    {
+      "id": 47,
+      "style": "Heading2",
+      "text": "H2: We understand what it takes to run the room."
+    },
+    {
+      "id": 48,
+      "style": "",
+      "text": "Our experience comes from working in hospitality, music and events. We've booked artists, delivered programmes and dealt with the detail that sits behind the doors opening."
+    },
+    {
+      "id": 49,
+      "style": "",
+      "text": "That experience shapes our advice. We consider the audience, the budget, the team and how an idea will work in practice. Then we take responsibility for the work we've agreed to deliver."
+    },
+    {
+      "id": 50,
+      "style": "",
+      "text": "Link: Meet Triple Down"
+    },
+    {
+      "id": 51,
+      "style": "Heading2",
+      "text": "Audience fit"
+    },
+    {
+      "id": 52,
+      "style": "Heading2",
+      "text": "H2: For people building places and experiences that matter."
+    },
+    {
+      "id": 53,
+      "style": "",
+      "text": "We work with hospitality businesses, venue teams, festivals, brands and cultural projects. You might be shaping a new concept, improving an established operation or deciding how to grow."
+    },
+    {
+      "id": 54,
+      "style": "",
+      "text": "Our approach also supports venue groups, cultural organisations and place partners bringing several teams and priorities together. We establish the objective, the people involved and the responsibilities needed to move the work forward."
+    },
+    {
+      "id": 55,
+      "style": "",
+      "text": "Whatever the starting point, we look at the business behind the brief and the people it needs to work for."
+    },
+    {
+      "id": 56,
+      "style": "Heading2",
+      "text": "Approach and final action"
+    },
+    {
+      "id": 57,
+      "style": "Heading2",
+      "text": "H2: A clear plan. People who follow it through."
+    },
+    {
+      "id": 58,
+      "style": "",
+      "text": "We establish what needs to change, explain our recommendations and agree the work required. From there, we bring together the right people, manage delivery and review progress with you."
+    },
+    {
+      "id": 59,
+      "style": "",
+      "text": "Link: How we work"
+    },
+    {
+      "id": 60,
+      "style": "Heading2",
+      "text": "H2: What are you working towards?"
+    },
+    {
+      "id": 61,
+      "style": "",
+      "text": "Tell us about the business, the idea or the challenge. We'll help work out the right next step."
+    },
+    {
+      "id": 62,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 63,
+      "style": "Heading1",
+      "text": "3 Services overview"
+    },
+    {
+      "id": 64,
+      "style": "",
+      "text": "URL: /services/"
+    },
+    {
+      "id": 65,
+      "style": "Heading2",
+      "text": "Introduction"
+    },
+    {
+      "id": 66,
+      "style": "Heading1",
+      "text": "H1: Hospitality and events, with everything connected."
+    },
+    {
+      "id": 67,
+      "style": "",
+      "text": "We work across the creative, operational and commercial sides of hospitality and events. Our role can begin with a specific challenge or bring several parts of a business together."
+    },
+    {
+      "id": 68,
+      "style": "",
+      "text": "These five areas describe the work we do. The scope is shaped around what your project needs."
+    },
+    {
+      "id": 69,
+      "style": "Heading2",
+      "text": "Programming and Experience"
+    },
+    {
+      "id": 70,
+      "style": "Heading2",
+      "text": "H2: Programming & Experience"
+    },
+    {
+      "id": 71,
+      "style": "",
+      "text": "Give the right people a reason to come. We develop concepts, shape programmes and manage experiences with the audience, setting and commercial plan in mind."
+    },
+    {
+      "id": 72,
+      "style": "ListBullet",
+      "text": "Event production and management"
+    },
+    {
+      "id": 73,
+      "style": "ListBullet",
+      "text": "Artist bookings and programming"
+    },
+    {
+      "id": 74,
+      "style": "ListBullet",
+      "text": "Concept development"
+    },
+    {
+      "id": 75,
+      "style": "ListBullet",
+      "text": "Experience design"
+    },
+    {
+      "id": 76,
+      "style": "",
+      "text": "Link: Explore Programming & Experience"
+    },
+    {
+      "id": 77,
+      "style": "Heading2",
+      "text": "Growth and Revenue Strategy"
+    },
+    {
+      "id": 78,
+      "style": "Heading2",
+      "text": "H2: Growth & Revenue Strategy"
+    },
+    {
+      "id": 79,
+      "style": "",
+      "text": "Understand what is driving performance and where the next opportunity sits. We connect content and campaigns with sales, customer journeys, measurement and the economics of the offer."
+    },
+    {
+      "id": 80,
+      "style": "ListBullet",
+      "text": "Content strategy and delivery"
+    },
+    {
+      "id": 81,
+      "style": "ListBullet",
+      "text": "Marketing systems"
+    },
+    {
+      "id": 82,
+      "style": "ListBullet",
+      "text": "Campaign and social strategy"
+    },
+    {
+      "id": 83,
+      "style": "ListBullet",
+      "text": "Ticket and sales strategy"
+    },
+    {
+      "id": 84,
+      "style": "ListBullet",
+      "text": "Performance tracking"
+    },
+    {
+      "id": 85,
+      "style": "ListBullet",
+      "text": "Cost control and revenue optimisation"
+    },
+    {
+      "id": 86,
+      "style": "",
+      "text": "Link: Explore Growth & Revenue Strategy"
+    },
+    {
+      "id": 87,
+      "style": "Heading2",
+      "text": "Venue and Space Development"
+    },
+    {
+      "id": 88,
+      "style": "Heading2",
+      "text": "H2: Venue & Space Development"
+    },
+    {
+      "id": 89,
+      "style": "",
+      "text": "Make the space work for the experience you want to deliver. We help develop the offer and the practical structures needed to run it, from customer flow to team responsibilities."
+    },
+    {
+      "id": 90,
+      "style": "ListBullet",
+      "text": "Space development and process design"
+    },
+    {
+      "id": 91,
+      "style": "ListBullet",
+      "text": "Venue management"
+    },
+    {
+      "id": 92,
+      "style": "ListBullet",
+      "text": "Operational structure"
+    },
+    {
+      "id": 93,
+      "style": "ListBullet",
+      "text": "Infrastructure planning"
+    },
+    {
+      "id": 94,
+      "style": "",
+      "text": "Link: Explore Venue & Space Development"
+    },
+    {
+      "id": 95,
+      "style": "Heading2",
+      "text": "Brand and Positioning"
+    },
+    {
+      "id": 96,
+      "style": "Heading2",
+      "text": "H2: Brand & Positioning"
+    },
+    {
+      "id": 97,
+      "style": "",
+      "text": "Be clear about what you offer, who it is for and why people should choose you. We bring that direction into your identity, communication and experience."
+    },
+    {
+      "id": 98,
+      "style": "ListBullet",
+      "text": "Brand strategy and alignment"
+    },
+    {
+      "id": 99,
+      "style": "ListBullet",
+      "text": "Creative direction"
+    },
+    {
+      "id": 100,
+      "style": "ListBullet",
+      "text": "Cultural identity"
+    },
+    {
+      "id": 101,
+      "style": "ListBullet",
+      "text": "Market positioning"
+    },
+    {
+      "id": 102,
+      "style": "ListBullet",
+      "text": "Brand direction for content"
+    },
+    {
+      "id": 103,
+      "style": "",
+      "text": "Link: Explore Brand & Positioning"
+    },
+    {
+      "id": 104,
+      "style": "Heading2",
+      "text": "Community and Expansion"
+    },
+    {
+      "id": 105,
+      "style": "Heading2",
+      "text": "H2: Community & Expansion"
+    },
+    {
+      "id": 106,
+      "style": "",
+      "text": "Build relationships that support the next stage of the business. We develop audiences, identify relevant partners and help shape growth that respects the culture behind it."
+    },
+    {
+      "id": 107,
+      "style": "ListBullet",
+      "text": "Audience development"
+    },
+    {
+      "id": 108,
+      "style": "ListBullet",
+      "text": "Strategic partnerships"
+    },
+    {
+      "id": 109,
+      "style": "ListBullet",
+      "text": "Cultural strategy"
+    },
+    {
+      "id": 110,
+      "style": "ListBullet",
+      "text": "Market expansion"
+    },
+    {
+      "id": 111,
+      "style": "",
+      "text": "Link: Explore Community & Expansion"
+    },
+    {
+      "id": 112,
+      "style": "Heading2",
+      "text": "Working together"
+    },
+    {
+      "id": 113,
+      "style": "Heading2",
+      "text": "H2: Start with what needs to change."
+    },
+    {
+      "id": 114,
+      "style": "",
+      "text": "You don't need to know which service to ask for. Tell us where you are now and what you want to achieve. We'll help identify the priorities and put forward a clear scope of work."
+    },
+    {
+      "id": 115,
+      "style": "",
+      "text": "Primary button: Talk to us"
+    },
+    {
+      "id": 116,
+      "style": "",
+      "text": "Secondary link: How we work"
+    },
+    {
+      "id": 117,
+      "style": "Heading1",
+      "text": "4 Programming & Experience"
+    },
+    {
+      "id": 118,
+      "style": "",
+      "text": "URL: /services/programming-experience/"
+    },
+    {
+      "id": 119,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 120,
+      "style": "",
+      "text": "Eyebrow: Programming & Experience"
+    },
+    {
+      "id": 121,
+      "style": "Heading1",
+      "text": "H1: Give people a reason to be there."
+    },
+    {
+      "id": 122,
+      "style": "",
+      "text": "A strong programme understands its audience and the place it belongs in. We develop concepts, book artists and manage events with a clear purpose behind each decision."
+    },
+    {
+      "id": 123,
+      "style": "",
+      "text": "Whether you're shaping a regular venue programme, planning a festival or creating a new experience, we connect the creative idea with the practical work required to deliver it."
+    },
+    {
+      "id": 124,
+      "style": "Heading2",
+      "text": "When this is useful"
+    },
+    {
+      "id": 125,
+      "style": "Heading2",
+      "text": "H2: A programme with a clear role in the business."
+    },
+    {
+      "id": 126,
+      "style": "",
+      "text": "You might need a new reason for people to visit, more consistency across the calendar or a delivery team for a defined event. We start by understanding the audience, the setting, the budget and what success needs to look like."
+    },
+    {
+      "id": 127,
+      "style": "",
+      "text": "That gives the programme a direction and makes individual decisions easier to assess."
+    },
+    {
+      "id": 128,
+      "style": "Heading2",
+      "text": "Capabilities"
+    },
+    {
+      "id": 129,
+      "style": "Heading2",
+      "text": "H2: What we work on"
+    },
+    {
+      "id": 130,
+      "style": "Heading1",
+      "text": "H3: Event production and management"
+    },
+    {
+      "id": 131,
+      "style": "",
+      "text": "Turning the concept into a delivery plan, with schedules, supplier coordination, production planning and event management. We establish the responsibilities and the work we will manage before delivery begins."
+    },
+    {
+      "id": 132,
+      "style": "Heading1",
+      "text": "H3: Artist bookings and programming"
+    },
+    {
+      "id": 133,
+      "style": "",
+      "text": "Building line-ups and calendars around the audience, format and budget. We consider how artists and events fit together, what each booking contributes and how the programme develops over time."
+    },
+    {
+      "id": 134,
+      "style": "Heading1",
+      "text": "H3: Concept development"
+    },
+    {
+      "id": 135,
+      "style": "",
+      "text": "Giving an idea a clear format, audience and purpose. We explore what makes it relevant, where it fits in the offer and what it needs to be viable."
+    },
+    {
+      "id": 136,
+      "style": "Heading1",
+      "text": "H3: Experience design"
+    },
+    {
+      "id": 137,
+      "style": "",
+      "text": "Looking at the visit from the audience's perspective. Arrival, movement through the space, atmosphere, service and the moments people remember all shape the experience."
+    },
+    {
+      "id": 138,
+      "style": "Heading2",
+      "text": "Practical value"
+    },
+    {
+      "id": 139,
+      "style": "Heading2",
+      "text": "H2: A shared plan for the people delivering it."
+    },
+    {
+      "id": 140,
+      "style": "",
+      "text": "The agreed work may result in a programming framework, an event concept, a booking plan or a production schedule. We make the decisions and responsibilities clear so the people involved can work towards the same outcome."
+    },
+    {
+      "id": 141,
+      "style": "",
+      "text": "Where the brief also needs marketing, sales planning or changes to the venue operation, we connect that work from the start."
+    },
+    {
+      "id": 142,
+      "style": "",
+      "text": "Related links: Growth & Revenue Strategy; Venue & Space Development"
+    },
+    {
+      "id": 143,
+      "style": "Heading2",
+      "text": "Questions"
+    },
+    {
+      "id": 144,
+      "style": "Heading2",
+      "text": "H2: A couple of practical questions"
+    },
+    {
+      "id": 145,
+      "style": "Heading1",
+      "text": "H3: Can you work with an existing concept or programme?"
+    },
+    {
+      "id": 146,
+      "style": "",
+      "text": "Yes. We can review what is already there, identify what needs attention and agree where our involvement will be useful."
+    },
+    {
+      "id": 147,
+      "style": "Heading1",
+      "text": "H3: Can you support one event or an ongoing programme?"
+    },
+    {
+      "id": 148,
+      "style": "",
+      "text": "We can discuss either. The starting point is the work required, the available budget and the responsibilities you need us to take on."
+    },
+    {
+      "id": 149,
+      "style": "Heading2",
+      "text": "H2: What belongs in your programme?"
+    },
+    {
+      "id": 150,
+      "style": "",
+      "text": "Tell us about the audience, the space and what you want the experience to achieve."
+    },
+    {
+      "id": 151,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 152,
+      "style": "Heading1",
+      "text": "5 Growth & Revenue Strategy"
+    },
+    {
+      "id": 153,
+      "style": "",
+      "text": "URL: /services/growth-revenue-strategy/"
+    },
+    {
+      "id": 154,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 155,
+      "style": "",
+      "text": "Eyebrow: Growth & Revenue Strategy"
+    },
+    {
+      "id": 156,
+      "style": "Heading1",
+      "text": "H1: Build a clearer plan for growth."
+    },
+    {
+      "id": 157,
+      "style": "",
+      "text": "We help hospitality and events businesses understand what is driving performance, where opportunities are being missed and what needs to happen next."
+    },
+    {
+      "id": 158,
+      "style": "",
+      "text": "Our work connects content and campaigns with the offer, the customer journey and the commercial plan. The aim is to make better decisions about where time and budget will have the most useful effect."
+    },
+    {
+      "id": 159,
+      "style": "Heading2",
+      "text": "When this is useful"
+    },
+    {
+      "id": 160,
+      "style": "Heading2",
+      "text": "H2: Find the part that needs attention."
+    },
+    {
+      "id": 161,
+      "style": "",
+      "text": "You may be attracting attention without enough bookings, selling events inconsistently or working harder without seeing the return you expected. Those situations can have different causes."
+    },
+    {
+      "id": 162,
+      "style": "",
+      "text": "We look at the available evidence and the way the business operates, then agree what to prioritise and how progress will be reviewed."
+    },
+    {
+      "id": 163,
+      "style": "Heading2",
+      "text": "Capabilities"
+    },
+    {
+      "id": 164,
+      "style": "Heading2",
+      "text": "H2: What we work on"
+    },
+    {
+      "id": 165,
+      "style": "Heading1",
+      "text": "H3: Content strategy and delivery"
+    },
+    {
+      "id": 166,
+      "style": "",
+      "text": "Planning and delivering content around clear themes, useful formats and a workable schedule, shaped by the brand and its business priorities."
+    },
+    {
+      "id": 167,
+      "style": "Heading1",
+      "text": "H3: Marketing systems"
+    },
+    {
+      "id": 168,
+      "style": "",
+      "text": "Making activity easier to plan and manage through clearer workflows, responsibilities, approvals and reporting."
+    },
+    {
+      "id": 169,
+      "style": "Heading1",
+      "text": "H3: Campaign and social strategy"
+    },
+    {
+      "id": 170,
+      "style": "",
+      "text": "Connecting the audience, message, channels and timing around a launch, programme or business priority."
+    },
+    {
+      "id": 171,
+      "style": "Heading1",
+      "text": "H3: Ticket and sales strategy"
+    },
+    {
+      "id": 172,
+      "style": "",
+      "text": "Reviewing the offer, pricing approach, sales phases and route to purchase so the plan supports the audience and the commercial objective."
+    },
+    {
+      "id": 173,
+      "style": "Heading1",
+      "text": "H3: Performance tracking"
+    },
+    {
+      "id": 174,
+      "style": "",
+      "text": "Agreeing the measures that matter and using the information available to understand what is working and what should change."
+    },
+    {
+      "id": 175,
+      "style": "Heading1",
+      "text": "H3: Cost control and revenue optimisation"
+    },
+    {
+      "id": 176,
+      "style": "",
+      "text": "Looking at the relationship between income, delivery costs and the customer offer to identify practical opportunities for stronger performance."
+    },
+    {
+      "id": 177,
+      "style": "Heading2",
+      "text": "Practical value"
+    },
+    {
+      "id": 178,
+      "style": "Heading2",
+      "text": "H2: Know what you are doing and why."
+    },
+    {
+      "id": 179,
+      "style": "",
+      "text": "The work may include a campaign plan, a clearer sales journey, content priorities, a reporting framework or recommendations for the offer itself. Each should support an agreed objective and be realistic for the people delivering it."
+    },
+    {
+      "id": 180,
+      "style": "",
+      "text": "We explain the reasoning behind our recommendations and review the effect as the work develops."
+    },
+    {
+      "id": 181,
+      "style": "",
+      "text": "Related links: Brand & Positioning; Community & Expansion"
+    },
+    {
+      "id": 182,
+      "style": "Heading2",
+      "text": "Questions"
+    },
+    {
+      "id": 183,
+      "style": "Heading2",
+      "text": "H2: A couple of practical questions"
+    },
+    {
+      "id": 184,
+      "style": "Heading1",
+      "text": "H3: Can you help with social media and content?"
+    },
+    {
+      "id": 185,
+      "style": "",
+      "text": "Yes. Content and social strategy sit within this service. We agree the channels, deliverables and level of day-to-day involvement your business needs."
+    },
+    {
+      "id": 186,
+      "style": "Heading1",
+      "text": "H3: How do you measure progress?"
+    },
+    {
+      "id": 187,
+      "style": "",
+      "text": "We agree measures around the objective and the information available. These might include enquiries, bookings, ticket sales, repeat visits or the time needed to manage activity. We keep the reporting relevant to the work."
+    },
+    {
+      "id": 188,
+      "style": "Heading2",
+      "text": "H2: Where is growth getting stuck?"
+    },
+    {
+      "id": 189,
+      "style": "",
+      "text": "Tell us what is happening in the business and what you want to improve."
+    },
+    {
+      "id": 190,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 191,
+      "style": "Heading1",
+      "text": "6 Venue & Space Development"
+    },
+    {
+      "id": 192,
+      "style": "",
+      "text": "URL: /services/venue-space-development/"
+    },
+    {
+      "id": 193,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 194,
+      "style": "",
+      "text": "Eyebrow: Venue & Space Development"
+    },
+    {
+      "id": 195,
+      "style": "Heading1",
+      "text": "H1: Make the space work for the experience."
+    },
+    {
+      "id": 196,
+      "style": "",
+      "text": "A venue needs to work for the people visiting and the team running it. We connect the concept with the layout, processes and practical requirements behind the operation."
+    },
+    {
+      "id": 197,
+      "style": "",
+      "text": "We can help shape a new use for a space, improve an established venue or organise the work required for its next stage."
+    },
+    {
+      "id": 198,
+      "style": "Heading2",
+      "text": "When this is useful"
+    },
+    {
+      "id": 199,
+      "style": "Heading2",
+      "text": "H2: Understand how the venue needs to function."
+    },
+    {
+      "id": 200,
+      "style": "",
+      "text": "You may have a promising space without a clear operating plan, a venue that is difficult to run consistently or an opportunity to introduce a new offer."
+    },
+    {
+      "id": 201,
+      "style": "",
+      "text": "We look at how people move through the space, how the team works and what the concept needs to deliver. The recommendations should make sense commercially and in day-to-day use."
+    },
+    {
+      "id": 202,
+      "style": "Heading2",
+      "text": "Capabilities"
+    },
+    {
+      "id": 203,
+      "style": "Heading2",
+      "text": "H2: What we work on"
+    },
+    {
+      "id": 204,
+      "style": "Heading1",
+      "text": "H3: Space development and process design"
+    },
+    {
+      "id": 205,
+      "style": "",
+      "text": "Exploring how a space can support the offer, then mapping the processes around it. This can include arrival, service, booking journeys and the way different uses fit together."
+    },
+    {
+      "id": 206,
+      "style": "Heading1",
+      "text": "H3: Venue management"
+    },
+    {
+      "id": 207,
+      "style": "",
+      "text": "Coordinating the people, processes and day-to-day priorities behind the venue's operation. We establish the responsibilities, reporting and working relationship with the venue team before taking on delivery."
+    },
+    {
+      "id": 208,
+      "style": "Heading1",
+      "text": "H3: Operational structure"
+    },
+    {
+      "id": 209,
+      "style": "",
+      "text": "Clarifying who is responsible for what, how decisions are made and how the team prepares, delivers and reviews its work."
+    },
+    {
+      "id": 210,
+      "style": "Heading1",
+      "text": "H3: Infrastructure planning"
+    },
+    {
+      "id": 211,
+      "style": "",
+      "text": "Identifying the practical requirements behind the concept and coordinating the relevant specialists where the project calls for them."
+    },
+    {
+      "id": 212,
+      "style": "Heading2",
+      "text": "Practical value"
+    },
+    {
+      "id": 213,
+      "style": "Heading2",
+      "text": "H2: A venue the team can run with confidence."
+    },
+    {
+      "id": 214,
+      "style": "",
+      "text": "Depending on the brief, the work may include an operating framework, process maps, a phased development plan or a clearer structure for management and reporting."
+    },
+    {
+      "id": 215,
+      "style": "",
+      "text": "We connect these decisions with the programme, positioning and customer offer so the venue works as one business."
+    },
+    {
+      "id": 216,
+      "style": "",
+      "text": "Related links: Programming & Experience; Growth & Revenue Strategy"
+    },
+    {
+      "id": 217,
+      "style": "Heading2",
+      "text": "Questions"
+    },
+    {
+      "id": 218,
+      "style": "Heading2",
+      "text": "H2: A couple of practical questions"
+    },
+    {
+      "id": 219,
+      "style": "Heading1",
+      "text": "H3: Can you help before a venue opens?"
+    },
+    {
+      "id": 220,
+      "style": "",
+      "text": "Yes. Early involvement can help establish the concept, operating requirements and priorities before delivery gathers pace. We agree the work around the stage the project has reached."
+    },
+    {
+      "id": 221,
+      "style": "Heading1",
+      "text": "H3: Can you work alongside our existing venue team?"
+    },
+    {
+      "id": 222,
+      "style": "",
+      "text": "Yes. We establish where support is needed and how our role fits with the people already responsible for the venue."
+    },
+    {
+      "id": 223,
+      "style": "Heading2",
+      "text": "H2: What does your space need to become?"
+    },
+    {
+      "id": 224,
+      "style": "",
+      "text": "Tell us about the venue, the opportunity and the practical challenges you need to work through."
+    },
+    {
+      "id": 225,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 226,
+      "style": "Heading1",
+      "text": "7 Brand & Positioning"
+    },
+    {
+      "id": 227,
+      "style": "",
+      "text": "URL: /services/brand-positioning/"
+    },
+    {
+      "id": 228,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 229,
+      "style": "",
+      "text": "Eyebrow: Brand & Positioning"
+    },
+    {
+      "id": 230,
+      "style": "Heading1",
+      "text": "H1: Be clear about what makes people choose you."
+    },
+    {
+      "id": 231,
+      "style": "",
+      "text": "A strong brand gives people a clear sense of what to expect and why it matters to them. We help hospitality businesses and cultural projects define that position and express it consistently."
+    },
+    {
+      "id": 232,
+      "style": "",
+      "text": "The work connects the idea behind the business with its audience, communication and real-world experience."
+    },
+    {
+      "id": 233,
+      "style": "Heading2",
+      "text": "When this is useful"
+    },
+    {
+      "id": 234,
+      "style": "Heading2",
+      "text": "H2: Give the business a clear direction."
+    },
+    {
+      "id": 235,
+      "style": "",
+      "text": "You might be developing a new concept, reaching a different audience or finding that the way you present the business no longer reflects what it has become."
+    },
+    {
+      "id": 236,
+      "style": "",
+      "text": "We look at the offer, its context and the people it needs to reach. That creates a basis for decisions about identity, language, creative work and the experience itself."
+    },
+    {
+      "id": 237,
+      "style": "Heading2",
+      "text": "Capabilities"
+    },
+    {
+      "id": 238,
+      "style": "Heading2",
+      "text": "H2: What we work on"
+    },
+    {
+      "id": 239,
+      "style": "Heading1",
+      "text": "H3: Brand strategy and alignment"
+    },
+    {
+      "id": 240,
+      "style": "",
+      "text": "Clarifying the proposition, audience and principles behind the brand, then checking how they connect with the business and its ambitions."
+    },
+    {
+      "id": 241,
+      "style": "Heading1",
+      "text": "H3: Creative direction"
+    },
+    {
+      "id": 242,
+      "style": "",
+      "text": "Setting a coherent direction for the way the brand looks and communicates, and guiding the people creating its assets."
+    },
+    {
+      "id": 243,
+      "style": "Heading1",
+      "text": "H3: Cultural identity"
+    },
+    {
+      "id": 244,
+      "style": "",
+      "text": "Understanding the references, communities and values that give a project its character, so its expression has a credible connection to the people behind it."
+    },
+    {
+      "id": 245,
+      "style": "Heading1",
+      "text": "H3: Market positioning"
+    },
+    {
+      "id": 246,
+      "style": "",
+      "text": "Establishing where the offer sits, how it differs from alternatives and what gives the intended audience a reason to care."
+    },
+    {
+      "id": 247,
+      "style": "Heading2",
+      "text": "Content connection"
+    },
+    {
+      "id": 248,
+      "style": "Heading2",
+      "text": "H2: Give the content something clear to say."
+    },
+    {
+      "id": 249,
+      "style": "",
+      "text": "Positioning should guide the subjects you talk about, the language you use and the experience your imagery communicates. We turn that direction into useful guidance for the people producing content."
+    },
+    {
+      "id": 250,
+      "style": "",
+      "text": "For content planning, campaigns and ongoing delivery, explore Growth & Revenue Strategy."
+    },
+    {
+      "id": 251,
+      "style": "Heading2",
+      "text": "Practical value and questions"
+    },
+    {
+      "id": 252,
+      "style": "Heading2",
+      "text": "H2: A direction people can use."
+    },
+    {
+      "id": 253,
+      "style": "",
+      "text": "The agreed work may include a positioning statement, audience priorities, a messaging framework or a creative brief. The purpose is to give your team a clear basis for decisions across the business."
+    },
+    {
+      "id": 254,
+      "style": "Heading1",
+      "text": "H3: Do we need a complete rebrand?"
+    },
+    {
+      "id": 255,
+      "style": "",
+      "text": "That depends on the problem. We look at what is already working and identify what needs to change before recommending the extent of the work."
+    },
+    {
+      "id": 256,
+      "style": "Heading1",
+      "text": "H3: Can you work with our designer or existing agency?"
+    },
+    {
+      "id": 257,
+      "style": "",
+      "text": "Yes. We can establish the strategy and creative direction alongside the people responsible for delivery, with clear roles and a shared brief."
+    },
+    {
+      "id": 258,
+      "style": "Heading2",
+      "text": "H2: What should people understand about your business?"
+    },
+    {
+      "id": 259,
+      "style": "",
+      "text": "Let's get clear on the offer, the audience and the direction."
+    },
+    {
+      "id": 260,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 261,
+      "style": "Heading1",
+      "text": "8 Community & Expansion"
+    },
+    {
+      "id": 262,
+      "style": "",
+      "text": "URL: /services/community-expansion/"
+    },
+    {
+      "id": 263,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 264,
+      "style": "",
+      "text": "Eyebrow: Community & Expansion"
+    },
+    {
+      "id": 265,
+      "style": "Heading1",
+      "text": "H1: Build the relationships that support what comes next."
+    },
+    {
+      "id": 266,
+      "style": "",
+      "text": "Hospitality and culture depend on people choosing to take part. We help businesses and projects understand their audiences, build relevant partnerships and plan their next stage of growth."
+    },
+    {
+      "id": 267,
+      "style": "",
+      "text": "The work starts with the character of the project and the relationships that already give it value."
+    },
+    {
+      "id": 268,
+      "style": "Heading2",
+      "text": "When this is useful"
+    },
+    {
+      "id": 269,
+      "style": "Heading2",
+      "text": "H2: Grow with a clear understanding of who it is for."
+    },
+    {
+      "id": 270,
+      "style": "",
+      "text": "You may want to reach a new audience, develop a partnership or take an established concept into another setting. Each brings questions about relevance, resources and how the experience will change."
+    },
+    {
+      "id": 271,
+      "style": "",
+      "text": "We help work through those questions before activity expands, so the plan reflects the people, place and purpose involved."
+    },
+    {
+      "id": 272,
+      "style": "Heading2",
+      "text": "Capabilities"
+    },
+    {
+      "id": 273,
+      "style": "Heading2",
+      "text": "H2: What we work on"
+    },
+    {
+      "id": 274,
+      "style": "Heading1",
+      "text": "H3: Audience development"
+    },
+    {
+      "id": 275,
+      "style": "",
+      "text": "Understanding who is already involved, who could be and what might help them take part. We connect those insights with the offer, programme and communication."
+    },
+    {
+      "id": 276,
+      "style": "Heading1",
+      "text": "H3: Strategic partnerships"
+    },
+    {
+      "id": 277,
+      "style": "",
+      "text": "Identifying organisations and collaborators with a useful shared purpose. We help shape the proposition, responsibilities and practical value of working together."
+    },
+    {
+      "id": 278,
+      "style": "Heading1",
+      "text": "H3: Cultural strategy"
+    },
+    {
+      "id": 279,
+      "style": "",
+      "text": "Giving a project direction that reflects its context, communities and ambitions. We connect that purpose with the programme and the work needed to deliver it."
+    },
+    {
+      "id": 280,
+      "style": "Heading1",
+      "text": "H3: Market expansion"
+    },
+    {
+      "id": 281,
+      "style": "",
+      "text": "Assessing a new audience, location or format, then setting out the considerations and steps needed to develop the opportunity responsibly."
+    },
+    {
+      "id": 282,
+      "style": "Heading2",
+      "text": "Practical value"
+    },
+    {
+      "id": 283,
+      "style": "Heading2",
+      "text": "H2: A reason to grow and a plan for doing it."
+    },
+    {
+      "id": 284,
+      "style": "",
+      "text": "The agreed work may include audience priorities, a partnership proposition, a cultural programme framework or a phased expansion plan."
+    },
+    {
+      "id": 285,
+      "style": "",
+      "text": "We look at what the opportunity asks of the business as well as what it could offer. Programming, operations and commercial planning need to support the direction."
+    },
+    {
+      "id": 286,
+      "style": "",
+      "text": "Related links: Programming & Experience; Brand & Positioning"
+    },
+    {
+      "id": 287,
+      "style": "Heading2",
+      "text": "Questions"
+    },
+    {
+      "id": 288,
+      "style": "Heading2",
+      "text": "H2: A couple of practical questions"
+    },
+    {
+      "id": 289,
+      "style": "Heading1",
+      "text": "H3: Can you help us reach people beyond our current audience?"
+    },
+    {
+      "id": 290,
+      "style": "",
+      "text": "Yes. We can explore who the offer is relevant to and what may need to change in the programme, experience or communication to reach them."
+    },
+    {
+      "id": 291,
+      "style": "Heading1",
+      "text": "H3: Can you support a new location or format?"
+    },
+    {
+      "id": 292,
+      "style": "",
+      "text": "We can help assess the opportunity and shape a practical plan. The scope depends on the concept, available resources and what you need us to deliver."
+    },
+    {
+      "id": 293,
+      "style": "Heading2",
+      "text": "H2: What could your next chapter look like?"
+    },
+    {
+      "id": 294,
+      "style": "",
+      "text": "Tell us about the people you want to reach and the opportunity you want to explore."
+    },
+    {
+      "id": 295,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 296,
+      "style": "Heading1",
+      "text": "9 How we work"
+    },
+    {
+      "id": 297,
+      "style": "",
+      "text": "URL: /how-we-work/"
+    },
+    {
+      "id": 298,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 299,
+      "style": "Heading1",
+      "text": "H1: Clear thinking. Work that gets done."
+    },
+    {
+      "id": 300,
+      "style": "",
+      "text": "We take time to understand the business behind the brief, establish what needs to happen and bring the right people together to deliver it."
+    },
+    {
+      "id": 301,
+      "style": "",
+      "text": "You should know what we're recommending, why it matters and who is responsible at every stage."
+    },
+    {
+      "id": 302,
+      "style": "Heading2",
+      "text": "Process"
+    },
+    {
+      "id": 303,
+      "style": "Heading2",
+      "text": "H2: Start with the real situation."
+    },
+    {
+      "id": 304,
+      "style": "",
+      "text": "We listen to the people involved, review the information available and look at how the business or project works in practice. We want to understand the ambition, the pressures and what has already been tried."
+    },
+    {
+      "id": 305,
+      "style": "Heading2",
+      "text": "H2: Agree the priorities."
+    },
+    {
+      "id": 306,
+      "style": "",
+      "text": "We identify where the work will be most useful and explain our recommendations. Together, we establish the scope, responsibilities, budget and measures of progress."
+    },
+    {
+      "id": 307,
+      "style": "Heading2",
+      "text": "H2: Put the plan into practice."
+    },
+    {
+      "id": 308,
+      "style": "",
+      "text": "We organise the agreed work and coordinate the people delivering it. Where a project needs specialist support, we bring that into a clear structure, with Triple Down accountable for our remit."
+    },
+    {
+      "id": 309,
+      "style": "Heading2",
+      "text": "H2: Review and move forward."
+    },
+    {
+      "id": 310,
+      "style": "",
+      "text": "We review the work against the objective, share what has been learned and recommend the next steps. The reporting should help you make decisions about the business."
+    },
+    {
+      "id": 311,
+      "style": "Heading2",
+      "text": "Ways to work together"
+    },
+    {
+      "id": 312,
+      "style": "Heading2",
+      "text": "H2: Support that fits the brief."
+    },
+    {
+      "id": 313,
+      "style": "Heading1",
+      "text": "H3: Strategy and planning"
+    },
+    {
+      "id": 314,
+      "style": "",
+      "text": "For a clear direction before you commit to delivery. We help define the opportunity, priorities and practical plan."
+    },
+    {
+      "id": 315,
+      "style": "Heading1",
+      "text": "H3: A defined project"
+    },
+    {
+      "id": 316,
+      "style": "",
+      "text": "For a specific piece of work with agreed objectives and responsibilities, such as a concept, programme, campaign or venue development brief."
+    },
+    {
+      "id": 317,
+      "style": "Heading1",
+      "text": "H3: Ongoing support"
+    },
+    {
+      "id": 318,
+      "style": "",
+      "text": "For work that needs continued attention across planning, delivery and review. We agree the areas we will manage and how we will work with your team."
+    },
+    {
+      "id": 319,
+      "style": "Heading2",
+      "text": "Working relationship"
+    },
+    {
+      "id": 320,
+      "style": "Heading2",
+      "text": "H2: You work with Triple Down."
+    },
+    {
+      "id": 321,
+      "style": "",
+      "text": "We stay responsible for the work we agree to manage, including the specialists we bring into that scope. You get a clear point of contact and a team that explains its decisions."
+    },
+    {
+      "id": 322,
+      "style": "",
+      "text": "When something needs further research or specialist advice, we say so and organise the next step. When a problem arises, we explain what it means and how we propose to resolve it."
+    },
+    {
+      "id": 323,
+      "style": "Heading2",
+      "text": "Questions"
+    },
+    {
+      "id": 324,
+      "style": "Heading2",
+      "text": "H2: Before we start"
+    },
+    {
+      "id": 325,
+      "style": "Heading1",
+      "text": "H3: Do we need a finished brief?"
+    },
+    {
+      "id": 326,
+      "style": "",
+      "text": "No. Tell us what you're working on and what you want to improve. We can help clarify the brief before agreeing the work."
+    },
+    {
+      "id": 327,
+      "style": "Heading1",
+      "text": "H3: Can you work alongside our existing team?"
+    },
+    {
+      "id": 328,
+      "style": "",
+      "text": "Yes. We establish where our involvement adds value and how responsibilities fit together, whether that means working with your venue team, internal marketing team or external partners."
+    },
+    {
+      "id": 329,
+      "style": "Heading1",
+      "text": "H3: Can we commission one part of the offer?"
+    },
+    {
+      "id": 330,
+      "style": "",
+      "text": "Yes. A defined piece of work can be the right starting point. We will also explain where other parts of the business affect it, so the recommendations make sense in context."
+    },
+    {
+      "id": 331,
+      "style": "Heading1",
+      "text": "H3: How is the work priced?"
+    },
+    {
+      "id": 332,
+      "style": "",
+      "text": "We put forward a scope and fee based on what the project requires. The proposal sets out the work, responsibilities and any additional costs to agree before delivery begins."
+    },
+    {
+      "id": 333,
+      "style": "Heading2",
+      "text": "H2: Let's establish the right starting point."
+    },
+    {
+      "id": 334,
+      "style": "",
+      "text": "Tell us where you are now and where you want to get to."
+    },
+    {
+      "id": 335,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 336,
+      "style": "Heading2",
+      "text": "Optional Blueprint module"
+    },
+    {
+      "id": 337,
+      "style": "Heading2",
+      "text": "H2: Start with a Blueprint."
+    },
+    {
+      "id": 338,
+      "style": "",
+      "text": "Our Blueprint gives your business a clear direction before the next stage of activity. We look at the offer, audience, positioning and practical priorities, then turn the findings into a plan your team can use."
+    },
+    {
+      "id": 339,
+      "style": "",
+      "text": "The scope is agreed around your business and the decisions you need to make."
+    },
+    {
+      "id": 340,
+      "style": "",
+      "text": "Button: Ask us about the Blueprint"
+    },
+    {
+      "id": 341,
+      "style": "Heading1",
+      "text": "10 About"
+    },
+    {
+      "id": 342,
+      "style": "",
+      "text": "URL: /about/"
+    },
+    {
+      "id": 343,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 344,
+      "style": "Heading1",
+      "text": "H1: Culture-led. Commercially minded. Built to deliver."
+    },
+    {
+      "id": 345,
+      "style": "",
+      "text": "We're Triple Down, a hospitality and events agency based in Leicester."
+    },
+    {
+      "id": 346,
+      "style": "",
+      "text": "We work with the people behind venues, brands, festivals and cultural projects, connecting creative ideas with the structure needed to make them work."
+    },
+    {
+      "id": 347,
+      "style": "",
+      "text": "Our experience comes from being part of the industry. We understand the decisions that shape a programme, the demands of running a room and the work that happens before anyone arrives."
+    },
+    {
+      "id": 348,
+      "style": "Heading2",
+      "text": "Point of view"
+    },
+    {
+      "id": 349,
+      "style": "Heading2",
+      "text": "H2: Growth should strengthen what people care about."
+    },
+    {
+      "id": 350,
+      "style": "",
+      "text": "The character of a venue or event comes from its people, ideas and community. As the business develops, that character needs to be supported by clear decisions and a workable operation."
+    },
+    {
+      "id": 351,
+      "style": "",
+      "text": "We help bring those things together. Our work can span positioning, programming, operations, marketing and partnerships, always with an understanding of the wider business."
+    },
+    {
+      "id": 352,
+      "style": "",
+      "text": "We take culture seriously. We take the budget, the process and the detail seriously too."
+    },
+    {
+      "id": 353,
+      "style": "Heading2",
+      "text": "Name and principles"
+    },
+    {
+      "id": 354,
+      "style": "Heading2",
+      "text": "H2: Why Triple Down?"
+    },
+    {
+      "id": 355,
+      "style": "",
+      "text": "To double down is to commit. Triple Down means going one better: taking ownership, working through the detail and seeing the job through."
+    },
+    {
+      "id": 356,
+      "style": "",
+      "text": "That is the standard we bring to the people and projects we work with."
+    },
+    {
+      "id": 357,
+      "style": "Heading2",
+      "text": "H2: What that means in practice"
+    },
+    {
+      "id": 358,
+      "style": "Heading1",
+      "text": "H3: We work with people."
+    },
+    {
+      "id": 359,
+      "style": "",
+      "text": "We listen to the people closest to the business, respect their knowledge and bring specialists into a shared plan."
+    },
+    {
+      "id": 360,
+      "style": "Heading1",
+      "text": "H3: We explain the thinking."
+    },
+    {
+      "id": 361,
+      "style": "",
+      "text": "Our recommendations have a reason behind them. We make that reasoning clear so you can assess the direction and make informed decisions."
+    },
+    {
+      "id": 362,
+      "style": "Heading1",
+      "text": "H3: We follow through."
+    },
+    {
+      "id": 363,
+      "style": "",
+      "text": "We take responsibility for the work within our scope, stay close to the detail and address problems as they arise."
+    },
+    {
+      "id": 364,
+      "style": "Heading1",
+      "text": "H3: We think beyond the next event."
+    },
+    {
+      "id": 365,
+      "style": "",
+      "text": "The immediate work should contribute to a business or project that can keep developing. That means considering the processes and relationships needed after launch."
+    },
+    {
+      "id": 366,
+      "style": "Heading2",
+      "text": "Team and experience"
+    },
+    {
+      "id": 367,
+      "style": "Heading2",
+      "text": "H2: The people behind the work."
+    },
+    {
+      "id": 368,
+      "style": "",
+      "text": "We bring together experience across hospitality, music, events and communication. Our work is shaped by practical involvement in the industry and a shared commitment to doing the job properly."
+    },
+    {
+      "id": 369,
+      "style": "",
+      "text": "Biography structure for completion: [Name] / [Approved role]. [Name] works across [two or three verified areas]. Their experience includes [specific, attributable work]. At Triple Down, they are responsible for [confirmed remit]."
+    },
+    {
+      "id": 370,
+      "style": "Heading2",
+      "text": "Optional numerical evidence"
+    },
+    {
+      "id": 371,
+      "style": "Heading2",
+      "text": "H2: Experience behind Triple Down."
+    },
+    {
+      "id": 372,
+      "style": "",
+      "text": "Between them, our founding team has delivered more than 500 events and booked over 100 headline artists. Their experience includes running a venue, a radio station and a record label."
+    },
+    {
+      "id": 373,
+      "style": "",
+      "text": "Optional separate project line: The team's experience includes a sold-out show at a 3,000-capacity venue."
+    },
+    {
+      "id": 374,
+      "style": "Heading2",
+      "text": "Closing"
+    },
+    {
+      "id": 375,
+      "style": "Heading2",
+      "text": "H2: Have something worth building?"
+    },
+    {
+      "id": 376,
+      "style": "",
+      "text": "Let's talk about the business, the people and what needs to happen next."
+    },
+    {
+      "id": 377,
+      "style": "",
+      "text": "Primary button: Talk to us"
+    },
+    {
+      "id": 378,
+      "style": "",
+      "text": "Secondary link: Explore our projects"
+    },
+    {
+      "id": 379,
+      "style": "Heading1",
+      "text": "11 Clients"
+    },
+    {
+      "id": 380,
+      "style": "Heading2",
+      "text": "Clients page"
+    },
+    {
+      "id": 381,
+      "style": "",
+      "text": "URL: /clients/"
+    },
+    {
+      "id": 382,
+      "style": "Heading1",
+      "text": "H1: Our clients."
+    },
+    {
+      "id": 383,
+      "style": "",
+      "text": "The venues, hospitality businesses and cultural projects we work with."
+    },
+    {
+      "id": 384,
+      "style": "",
+      "text": "Client names: Merchants Yard / Moonshine Speakeasy / Daal & Bass / Doppler Studio / Doppler Radio"
+    },
+    {
+      "id": 385,
+      "style": "",
+      "text": "Closing line: See what we've been working on together."
+    },
+    {
+      "id": 386,
+      "style": "",
+      "text": "Link: Explore our projects"
+    },
+    {
+      "id": 387,
+      "style": "Heading1",
+      "text": "12 Projects"
+    },
+    {
+      "id": 388,
+      "style": "Heading2",
+      "text": "Projects page"
+    },
+    {
+      "id": 389,
+      "style": "",
+      "text": "URL: /projects/"
+    },
+    {
+      "id": 390,
+      "style": "Heading1",
+      "text": "H1: Projects."
+    },
+    {
+      "id": 391,
+      "style": "",
+      "text": "Stories from our work across hospitality, events and culture. The brief, the thinking and the details that bring each project together."
+    },
+    {
+      "id": 392,
+      "style": "",
+      "text": "Category: Websites / Copywriting"
+    },
+    {
+      "id": 393,
+      "style": "",
+      "text": "Client: Moonshine Speakeasy"
+    },
+    {
+      "id": 394,
+      "style": "",
+      "text": "Title: Moonshine: a website that feels like the venue"
+    },
+    {
+      "id": 395,
+      "style": "",
+      "text": "Excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search."
+    },
+    {
+      "id": 396,
+      "style": "",
+      "text": "Link: Read the project"
+    },
+    {
+      "id": 397,
+      "style": "",
+      "text": "Closing H2: Have a project in mind?"
+    },
+    {
+      "id": 398,
+      "style": "",
+      "text": "Tell us what you're working towards and where you need support."
+    },
+    {
+      "id": 399,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 400,
+      "style": "Heading1",
+      "text": "13 Project article - Moonshine website"
+    },
+    {
+      "id": 401,
+      "style": "",
+      "text": "URL: /projects/moonshine-website/"
+    },
+    {
+      "id": 402,
+      "style": "",
+      "text": "Client: Moonshine Speakeasy"
+    },
+    {
+      "id": 403,
+      "style": "",
+      "text": "Category: Websites / Copywriting"
+    },
+    {
+      "id": 404,
+      "style": "",
+      "text": "Project focus: Bespoke website design and build; full copy rewrite; customer journey; SEO objectives."
+    },
+    {
+      "id": 405,
+      "style": "Heading1",
+      "text": "H1: Moonshine: a website that feels like the venue"
+    },
+    {
+      "id": 406,
+      "style": "",
+      "text": "Moonshine has a distinct character. Cocktails, live music and late nights in an intimate Leicester setting. Its website needed to give people a sense of that experience before they arrived."
+    },
+    {
+      "id": 407,
+      "style": "",
+      "text": "We designed and built a bespoke website for the venue, with a complete design overhaul and a full rewrite of the copy. The brief was to create a more premium, on-brand presence, make the customer journey easier to navigate and support its visibility in search."
+    },
+    {
+      "id": 408,
+      "style": "Heading2",
+      "text": "H2: The guest experience starts online"
+    },
+    {
+      "id": 409,
+      "style": "",
+      "text": "For a hospitality business, the website is part of the welcome. It helps people decide whether a venue feels right for them, what kind of visit to plan and what they need to know before booking."
+    },
+    {
+      "id": 410,
+      "style": "",
+      "text": "That matters at Moonshine, where guests can arrive with quite different plans. Someone coming for a live performance needs different information from a group arranging drinks or a person enquiring about private hire. Each should be able to recognise the experience they are looking for."
+    },
+    {
+      "id": 411,
+      "style": "Heading2",
+      "text": "H2: Bringing the design and words together"
+    },
+    {
+      "id": 412,
+      "style": "",
+      "text": "The project covered both the design and the copy, so we could develop them as one connected experience."
+    },
+    {
+      "id": 413,
+      "style": "",
+      "text": "The design needed to carry Moonshine's character through the site, giving visitors a consistent sense of the place as they explored its different offers."
+    },
+    {
+      "id": 414,
+      "style": "",
+      "text": "The rewrite had an equally practical job. The language needed to carry the atmosphere, explain the different offers and make the next step clear. An introduction to the speakeasy, an event listing and a private-hire enquiry all serve different purposes, but they should still feel like the same business speaking."
+    },
+    {
+      "id": 415,
+      "style": "",
+      "text": "That balance shaped the copy: enough personality to reflect Moonshine, with the clarity people need to plan a visit."
+    },
+    {
+      "id": 416,
+      "style": "Heading2",
+      "text": "H2: Helping people find their kind of night"
+    },
+    {
+      "id": 417,
+      "style": "",
+      "text": "The new site brings together the programme, table bookings, brunch and private hire, with dedicated routes for the different ways people use the venue."
+    },
+    {
+      "id": 418,
+      "style": "",
+      "text": "The What's On page lets visitors explore events by category and search by artist or genre. The table-booking page explains the different areas of Moonshine, helping guests understand their options before choosing where to sit. Private hire has its own information and enquiry route for people planning an occasion."
+    },
+    {
+      "id": 419,
+      "style": "",
+      "text": "Those details connect the appeal of the venue with the decisions a guest needs to make. The website can introduce the experience and help someone take the next step, whether that is choosing a performance, arranging a table or discussing an event."
+    },
+    {
+      "id": 420,
+      "style": "Heading2",
+      "text": "H2: Giving search a place in the brief"
+    },
+    {
+      "id": 421,
+      "style": "",
+      "text": "Improving SEO was an objective alongside the design and customer journey. The content needed to describe the venue and its offer clearly, with Moonshine's Leicester location and different experiences easy to understand, while keeping its own tone of voice."
+    },
+    {
+      "id": 422,
+      "style": "",
+      "text": "The completed project gives Moonshine a bespoke website with a fully reworked design and rewritten copy. It brings the venue's identity and practical visitor information together in a more considered online experience."
+    },
+    {
+      "id": 423,
+      "style": "",
+      "text": "Link: Visit the Moonshine website"
+    },
+    {
+      "id": 424,
+      "style": "",
+      "text": "Planning a new website for your venue or hospitality business? Tell us what you want people to experience and what the website needs to help them do."
+    },
+    {
+      "id": 425,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 426,
+      "style": "Heading1",
+      "text": "14 Contact & enquiry"
+    },
+    {
+      "id": 427,
+      "style": "",
+      "text": "URL: /contact/"
+    },
+    {
+      "id": 428,
+      "style": "Heading2",
+      "text": "Opening"
+    },
+    {
+      "id": 429,
+      "style": "Heading1",
+      "text": "H1: Tell us what you're working on."
+    },
+    {
+      "id": 430,
+      "style": "",
+      "text": "A new idea, an established business or a challenge you need to work through. Tell us where you are now and what you want to achieve."
+    },
+    {
+      "id": 431,
+      "style": "",
+      "text": "You don't need a finished brief. A useful starting point is what you are building, what needs to change and where you could use support."
+    },
+    {
+      "id": 432,
+      "style": "",
+      "text": "Direct email label: Prefer to email?"
+    },
+    {
+      "id": 433,
+      "style": "",
+      "text": "Email: [APPROVED ENQUIRY EMAIL]"
+    },
+    {
+      "id": 434,
+      "style": "",
+      "text": "Location line: Based in Leicester."
+    },
+    {
+      "id": 435,
+      "style": "Heading2",
+      "text": "Form fields"
+    },
+    {
+      "id": 436,
+      "style": "",
+      "text": "Project help text: A few lines about the business, the opportunity and what you want to achieve is enough to start."
+    },
+    {
+      "id": 437,
+      "style": "",
+      "text": "Timing help text: An approximate date is fine, or let us know if you're still exploring."
+    },
+    {
+      "id": 438,
+      "style": "",
+      "text": "Budget help text: If you have a working range, share it here. It's fine if this is still being worked out."
+    },
+    {
+      "id": 439,
+      "style": "",
+      "text": "Privacy text: We'll use the details you share to respond to your enquiry. Read our privacy notice for information about how we handle personal data."
+    },
+    {
+      "id": 440,
+      "style": "",
+      "text": "Submit button: Send enquiry"
+    },
+    {
+      "id": 441,
+      "style": "Heading2",
+      "text": "Form states"
+    },
+    {
+      "id": 442,
+      "style": "",
+      "text": "Sending button: Sending..."
+    },
+    {
+      "id": 443,
+      "style": "",
+      "text": "Missing name: Please enter your name."
+    },
+    {
+      "id": 444,
+      "style": "",
+      "text": "Missing email: Please enter your email address."
+    },
+    {
+      "id": 445,
+      "style": "",
+      "text": "Invalid email: Please check your email address."
+    },
+    {
+      "id": 446,
+      "style": "",
+      "text": "Missing message: Please tell us a little about the project."
+    },
+    {
+      "id": 447,
+      "style": "",
+      "text": "Error summary: Please check the highlighted fields."
+    },
+    {
+      "id": 448,
+      "style": "",
+      "text": "Failed submission: Your enquiry hasn't been sent. Please try again, or email us at [APPROVED ENQUIRY EMAIL]."
+    },
+    {
+      "id": 449,
+      "style": "Heading2",
+      "text": "Confirmation page"
+    },
+    {
+      "id": 450,
+      "style": "Heading1",
+      "text": "H1: Thanks for getting in touch."
+    },
+    {
+      "id": 451,
+      "style": "",
+      "text": "We've received your enquiry. We'll review the details and get back to you to discuss the next step."
+    },
+    {
+      "id": 452,
+      "style": "",
+      "text": "In the meantime, you can explore our projects."
+    },
+    {
+      "id": 453,
+      "style": "",
+      "text": "Primary link: Explore our projects"
+    },
+    {
+      "id": 454,
+      "style": "",
+      "text": "Secondary link: Back to the homepage"
+    },
+    {
+      "id": 455,
+      "style": "Heading2",
+      "text": "Enquiry form fields"
+    },
+    {
+      "id": 456,
+      "type": "table",
+      "rows": [
+        [
+          "Field label",
+          "Required",
+          "Type and guidance"
+        ],
+        [
+          "Your name",
+          "Yes",
+          "Text; allow full names naturally"
+        ],
+        [
+          "Email address",
+          "Yes",
+          "Email; do not require a corporate domain"
+        ],
+        [
+          "Business or organisation",
+          "No",
+          "Text"
+        ],
+        [
+          "Website or social profile",
+          "No",
+          "Text or URL; accept a useful profile link"
+        ],
+        [
+          "What would you like help with?",
+          "No",
+          "Multiple choice using the options below"
+        ],
+        [
+          "Tell us about the project",
+          "Yes",
+          "Multi-line text; show the help text below"
+        ],
+        [
+          "When are you looking to get started?",
+          "No",
+          "Short free text; allow uncertainty"
+        ],
+        [
+          "Do you have a budget in mind?",
+          "No",
+          "Short free text; avoid invented minimums"
+        ]
+      ]
+    },
+    {
+      "id": 457,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 458,
+      "style": "Heading1",
+      "text": "15 Shared copy & utility pages"
+    },
+    {
+      "id": 459,
+      "style": "Heading2",
+      "text": "Footer"
+    },
+    {
+      "id": 460,
+      "style": "",
+      "text": "Closing heading: Let's talk about what comes next."
+    },
+    {
+      "id": 461,
+      "style": "",
+      "text": "Button: Talk to us"
+    },
+    {
+      "id": 462,
+      "style": "",
+      "text": "Agency description: Triple Down is a culture-led hospitality and events agency based in Leicester. We connect programming, brand, operations and marketing with a clear plan for growth."
+    },
+    {
+      "id": 463,
+      "style": "",
+      "text": "Explore: Clients / Projects / Services / How we work / About / Contact"
+    },
+    {
+      "id": 464,
+      "style": "",
+      "text": "Services: Programming & Experience / Growth & Revenue Strategy / Venue & Space Development / Brand & Positioning / Community & Expansion"
+    },
+    {
+      "id": 465,
+      "style": "",
+      "text": "Follow: LinkedIn / Instagram"
+    },
+    {
+      "id": 466,
+      "style": "",
+      "text": "Utility links: Privacy / Cookies / Cookie settings"
+    },
+    {
+      "id": 467,
+      "style": "",
+      "text": "Copyright: © [CURRENT YEAR] [APPROVED LEGAL OR TRADING NAME]"
+    },
+    {
+      "id": 468,
+      "style": "",
+      "text": "Business details: [LEGAL ENTITY AND ANY REQUIRED COMPANY INFORMATION]"
+    },
+    {
+      "id": 469,
+      "style": "Heading2",
+      "text": "Page not found"
+    },
+    {
+      "id": 470,
+      "style": "Heading1",
+      "text": "H1: That page isn't here."
+    },
+    {
+      "id": 471,
+      "style": "",
+      "text": "The link may have changed. You can head back to the homepage, explore our projects or get in touch."
+    },
+    {
+      "id": 472,
+      "style": "",
+      "text": "Primary link: Back to the homepage"
+    },
+    {
+      "id": 473,
+      "style": "",
+      "text": "Secondary links: Explore our projects / Talk to us"
+    },
+    {
+      "id": 474,
+      "style": "Heading2",
+      "text": "Navigation and media controls"
+    },
+    {
+      "id": 475,
+      "style": "",
+      "text": "Website copy: Open menu / Close menu / Skip to content / Play video / Pause video / Back to projects / Previous project / Next project"
+    },
+    {
+      "id": 476,
+      "style": "Heading2",
+      "text": "Privacy and cookie content"
+    },
+    {
+      "id": 477,
+      "style": "Heading2",
+      "text": "Conditional cookie interface copy"
+    },
+    {
+      "id": 478,
+      "style": "",
+      "text": "Heading: Your cookie choices"
+    },
+    {
+      "id": 479,
+      "style": "",
+      "text": "We use essential cookies to make the website work. With your permission, we'd also like to use analytics cookies to understand how the site is used. You can change your choices at any time in Cookie settings."
+    },
+    {
+      "id": 480,
+      "style": "",
+      "text": "Buttons: Accept optional cookies / Reject optional cookies / Choose settings"
+    },
+    {
+      "id": 481,
+      "style": "",
+      "text": "Settings heading: Choose which cookies to allow"
+    },
+    {
+      "id": 482,
+      "style": "",
+      "text": "Essential cookies: These support the website's core functions and are always on."
+    },
+    {
+      "id": 483,
+      "style": "",
+      "text": "Analytics cookies: These help us understand how visitors use the site. They are off until you choose to allow them."
+    },
+    {
+      "id": 484,
+      "style": "",
+      "text": "Settings buttons: Save my choices / Reject optional cookies"
+    },
+    {
+      "id": 485,
+      "style": "",
+      "text": "Policy link: Read our cookie notice"
+    },
+    {
+      "id": 486,
+      "style": "Heading1",
+      "text": "16 Optional future service pages"
+    },
+    {
+      "id": 487,
+      "style": "",
+      "text": "These pages can be used if Triple Down wants to create more specific service routes in future. They are copy options, not required launch pages."
+    },
+    {
+      "id": 488,
+      "style": "Heading2",
+      "text": "Hospitality marketing"
+    },
+    {
+      "id": 489,
+      "style": "",
+      "text": "URL: /services/hospitality-marketing/"
+    },
+    {
+      "id": 490,
+      "style": "Heading1",
+      "text": "H1: Hospitality marketing"
+    },
+    {
+      "id": 491,
+      "style": "",
+      "text": "Give people a clear reason to visit, then make it easy to take the next step."
+    },
+    {
+      "id": 492,
+      "style": "",
+      "text": "We help hospitality businesses connect their positioning, programme and customer experience with the way they communicate. From content planning to ticket and sales campaigns, we build marketing around what the business needs to achieve and what its audience cares about."
+    },
+    {
+      "id": 493,
+      "style": "Heading2",
+      "text": "H2: Make the offer easier to understand"
+    },
+    {
+      "id": 494,
+      "style": "",
+      "text": "A venue can have plenty happening and still struggle to explain why someone should choose it. We look at the offer, the audience and the journey from discovering the venue to booking or buying."
+    },
+    {
+      "id": 495,
+      "style": "",
+      "text": "That gives the work a clear purpose: the right message for the right occasion, supported by information people can act on."
+    },
+    {
+      "id": 496,
+      "style": "Heading2",
+      "text": "H2: Build a system your team can use"
+    },
+    {
+      "id": 497,
+      "style": "",
+      "text": "Depending on the agreed scope, our work can include:"
+    },
+    {
+      "id": 498,
+      "style": "ListBullet",
+      "text": "Content strategy and delivery shaped around the venue's priorities."
+    },
+    {
+      "id": 499,
+      "style": "ListBullet",
+      "text": "Campaign and social planning for launches, programmes and seasonal activity."
+    },
+    {
+      "id": 500,
+      "style": "ListBullet",
+      "text": "Marketing workflows with clear responsibilities and approval stages."
+    },
+    {
+      "id": 501,
+      "style": "ListBullet",
+      "text": "Ticket and sales strategy that connects the offer with the route to purchase."
+    },
+    {
+      "id": 502,
+      "style": "ListBullet",
+      "text": "Performance tracking to inform the next round of activity."
+    },
+    {
+      "id": 503,
+      "style": "Heading2",
+      "text": "H2: Keep the business in view"
+    },
+    {
+      "id": 504,
+      "style": "",
+      "text": "We consider what marketing is contributing to the wider operation. That might mean more enquiries for a quieter trading period, a clearer launch campaign or better visibility of which activity leads to bookings. We agree the objectives and available measures with you before reporting against them."
+    },
+    {
+      "id": 505,
+      "style": "Heading2",
+      "text": "H2: Frequently asked questions"
+    },
+    {
+      "id": 506,
+      "style": "",
+      "text": "Can you work with our existing marketing team?"
+    },
+    {
+      "id": 507,
+      "style": "",
+      "text": "Yes. We can agree a role alongside your team, providing direction, delivery or support with specific campaigns. Responsibilities are set out before work begins."
+    },
+    {
+      "id": 508,
+      "style": "",
+      "text": "Do we need ongoing marketing support?"
+    },
+    {
+      "id": 509,
+      "style": "",
+      "text": "That depends on the brief. We can discuss a defined project or an ongoing scope, based on the work required and the capacity you already have."
+    },
+    {
+      "id": 510,
+      "style": "",
+      "text": "Tell us what your marketing needs to achieve."
+    },
+    {
+      "id": 511,
+      "style": "",
+      "text": "Button: Discuss your marketing"
+    },
+    {
+      "id": 512,
+      "style": "Heading2",
+      "text": "Event production"
+    },
+    {
+      "id": 513,
+      "style": "",
+      "text": "URL: /services/event-production/"
+    },
+    {
+      "id": 514,
+      "style": "Heading1",
+      "text": "H1: Event production and management"
+    },
+    {
+      "id": 515,
+      "style": "",
+      "text": "An event takes shape through hundreds of connected decisions. We bring structure to that work, from developing the concept to coordinating the people and practical details behind its delivery."
+    },
+    {
+      "id": 516,
+      "style": "",
+      "text": "We work with venues, hospitality businesses and cultural projects to create events with a clear purpose, a considered audience experience and a plan the delivery team can follow."
+    },
+    {
+      "id": 517,
+      "style": "Heading2",
+      "text": "H2: Start with the experience"
+    },
+    {
+      "id": 518,
+      "style": "",
+      "text": "The format needs to make sense for the audience, the space and the budget. We help define what the event should achieve, how it should feel and what is needed to deliver it."
+    },
+    {
+      "id": 519,
+      "style": "",
+      "text": "That thinking connects the creative idea with decisions about programming, timings and the way people move through the experience."
+    },
+    {
+      "id": 520,
+      "style": "Heading2",
+      "text": "H2: Bring the moving parts together"
+    },
+    {
+      "id": 521,
+      "style": "",
+      "text": "An agreed production scope can include:"
+    },
+    {
+      "id": 522,
+      "style": "ListBullet",
+      "text": "Event concept development and experience planning."
+    },
+    {
+      "id": 523,
+      "style": "ListBullet",
+      "text": "Production planning, schedules and clear delivery responsibilities."
+    },
+    {
+      "id": 524,
+      "style": "ListBullet",
+      "text": "Coordination of the contributors and suppliers within our remit."
+    },
+    {
+      "id": 525,
+      "style": "ListBullet",
+      "text": "Event management and communication between the people delivering it."
+    },
+    {
+      "id": 526,
+      "style": "ListBullet",
+      "text": "A review of the delivery to inform future events."
+    },
+    {
+      "id": 527,
+      "style": "",
+      "text": "We establish who is responsible for each part of the project, including any specialist requirements that need a separate appointment. The venue, suppliers and delivery team should understand their roles before the event takes place."
+    },
+    {
+      "id": 528,
+      "style": "Heading2",
+      "text": "H2: Keep decisions connected"
+    },
+    {
+      "id": 529,
+      "style": "",
+      "text": "Changes to a programme can affect the schedule, costs and audience experience. We keep those connections visible, explain the implications and help resolve decisions while there is time to act on them."
+    },
+    {
+      "id": 530,
+      "style": "Heading2",
+      "text": "H2: Frequently asked questions"
+    },
+    {
+      "id": 531,
+      "style": "",
+      "text": "Can you join a project after the concept has been developed?"
+    },
+    {
+      "id": 532,
+      "style": "",
+      "text": "Yes. We can review the existing plan and agree where production or management support would be useful. The scope depends on what is already in place."
+    },
+    {
+      "id": 533,
+      "style": "",
+      "text": "Do you provide everything an event needs?"
+    },
+    {
+      "id": 534,
+      "style": "",
+      "text": "We agree our responsibilities for each project and identify where suppliers or specialist input are required. The proposal makes clear what we will manage and what sits with other parties."
+    },
+    {
+      "id": 535,
+      "style": "",
+      "text": "Tell us about the event you're planning."
+    },
+    {
+      "id": 536,
+      "style": "",
+      "text": "Button: Discuss your event"
+    },
+    {
+      "id": 537,
+      "style": "Heading2",
+      "text": "Artist booking and programming"
+    },
+    {
+      "id": 538,
+      "style": "",
+      "text": "URL: /services/artist-booking-programming/"
+    },
+    {
+      "id": 539,
+      "style": "Heading1",
+      "text": "H1: Artist booking and programming"
+    },
+    {
+      "id": 540,
+      "style": "",
+      "text": "Good programming gives a venue or event a recognisable identity. It helps people understand what they can expect and gives them a reason to return."
+    },
+    {
+      "id": 541,
+      "style": "",
+      "text": "We develop programmes and support artist bookings around the audience, the space and the commercial brief. Each decision needs to fit the experience you are building, whether that is a single event or a season of activity."
+    },
+    {
+      "id": 542,
+      "style": "Heading2",
+      "text": "H2: Give the programme a clear direction"
+    },
+    {
+      "id": 543,
+      "style": "",
+      "text": "We begin with the purpose of the programme. Who should it reach? What place should it hold in their week or calendar? How does it fit the venue's wider identity?"
+    },
+    {
+      "id": 544,
+      "style": "",
+      "text": "Those questions help establish a direction for the formats, artists and occasions that belong in the programme. They also make it easier to assess new ideas consistently as opportunities arise."
+    },
+    {
+      "id": 545,
+      "style": "Heading2",
+      "text": "H2: Connect creative choices with practical delivery"
+    },
+    {
+      "id": 546,
+      "style": "",
+      "text": "Depending on the brief, our support can include:"
+    },
+    {
+      "id": 547,
+      "style": "ListBullet",
+      "text": "Programming concepts and a coherent calendar of activity."
+    },
+    {
+      "id": 548,
+      "style": "ListBullet",
+      "text": "Artist research and recommendations against an agreed brief."
+    },
+    {
+      "id": 549,
+      "style": "ListBullet",
+      "text": "Booking coordination within the approved scope and budget."
+    },
+    {
+      "id": 550,
+      "style": "ListBullet",
+      "text": "Liaison between the programming and event delivery teams."
+    },
+    {
+      "id": 551,
+      "style": "ListBullet",
+      "text": "Reviewing audience response to inform future programming."
+    },
+    {
+      "id": 552,
+      "style": "",
+      "text": "Artist recommendations are subject to availability, terms and agreement. We discuss the practical implications of a booking alongside its creative fit so the wider plan can develop around it."
+    },
+    {
+      "id": 553,
+      "style": "Heading2",
+      "text": "H2: Build continuity across the calendar"
+    },
+    {
+      "id": 554,
+      "style": "",
+      "text": "A programme should make sense over time. We consider how individual events sit together, where variety is useful and how audiences can move from discovering one event to engaging with the wider venue or brand."
+    },
+    {
+      "id": 555,
+      "style": "Heading2",
+      "text": "H2: Frequently asked questions"
+    },
+    {
+      "id": 556,
+      "style": "",
+      "text": "Can you develop an ongoing venue programme?"
+    },
+    {
+      "id": 557,
+      "style": "",
+      "text": "Yes. We can discuss programming across a season or an agreed period, with the frequency, budget and responsibilities defined around the venue."
+    },
+    {
+      "id": 558,
+      "style": "",
+      "text": "Can you support a single artist booking?"
+    },
+    {
+      "id": 559,
+      "style": "",
+      "text": "Tell us who or what you have in mind. We will establish whether the brief fits our services and what support is required before agreeing a scope."
+    },
+    {
+      "id": 560,
+      "style": "",
+      "text": "Let's talk about the programme you want to build."
+    },
+    {
+      "id": 561,
+      "style": "",
+      "text": "Button: Discuss your programme"
+    },
+    {
+      "id": 562,
+      "style": "Heading2",
+      "text": "Venue management"
+    },
+    {
+      "id": 563,
+      "style": "",
+      "text": "URL: /services/venue-management/"
+    },
+    {
+      "id": 564,
+      "style": "Heading1",
+      "text": "H1: Venue management and operational support"
+    },
+    {
+      "id": 565,
+      "style": "",
+      "text": "A strong venue needs an operation that supports the experience it promises. Clear responsibilities, workable processes and a team that understands the plan all contribute to how the business runs."
+    },
+    {
+      "id": 566,
+      "style": "",
+      "text": "We help venue operators examine how their space works and develop the structure behind its day-to-day delivery. Our involvement is defined around your needs, your existing team and an agreed area of responsibility."
+    },
+    {
+      "id": 567,
+      "style": "Heading2",
+      "text": "H2: Understand where the operation needs support"
+    },
+    {
+      "id": 568,
+      "style": "",
+      "text": "We look at how the venue is organised, how work moves between people and where processes create friction. That could involve preparing a space for a new use, improving coordination or establishing clearer working practices."
+    },
+    {
+      "id": 569,
+      "style": "",
+      "text": "The aim is to identify practical changes the team can understand and use, with priorities that reflect the business and the resources available."
+    },
+    {
+      "id": 570,
+      "style": "Heading2",
+      "text": "H2: Turn the priorities into working processes"
+    },
+    {
+      "id": 571,
+      "style": "",
+      "text": "An agreed scope can include:"
+    },
+    {
+      "id": 572,
+      "style": "ListBullet",
+      "text": "Reviewing the operational structure and distribution of responsibilities."
+    },
+    {
+      "id": 573,
+      "style": "ListBullet",
+      "text": "Developing processes for the way the venue and its team work."
+    },
+    {
+      "id": 574,
+      "style": "ListBullet",
+      "text": "Coordinating the people, processes and day-to-day priorities within our management remit."
+    },
+    {
+      "id": 575,
+      "style": "ListBullet",
+      "text": "Considering how the use of space affects the customer experience."
+    },
+    {
+      "id": 576,
+      "style": "ListBullet",
+      "text": "Connecting operational planning with programming and commercial priorities."
+    },
+    {
+      "id": 577,
+      "style": "",
+      "text": "We explain the purpose of proposed changes and agree who will put them into practice. Where work calls for specialist advice or appointments, those requirements need to be identified separately."
+    },
+    {
+      "id": 578,
+      "style": "Heading2",
+      "text": "H2: Establish clear accountability"
+    },
+    {
+      "id": 579,
+      "style": "",
+      "text": "Your proposal will set out our authority, responsibilities and reporting arrangements. This keeps the relationship clear for the venue operator and everyone involved in delivery. Decisions about management support should reflect the actual level of responsibility being appointed."
+    },
+    {
+      "id": 580,
+      "style": "Heading2",
+      "text": "H2: Frequently asked questions"
+    },
+    {
+      "id": 581,
+      "style": "",
+      "text": "Can you work alongside our existing management team?"
+    },
+    {
+      "id": 582,
+      "style": "",
+      "text": "Yes. We can agree a supporting role around the areas that need attention, with responsibilities clearly divided between Triple Down and your team."
+    },
+    {
+      "id": 583,
+      "style": "",
+      "text": "Does venue management mean you take over the whole business?"
+    },
+    {
+      "id": 584,
+      "style": "",
+      "text": "The scope is agreed for each engagement. A management appointment does not automatically transfer ownership, licences or the operator's responsibilities to Triple Down."
+    },
+    {
+      "id": 585,
+      "style": "",
+      "text": "Tell us where your venue needs support."
+    },
+    {
+      "id": 586,
+      "style": "",
+      "text": "Button: Discuss your venue"
+    },
+    {
+      "id": 587,
+      "style": "Heading1",
+      "text": "17 SEO titles & meta descriptions"
+    },
+    {
+      "id": 588,
+      "style": "",
+      "text": "Proposed metadata for the core pages and first project article. These can be refined once the final domain and launch content are confirmed."
+    },
+    {
+      "id": 589,
+      "type": "table",
+      "rows": [
+        [
+          "Page URL",
+          "SEO title",
+          "Meta description"
+        ],
+        [
+          "/",
+          "Hospitality and Events Agency in Leicester | Triple Down",
+          "Triple Down connects strategy, programming, branding and operations to help hospitality, events and cultural businesses grow. Based in Leicester."
+        ],
+        [
+          "/services/",
+          "Hospitality and Events Services | Triple Down",
+          "Explore Triple Down's services across programming, growth, venue development, brand positioning and community. Find the support your project needs."
+        ],
+        [
+          "/services/programming-experience/",
+          "Event Programming and Experience | Triple Down",
+          "Build a programme with a clear purpose. Triple Down connects event concepts, artist programming and customer experience with your wider business goals."
+        ],
+        [
+          "/services/growth-revenue-strategy/",
+          "Hospitality Growth and Revenue Strategy | Triple Down",
+          "Identify where your hospitality or events business can grow. Triple Down brings commercial priorities, audience understanding and practical planning together."
+        ],
+        [
+          "/services/venue-space-development/",
+          "Venue and Space Development | Triple Down",
+          "Give your venue a clear direction. Triple Down helps shape its concept, use, customer experience and operational approach around a sustainable business."
+        ],
+        [
+          "/services/brand-positioning/",
+          "Hospitality Brand Strategy and Positioning | Triple Down",
+          "Clarify what your hospitality or events brand stands for, who it serves and how it communicates. Discover Triple Down's approach to brand positioning."
+        ],
+        [
+          "/services/community-expansion/",
+          "Community and Partnership Development | Triple Down",
+          "Develop relationships that support your next stage. Triple Down helps hospitality and cultural projects connect communities, partnerships and expansion."
+        ],
+        [
+          "/clients/",
+          "Our Hospitality and Events Clients | Triple Down",
+          "Meet the venues, hospitality businesses and cultural projects we work with, including Moonshine, Merchants Yard, Daal & Bass and Doppler."
+        ],
+        [
+          "/projects/",
+          "Hospitality and Events Projects | Triple Down",
+          "Stories from Triple Down projects across hospitality, events and culture. Explore the briefs, thinking and delivery behind our work."
+        ],
+        [
+          "/how-we-work/",
+          "How We Work | Triple Down",
+          "See how Triple Down turns a business challenge into a practical plan, with clear priorities, responsibilities and a considered approach to delivery."
+        ],
+        [
+          "/about/",
+          "About Our Hospitality and Events Agency | Triple Down",
+          "Meet the thinking behind Triple Down, a culture-led hospitality and events agency in Leicester with practical experience and a commitment to delivery."
+        ],
+        [
+          "/contact/",
+          "Talk to Us | Triple Down",
+          "Tell Triple Down about your venue, hospitality business, event or cultural project. Start a conversation about the support you need and your next step."
+        ]
+      ]
+    },
+    {
+      "id": 590,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 591,
+      "style": "Heading2",
+      "text": "Moonshine project metadata"
+    },
+    {
+      "id": 592,
+      "type": "table",
+      "rows": [
+        [
+          "Page URL",
+          "SEO title",
+          "Meta description"
+        ],
+        [
+          "/projects/moonshine-website/",
+          "Moonshine Website Design and Build | Triple Down",
+          "A bespoke website for Moonshine Speakeasy in Leicester, with a complete design overhaul and copy rewrite shaped around the brand, guest journey and SEO."
+        ]
+      ]
+    },
+    {
+      "id": 593,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 594,
+      "style": "Heading2",
+      "text": "Optional future service metadata"
+    },
+    {
+      "id": 595,
+      "type": "table",
+      "rows": [
+        [
+          "Page URL",
+          "SEO title",
+          "Meta description"
+        ],
+        [
+          "/services/hospitality-marketing/",
+          "Hospitality Marketing Strategy | Triple Down",
+          "Connect your hospitality marketing with a clear proposition and the right audience. Explore Triple Down's approach to communication, content and campaigns."
+        ],
+        [
+          "/services/event-production/",
+          "Event Planning and Production | Triple Down",
+          "Bring your event concept into a practical delivery plan. Explore Triple Down's approach to coordination, production and the experience on the day."
+        ],
+        [
+          "/services/artist-booking-programming/",
+          "Artist Booking and Music Programming | Triple Down",
+          "Shape a music programme that fits your audience, venue and budget. Explore Triple Down's approach to artist booking and programming."
+        ],
+        [
+          "/services/venue-management/",
+          "Venue Management and Operations | Triple Down",
+          "Explore support for the practical running of your venue, from responsibilities and workflows to the customer journey and coordination of delivery."
+        ]
+      ]
+    },
+    {
+      "id": 596,
+      "style": "",
+      "text": ""
+    },
+    {
+      "id": 597,
+      "style": "Heading1",
+      "text": "18 Still to confirm before launch"
+    },
+    {
+      "id": 598,
+      "style": "ListBullet",
+      "text": "Final public business name/legal entity for footer and privacy information."
+    },
+    {
+      "id": 599,
+      "style": "ListBullet",
+      "text": "Final domain and enquiry email address."
+    },
+    {
+      "id": 600,
+      "style": "ListBullet",
+      "text": "Geographic coverage beyond Leicester, if Triple Down wants to state this publicly."
+    },
+    {
+      "id": 601,
+      "style": "ListBullet",
+      "text": "Team names, public job titles and approved biographies for the About page."
+    },
+    {
+      "id": 602,
+      "style": "ListBullet",
+      "text": "Basis and wording for any numerical experience claims, including 500+ events, 100+ headline artists and the 3,000-capacity sold-out show."
+    },
+    {
+      "id": 603,
+      "style": "ListBullet",
+      "text": "Whether the Brand, Experience & Growth Blueprint should be named as a public offer and where it sits within the customer journey."
+    },
+    {
+      "id": 604,
+      "style": "ListBullet",
+      "text": "Approved Moonshine website screenshots and any collaborator credits for the first Projects article."
+    },
+    {
+      "id": 605,
+      "style": "ListBullet",
+      "text": "The next project story to publish after Moonshine, once Triple Down's exact remit and publishable evidence are confirmed."
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "start": 13,
+      "end": 62,
+      "seoTitle": "Hospitality and Events Agency in Leicester | Triple Down",
+      "description": "Triple Down connects strategy, programming, branding and operations to help hospitality, events and cultural businesses grow. Based in Leicester."
+    },
+    {
+      "path": "/services/",
+      "start": 65,
+      "end": 116,
+      "seoTitle": "Hospitality and Events Services | Triple Down",
+      "description": "Explore Triple Down's services across programming, growth, venue development, brand positioning and community. Find the support your project needs."
+    },
+    {
+      "path": "/services/programming-experience/",
+      "start": 119,
+      "end": 151,
+      "seoTitle": "Event Programming and Experience | Triple Down",
+      "description": "Build a programme with a clear purpose. Triple Down connects event concepts, artist programming and customer experience with your wider business goals."
+    },
+    {
+      "path": "/services/growth-revenue-strategy/",
+      "start": 154,
+      "end": 190,
+      "seoTitle": "Hospitality Growth and Revenue Strategy | Triple Down",
+      "description": "Identify where your hospitality or events business can grow. Triple Down brings commercial priorities, audience understanding and practical planning together."
+    },
+    {
+      "path": "/services/venue-space-development/",
+      "start": 193,
+      "end": 225,
+      "seoTitle": "Venue and Space Development | Triple Down",
+      "description": "Give your venue a clear direction. Triple Down helps shape its concept, use, customer experience and operational approach around a sustainable business."
+    },
+    {
+      "path": "/services/brand-positioning/",
+      "start": 228,
+      "end": 260,
+      "seoTitle": "Hospitality Brand Strategy and Positioning | Triple Down",
+      "description": "Clarify what your hospitality or events brand stands for, who it serves and how it communicates. Discover Triple Down's approach to brand positioning."
+    },
+    {
+      "path": "/services/community-expansion/",
+      "start": 263,
+      "end": 295,
+      "seoTitle": "Community and Partnership Development | Triple Down",
+      "description": "Develop relationships that support your next stage. Triple Down helps hospitality and cultural projects connect communities, partnerships and expansion."
+    },
+    {
+      "path": "/how-we-work/",
+      "start": 298,
+      "end": 335,
+      "seoTitle": "How We Work | Triple Down",
+      "description": "See how Triple Down turns a business challenge into a practical plan, with clear priorities, responsibilities and a considered approach to delivery."
+    },
+    {
+      "path": "/about/",
+      "start": 343,
+      "end": 378,
+      "seoTitle": "About Our Hospitality and Events Agency | Triple Down",
+      "description": "Meet the thinking behind Triple Down, a culture-led hospitality and events agency in Leicester with practical experience and a commitment to delivery."
+    },
+    {
+      "path": "/clients/",
+      "start": 382,
+      "end": 386,
+      "seoTitle": "Our Hospitality and Events Clients | Triple Down",
+      "description": "Meet the venues, hospitality businesses and cultural projects we work with, including Moonshine, Merchants Yard, Daal & Bass and Doppler."
+    },
+    {
+      "path": "/projects/",
+      "start": 390,
+      "end": 399,
+      "seoTitle": "Hospitality and Events Projects | Triple Down",
+      "description": "Stories from Triple Down projects across hospitality, events and culture. Explore the briefs, thinking and delivery behind our work."
+    },
+    {
+      "path": "/projects/moonshine-website/",
+      "start": 402,
+      "end": 425,
+      "seoTitle": "Moonshine Website Design and Build | Triple Down",
+      "description": "A bespoke website for Moonshine Speakeasy in Leicester, with a complete design overhaul and copy rewrite shaped around the brand, guest journey and SEO."
+    },
+    {
+      "path": "/contact/",
+      "start": 428,
+      "end": 456,
+      "seoTitle": "Talk to Us | Triple Down",
+      "description": "Tell Triple Down about your venue, hospitality business, event or cultural project. Start a conversation about the support you need and your next step."
+    }
+  ],
+  "sections": [
+    {
+      "number": 1,
+      "start": 6,
+      "end": 11,
+      "title": "1 Website structure"
+    },
+    {
+      "number": 2,
+      "start": 12,
+      "end": 62,
+      "title": "2 Home page"
+    },
+    {
+      "number": 3,
+      "start": 63,
+      "end": 116,
+      "title": "3 Services overview"
+    },
+    {
+      "number": 4,
+      "start": 117,
+      "end": 151,
+      "title": "4 Programming & Experience"
+    },
+    {
+      "number": 5,
+      "start": 152,
+      "end": 190,
+      "title": "5 Growth & Revenue Strategy"
+    },
+    {
+      "number": 6,
+      "start": 191,
+      "end": 225,
+      "title": "6 Venue & Space Development"
+    },
+    {
+      "number": 7,
+      "start": 226,
+      "end": 260,
+      "title": "7 Brand & Positioning"
+    },
+    {
+      "number": 8,
+      "start": 261,
+      "end": 295,
+      "title": "8 Community & Expansion"
+    },
+    {
+      "number": 9,
+      "start": 296,
+      "end": 340,
+      "title": "9 How we work"
+    },
+    {
+      "number": 10,
+      "start": 341,
+      "end": 378,
+      "title": "10 About"
+    },
+    {
+      "number": 11,
+      "start": 379,
+      "end": 386,
+      "title": "11 Clients"
+    },
+    {
+      "number": 12,
+      "start": 387,
+      "end": 399,
+      "title": "12 Projects"
+    },
+    {
+      "number": 13,
+      "start": 400,
+      "end": 425,
+      "title": "13 Project article - Moonshine website"
+    },
+    {
+      "number": 14,
+      "start": 426,
+      "end": 457,
+      "title": "14 Contact & enquiry"
+    },
+    {
+      "number": 15,
+      "start": 458,
+      "end": 485,
+      "title": "15 Shared copy & utility pages"
+    },
+    {
+      "number": 16,
+      "start": 486,
+      "end": 586,
+      "title": "16 Optional future service pages"
+    },
+    {
+      "number": 17,
+      "start": 587,
+      "end": 596,
+      "title": "17 SEO titles & meta descriptions"
+    },
+    {
+      "number": 18,
+      "start": 597,
+      "end": 605,
+      "title": "18 Still to confirm before launch"
+    }
+  ],
+  "optionalSections": [
+    {
+      "id": "blueprint",
+      "path": "/how-we-work/",
+      "start": 336,
+      "end": 340,
+      "status": "optional",
+      "title": "Optional Blueprint module"
+    },
+    {
+      "id": "numerical-experience",
+      "path": "/about/",
+      "start": 370,
+      "end": 373,
+      "status": "optional-unverified",
+      "title": "Optional numerical evidence"
+    },
+    {
+      "id": "cookie-interface",
+      "path": null,
+      "start": 477,
+      "end": 485,
+      "status": "conditional",
+      "title": "Conditional cookie interface copy"
+    },
+    {
+      "id": "future-service-pages",
+      "path": null,
+      "start": 486,
+      "end": 586,
+      "status": "optional",
+      "title": "16 Optional future service pages"
+    },
+    {
+      "id": "future-service-metadata",
+      "path": null,
+      "start": 594,
+      "end": 595,
+      "status": "optional",
+      "title": "Optional future service metadata"
+    }
+  ],
+  "pendingConfirmations": [
+    {
+      "id": 598,
+      "text": "Final public business name/legal entity for footer and privacy information.",
+      "status": "pending",
+      "relatedBlockIds": [
+        467,
+        468
+      ],
+      "placeholderBlockIds": [
+        467,
+        468
+      ]
+    },
+    {
+      "id": 599,
+      "text": "Final domain and enquiry email address.",
+      "status": "pending",
+      "relatedBlockIds": [
+        433,
+        448
+      ],
+      "placeholderBlockIds": [
+        433,
+        448
+      ]
+    },
+    {
+      "id": 600,
+      "text": "Geographic coverage beyond Leicester, if Triple Down wants to state this publicly.",
+      "status": "pending",
+      "relatedBlockIds": []
+    },
+    {
+      "id": 601,
+      "text": "Team names, public job titles and approved biographies for the About page.",
+      "status": "pending",
+      "relatedBlockIds": [
+        366,
+        367,
+        368,
+        369
+      ],
+      "placeholderBlockIds": [
+        369
+      ]
+    },
+    {
+      "id": 602,
+      "text": "Basis and wording for any numerical experience claims, including 500+ events, 100+ headline artists and the 3,000-capacity sold-out show.",
+      "status": "pending",
+      "relatedBlockIds": [
+        370,
+        371,
+        372,
+        373
+      ]
+    },
+    {
+      "id": 603,
+      "text": "Whether the Brand, Experience & Growth Blueprint should be named as a public offer and where it sits within the customer journey.",
+      "status": "pending",
+      "relatedBlockIds": [
+        336,
+        337,
+        338,
+        339,
+        340
+      ]
+    },
+    {
+      "id": 604,
+      "text": "Approved Moonshine website screenshots and any collaborator credits for the first Projects article.",
+      "status": "pending",
+      "relatedBlockIds": [
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425
+      ]
+    },
+    {
+      "id": 605,
+      "text": "The next project story to publish after Moonshine, once Triple Down's exact remit and publishable evidence are confirmed.",
+      "status": "pending",
+      "relatedBlockIds": [
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399
+      ]
+    }
+  ]
+}

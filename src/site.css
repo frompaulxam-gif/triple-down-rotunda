@@ -829,7 +829,11 @@ body.agency-site {
 }
 
 .proof-image {
-  margin-block: 10px 64px;
+  margin: 10px 0 64px;
+}
+
+.page-body > .primary-button {
+  margin: 12px 24px 12px 0;
 }
 
 .image-pair {

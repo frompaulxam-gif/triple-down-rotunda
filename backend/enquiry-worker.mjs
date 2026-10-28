@@ -195,7 +195,7 @@ export function createMessage(enquiry, id) {
   ].join('\r\n');
 }
 
-export async function sendEnquiry(enquiry, env) {
+export async function sendEnquiry(enquiry, env, id = crypto.randomUUID()) {
   const socket = connect({ hostname: 'mail-eu.smtp2go.com', port: 465 }, { secureTransport: 'on', allowHalfOpen: false });
   const reader = socket.readable.getReader();
   const writer = socket.writable.getWriter();
@@ -254,7 +254,6 @@ export async function sendEnquiry(enquiry, env) {
     await command(`MAIL FROM:<${SENDER}>`, [250]);
     await command(`RCPT TO:<${RECIPIENT}>`, [250, 251]);
     await command('DATA', [354]);
-    const id = crypto.randomUUID();
     // Dot-stuff the complete MIME message even though its body is base64 encoded.
     const data = createMessage(enquiry, id).replace(/^\./gm, '..');
     await within(writer.write(encoder.encode(data + '\r\n.\r\n')), deadline);
@@ -296,13 +295,14 @@ export default {
       if (url.pathname === '/nonce') return response(origin, 200, { ok: true, ...await issueNonce(origin, env.SMTP_PASSWORD) });
       const enquiry = validateEnquiry(await readJson(request));
       await consumeNonce(enquiry.nonce, origin, env.SMTP_PASSWORD);
+      const attemptId = enquiry.nonce.split('.')[1];
       let id;
-      try { id = await sendEnquiry(enquiry, env); }
-      catch { throw new FormError(502, 'delivery_not_confirmed', 'We could not confirm sending. Please email systems@tripledown.group and mention that you tried the form.'); }
+      try { id = await sendEnquiry(enquiry, env, attemptId); }
+      catch { const error = new FormError(502, 'delivery_not_confirmed', 'We could not confirm sending. Please email systems@tripledown.group and mention that you tried the form.');error.id=attemptId;throw error; }
       return response(origin, 200, { ok: true, id });
     } catch (error) {
       if (!(error instanceof FormError)) error = new FormError(503, 'temporarily_unavailable', 'The enquiry service is temporarily unavailable. Please email systems@tripledown.group.');
-      return response(origin, error.status, { ok: false, error: error.code, message: error.message, ...(error.fields ? { fields: error.fields } : {}) }, error.status === 429 ? { 'Retry-After': '60' } : {});
+      return response(origin, error.status, { ok: false, error: error.code, message: error.message, ...(error.fields ? { fields: error.fields } : {}), ...(error.id ? { id: error.id } : {}) }, error.status === 429 ? { 'Retry-After': '60' } : {});
     }
   },
 };

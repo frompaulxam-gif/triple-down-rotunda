@@ -214,3 +214,14 @@ test('SMTP rejection, malformed greeting and timeout never report success and al
     assert.equal(mock.closeCount, 1);
   }
 });
+
+test('a rejected final acknowledgement returns the same attempt reference used in Message-ID', async () => {
+  const mock=smtpMock({finalReply:'451 Please try later\r\n'});
+  const worker=(await loadWorker(mock)).default;
+  const bindings=env();const body=await freshEnquiry(worker,bindings,{test:true});
+  const expected=body.nonce.split('.')[1];
+  const result=await worker.fetch(request('/enquiry',{body}),bindings);const json=await result.json();
+  assert.equal(result.status,502);assert.equal(json.error,'delivery_not_confirmed');assert.equal(json.id,expected);
+  const mime=mock.writes.find(value=>value.startsWith('From:'));
+  assert.ok(mime.includes(`Message-ID: <${expected}@morecro.com>`));
+});

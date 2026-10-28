@@ -582,6 +582,21 @@ body.agency-site {
   object-fit: contain;
 }
 
+.client-item .client-mark-dark {
+  filter: brightness(0);
+}
+
+.client-item .client-wordmark {
+  display: flex;
+  min-height: 70px;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -.04em;
+}
+
 .client-item :is(h2, h3, .client-name) {
   margin: 0;
   font-family: Archivo, Arial, sans-serif;

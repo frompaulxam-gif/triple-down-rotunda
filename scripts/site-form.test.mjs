@@ -19,6 +19,7 @@ class Element {
 }
 function harness(post,{storageBlocked=false,nonceResponse,values={},manualTimers=false}={}){
   const button=new Element(),errors=new Element(),status=new Element(),form=new Element();
+  button.disabled=true;
   form.dataset={endpoint:'https://enquiry.example'};
   const fields={name:'Paul',email:'paul@example.com',message:'A real project enquiry',...values};
   const inputs=Object.fromEntries(Object.keys(fields).map(key=>[key,new Element()]));

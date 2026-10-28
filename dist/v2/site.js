@@ -65,6 +65,8 @@
       }catch{uncertain=attempted;showErrors({},uncertain?`We could not confirm delivery. Please email ${config.email} and mention that you tried the form. Reference: ${attemptId}. Avoid resending until the result is checked.`:`Your enquiry hasn't been sent. Please try again, or email us at ${config.email}.`);nonce=null;}
       finally{busy=false;button.disabled=uncertain||completed;button.textContent=completed?'Enquiry sent':uncertain?'Check delivery before retrying':'Send enquiry';}
     });
+    // The static form stays non-submittable if this controller cannot load.
+    button.disabled=!endpoint;
   }
   const thanks=document.querySelector('#thanks-heading');
   if(thanks){try{const receipt=JSON.parse(sessionStorage.getItem('tdg-enquiry-receipt')||'null');if(receipt?.id&&Date.now()-receipt.time<30*60*1000){thanks.textContent='Thanks for getting in touch.';document.querySelector('#thanks-status').textContent="We've received your enquiry. We'll review the details and get back to you to discuss the next step.";}}catch{}}

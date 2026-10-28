@@ -9,11 +9,13 @@ root=Path(__file__).resolve().parents[1];dist=root/'dist'
 config=json.loads((root/'src/site-config.json').read_text());brief=json.loads((root/'src/brief-content.json').read_text())
 base=config['previewOrigin']+config['previewBase'].removesuffix('v2/')
 class Scan(HTMLParser):
- def __init__(self):super().__init__();self.refs=[];self.h1=0;self.ids=[];self.text=[];self.fields=[];self.meta={};self.in_script=False
+ def __init__(self):super().__init__();self.refs=[];self.h1=0;self.ids=[];self.text=[];self.fields=[];self.forms=[];self.buttons=[];self.meta={};self.in_script=False
  def handle_starttag(self,t,attrs):
   a=dict(attrs)
   if t=='h1':self.h1+=1
   if t=='script':self.in_script=True
+  if t=='form':self.forms.append(a)
+  if t=='button':self.buttons.append(a)
   if 'id'in a:self.ids.append(a['id'])
   if t in ['input','textarea']:self.fields.append((a.get('name'),a.get('type','text'),'required'in a))
   if t=='meta':self.meta[a.get('name',a.get('property',''))]=a.get('content','')
@@ -49,6 +51,8 @@ for route in brief['routes']:
  assert scan.meta.get('description')==route['description'],(route['path'],'meta_description')
  assert '<title>'+escape(route['seoTitle'])+'</title>' in html,(route['path'],'seo_title')
 contact=Scan();contact.feed((dist/'v2/contact/index.html').read_text())
+assert all(form.get('method','').lower()=='post' for form in contact.forms),'contact_native_get_must_not_expose_entries'
+assert all('disabled' in button for button in contact.buttons if button.get('type')=='submit'),'contact_submit_requires_controller'
 assert {n for n,t,required in contact.fields if required}=={'name','email','message'}
 assert next(t for n,t,r in contact.fields if n=='profile')=='text'
 assert all(t=='text' for n,t,r in contact.fields if n in ['timing','budget'])

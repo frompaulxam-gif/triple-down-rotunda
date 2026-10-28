@@ -1,0 +1,28 @@
+{
+  "name": "Triple Down",
+  "concept": "Orbit",
+  "previewOrigin": "https://frompaulxam-gif.github.io",
+  "previewBase": "/triple-down-rotunda-preview/v2/",
+  "enquiryEmail": "systems@tripledown.group",
+  "formEndpoint": "https://tripledown-orbit-enquiries.raspy-waterfall-454f.workers.dev",
+  "formMode": "connected_pending_inbox_verification",
+  "team": [
+    "Paul",
+    "Nico",
+    "Chelsea"
+  ],
+  "socialLinks": {},
+  "legalEntity": "",
+  "productionDomain": "",
+  "indexable": false,
+  "moonshine": {
+    "url": "https://moonshineleicester.co.uk",
+    "screenshotsApproved": true,
+    "screenshots": [
+      "media/moonshine-website-desktop.webp",
+      "media/moonshine-website-mobile.webp"
+    ],
+    "credits": [],
+    "screenshotDate": "2026-10-23"
+  }
+}

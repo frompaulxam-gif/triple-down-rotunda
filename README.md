@@ -30,3 +30,23 @@ This source repository stays private. The public `triple-down-rotunda-preview` r
 The older private Sites preview is separate. The existing business website at `tripledown.group` is unchanged.
 
 Font licence files are included in `dist/assets/`. Project imagery and client marks belong to their respective owners.
+
+## Agency website candidate
+
+The `orbit-agency-build` branch adds the supplied agency content structure beneath `dist/v2/`, with thirteen core content routes, utility pages and ten preserved experience stories. It remains an unpublished candidate until its rendered desktop/mobile gates pass. The public coworker link is still the approved Orbit version.
+
+V2 has its own `orbit.css` and `legacy-projects.js`; the original V1 files remain unchanged. Shared media is reused from `dist/assets/`. The new agency styles, behaviour and configuration live in `src/`; generated HTML is ordinary static content, including all core copy without JavaScript.
+
+```sh
+node scripts/build-site.mjs
+python3 scripts/verify-site.py
+node --check dist/v2/app.js
+node --check dist/v2/site.js
+node --experimental-vm-modules --test backend/enquiry-worker.test.mjs
+```
+
+`src/brief-content.json` preserves the supplied document and route metadata. `src/content-coverage.json` records which source blocks appear on each route. The optional Blueprint, numerical claims and unapproved biographies are held rather than published as facts.
+
+The contact service is a separately configured Cloudflare Worker. The sender and recipient are fixed server-side; SMTP credentials are Worker secrets and never part of the static export. Protocol tests and relay acceptance do not establish inbox arrival. See `backend/README.md` for the contract and operational limits.
+
+Public release continues to export only `dist/` plus `.nojekyll`; never push this repository's source tree or private history into the preview repository. The public custom 404 is `dist/404.html`.

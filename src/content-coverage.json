@@ -1,0 +1,5235 @@
+{
+  "source": {
+    "filename": "Triple_Down_Website_Copy_and_Content_Structure.docx",
+    "sha256": "a0b9d7aebd859eaa22cffee5208dc61765d862b4cd8afcb0dc05df37e81b6943"
+  },
+  "routes": [
+    "dist/v2/index.html",
+    "dist/v2/services/index.html",
+    "dist/v2/services/programming-experience/index.html",
+    "dist/v2/services/growth-revenue-strategy/index.html",
+    "dist/v2/services/venue-space-development/index.html",
+    "dist/v2/services/brand-positioning/index.html",
+    "dist/v2/services/community-expansion/index.html",
+    "dist/v2/how-we-work/index.html",
+    "dist/v2/about/index.html",
+    "dist/v2/clients/index.html",
+    "dist/v2/projects/index.html",
+    "dist/v2/projects/moonshine-website/index.html",
+    "dist/v2/contact/index.html",
+    "dist/v2/contact/thanks/index.html",
+    "dist/v2/privacy/index.html",
+    "dist/v2/cookies/index.html",
+    "dist/v2/404/index.html",
+    "dist/v2/experience/moonshine/index.html",
+    "dist/v2/experience/merchants-yard/index.html",
+    "dist/v2/experience/daal-bass/index.html",
+    "dist/v2/experience/beastwang/index.html",
+    "dist/v2/experience/doppler/index.html",
+    "dist/v2/experience/at-one/index.html",
+    "dist/v2/experience/wang-records/index.html",
+    "dist/v2/experience/audrey/index.html",
+    "dist/v2/experience/sophy/index.html",
+    "dist/v2/experience/digin/index.html"
+  ],
+  "visibleBlocks": [
+    {
+      "block": 7,
+      "text": "Main navigation: Clients | Projects | Services | How we work | About | Talk to us",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 14,
+      "text": "Eyebrow: A culture-led hospitality and events agency",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 15,
+      "text": "H1: Hospitality isn't one department. Neither are we.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 16,
+      "text": "We help venues, hospitality brands, festivals and cultural projects grow by connecting programming, operations, marketing and commercial strategy.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 17,
+      "text": "From the first idea to the systems behind it, we bring the thinking and practical experience to make things happen.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 18,
+      "text": "Primary button: Talk to us",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 19,
+      "text": "Secondary link: Explore our projects",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 20,
+      "text": "Supporting brand line: Structure. Strategy. Systems. For serious growth.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 22,
+      "text": "H2: Who we work with.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 23,
+      "text": "Venues, hospitality businesses and cultural projects with something worth building.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 24,
+      "text": "Link: View our clients",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 26,
+      "text": "H2: Behind the projects.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 27,
+      "text": "A closer look at the briefs, ideas and decisions behind the work we deliver.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 28,
+      "text": "Featured title: Moonshine: a website that feels like the venue",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 29,
+      "text": "Featured excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 30,
+      "text": "Article link: Read the project",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 31,
+      "text": "Section link: Explore our projects",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 33,
+      "text": "H2: The whole business in view.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 34,
+      "text": "A programme affects the audience. The audience shapes the offer. The operation determines how well it all works. We connect those decisions across five areas.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 35,
+      "text": "Programming & Experience",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 36,
+      "text": "Concepts, artist programming and event delivery that give people a reason to come and an experience worth returning for.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 37,
+      "text": "Growth & Revenue Strategy",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 38,
+      "text": "Marketing, sales and practical commercial planning, with clear priorities and a way to measure progress.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 39,
+      "text": "Venue & Space Development",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 40,
+      "text": "The spaces, processes and day-to-day operations that help a venue work for its team and its guests.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 41,
+      "text": "Brand & Positioning",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 42,
+      "text": "A clear place in the market, a recognisable identity and a consistent way to show up.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 43,
+      "text": "Community & Expansion",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 44,
+      "text": "Audience development, relevant partnerships and a considered plan for what comes next.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 45,
+      "text": "Link: Explore our services",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 47,
+      "text": "H2: We understand what it takes to run the room.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 48,
+      "text": "Our experience comes from working in hospitality, music and events. We've booked artists, delivered programmes and dealt with the detail that sits behind the doors opening.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 49,
+      "text": "That experience shapes our advice. We consider the audience, the budget, the team and how an idea will work in practice. Then we take responsibility for the work we've agreed to deliver.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 50,
+      "text": "Link: Meet Triple Down",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 52,
+      "text": "H2: For people building places and experiences that matter.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 53,
+      "text": "We work with hospitality businesses, venue teams, festivals, brands and cultural projects. You might be shaping a new concept, improving an established operation or deciding how to grow.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 54,
+      "text": "Our approach also supports venue groups, cultural organisations and place partners bringing several teams and priorities together. We establish the objective, the people involved and the responsibilities needed to move the work forward.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 55,
+      "text": "Whatever the starting point, we look at the business behind the brief and the people it needs to work for.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 57,
+      "text": "H2: A clear plan. People who follow it through.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 58,
+      "text": "We establish what needs to change, explain our recommendations and agree the work required. From there, we bring together the right people, manage delivery and review progress with you.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 59,
+      "text": "Link: How we work",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 60,
+      "text": "H2: What are you working towards?",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 61,
+      "text": "Tell us about the business, the idea or the challenge. We'll help work out the right next step.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 62,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 66,
+      "text": "H1: Hospitality and events, with everything connected.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 67,
+      "text": "We work across the creative, operational and commercial sides of hospitality and events. Our role can begin with a specific challenge or bring several parts of a business together.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 68,
+      "text": "These five areas describe the work we do. The scope is shaped around what your project needs.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 70,
+      "text": "H2: Programming & Experience",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 71,
+      "text": "Give the right people a reason to come. We develop concepts, shape programmes and manage experiences with the audience, setting and commercial plan in mind.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 72,
+      "text": "Event production and management",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 73,
+      "text": "Artist bookings and programming",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 74,
+      "text": "Concept development",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 75,
+      "text": "Experience design",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 76,
+      "text": "Link: Explore Programming & Experience",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 78,
+      "text": "H2: Growth & Revenue Strategy",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 79,
+      "text": "Understand what is driving performance and where the next opportunity sits. We connect content and campaigns with sales, customer journeys, measurement and the economics of the offer.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 80,
+      "text": "Content strategy and delivery",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 81,
+      "text": "Marketing systems",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 82,
+      "text": "Campaign and social strategy",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 83,
+      "text": "Ticket and sales strategy",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 84,
+      "text": "Performance tracking",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 85,
+      "text": "Cost control and revenue optimisation",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 86,
+      "text": "Link: Explore Growth & Revenue Strategy",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 88,
+      "text": "H2: Venue & Space Development",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 89,
+      "text": "Make the space work for the experience you want to deliver. We help develop the offer and the practical structures needed to run it, from customer flow to team responsibilities.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 90,
+      "text": "Space development and process design",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 91,
+      "text": "Venue management",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 92,
+      "text": "Operational structure",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 93,
+      "text": "Infrastructure planning",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 94,
+      "text": "Link: Explore Venue & Space Development",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 96,
+      "text": "H2: Brand & Positioning",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 97,
+      "text": "Be clear about what you offer, who it is for and why people should choose you. We bring that direction into your identity, communication and experience.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 98,
+      "text": "Brand strategy and alignment",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 99,
+      "text": "Creative direction",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 100,
+      "text": "Cultural identity",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 101,
+      "text": "Market positioning",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 102,
+      "text": "Brand direction for content",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 103,
+      "text": "Link: Explore Brand & Positioning",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 105,
+      "text": "H2: Community & Expansion",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 106,
+      "text": "Build relationships that support the next stage of the business. We develop audiences, identify relevant partners and help shape growth that respects the culture behind it.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 107,
+      "text": "Audience development",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 108,
+      "text": "Strategic partnerships",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 109,
+      "text": "Cultural strategy",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 110,
+      "text": "Market expansion",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 111,
+      "text": "Link: Explore Community & Expansion",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 113,
+      "text": "H2: Start with what needs to change.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 114,
+      "text": "You don't need to know which service to ask for. Tell us where you are now and what you want to achieve. We'll help identify the priorities and put forward a clear scope of work.",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 115,
+      "text": "Primary button: Talk to us",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 116,
+      "text": "Secondary link: How we work",
+      "uses": [
+        {
+          "route": "services/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 120,
+      "text": "Eyebrow: Programming & Experience",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 121,
+      "text": "H1: Give people a reason to be there.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 122,
+      "text": "A strong programme understands its audience and the place it belongs in. We develop concepts, book artists and manage events with a clear purpose behind each decision.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 123,
+      "text": "Whether you're shaping a regular venue programme, planning a festival or creating a new experience, we connect the creative idea with the practical work required to deliver it.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 125,
+      "text": "H2: A programme with a clear role in the business.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 126,
+      "text": "You might need a new reason for people to visit, more consistency across the calendar or a delivery team for a defined event. We start by understanding the audience, the setting, the budget and what success needs to look like.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 127,
+      "text": "That gives the programme a direction and makes individual decisions easier to assess.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 129,
+      "text": "H2: What we work on",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 130,
+      "text": "H3: Event production and management",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 131,
+      "text": "Turning the concept into a delivery plan, with schedules, supplier coordination, production planning and event management. We establish the responsibilities and the work we will manage before delivery begins.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 132,
+      "text": "H3: Artist bookings and programming",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 133,
+      "text": "Building line-ups and calendars around the audience, format and budget. We consider how artists and events fit together, what each booking contributes and how the programme develops over time.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 134,
+      "text": "H3: Concept development",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 135,
+      "text": "Giving an idea a clear format, audience and purpose. We explore what makes it relevant, where it fits in the offer and what it needs to be viable.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 136,
+      "text": "H3: Experience design",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 137,
+      "text": "Looking at the visit from the audience's perspective. Arrival, movement through the space, atmosphere, service and the moments people remember all shape the experience.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 139,
+      "text": "H2: A shared plan for the people delivering it.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 140,
+      "text": "The agreed work may result in a programming framework, an event concept, a booking plan or a production schedule. We make the decisions and responsibilities clear so the people involved can work towards the same outcome.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 141,
+      "text": "Where the brief also needs marketing, sales planning or changes to the venue operation, we connect that work from the start.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 142,
+      "text": "Related links: Growth & Revenue Strategy; Venue & Space Development",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 144,
+      "text": "H2: A couple of practical questions",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 145,
+      "text": "H3: Can you work with an existing concept or programme?",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 146,
+      "text": "Yes. We can review what is already there, identify what needs attention and agree where our involvement will be useful.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 147,
+      "text": "H3: Can you support one event or an ongoing programme?",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 148,
+      "text": "We can discuss either. The starting point is the work required, the available budget and the responsibilities you need us to take on.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 149,
+      "text": "H2: What belongs in your programme?",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 150,
+      "text": "Tell us about the audience, the space and what you want the experience to achieve.",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 151,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 155,
+      "text": "Eyebrow: Growth & Revenue Strategy",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 156,
+      "text": "H1: Build a clearer plan for growth.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 157,
+      "text": "We help hospitality and events businesses understand what is driving performance, where opportunities are being missed and what needs to happen next.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 158,
+      "text": "Our work connects content and campaigns with the offer, the customer journey and the commercial plan. The aim is to make better decisions about where time and budget will have the most useful effect.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 160,
+      "text": "H2: Find the part that needs attention.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 161,
+      "text": "You may be attracting attention without enough bookings, selling events inconsistently or working harder without seeing the return you expected. Those situations can have different causes.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 162,
+      "text": "We look at the available evidence and the way the business operates, then agree what to prioritise and how progress will be reviewed.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 164,
+      "text": "H2: What we work on",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 165,
+      "text": "H3: Content strategy and delivery",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 166,
+      "text": "Planning and delivering content around clear themes, useful formats and a workable schedule, shaped by the brand and its business priorities.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 167,
+      "text": "H3: Marketing systems",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 168,
+      "text": "Making activity easier to plan and manage through clearer workflows, responsibilities, approvals and reporting.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 169,
+      "text": "H3: Campaign and social strategy",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 170,
+      "text": "Connecting the audience, message, channels and timing around a launch, programme or business priority.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 171,
+      "text": "H3: Ticket and sales strategy",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 172,
+      "text": "Reviewing the offer, pricing approach, sales phases and route to purchase so the plan supports the audience and the commercial objective.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 173,
+      "text": "H3: Performance tracking",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 174,
+      "text": "Agreeing the measures that matter and using the information available to understand what is working and what should change.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 175,
+      "text": "H3: Cost control and revenue optimisation",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 176,
+      "text": "Looking at the relationship between income, delivery costs and the customer offer to identify practical opportunities for stronger performance.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 178,
+      "text": "H2: Know what you are doing and why.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 179,
+      "text": "The work may include a campaign plan, a clearer sales journey, content priorities, a reporting framework or recommendations for the offer itself. Each should support an agreed objective and be realistic for the people delivering it.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 180,
+      "text": "We explain the reasoning behind our recommendations and review the effect as the work develops.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 181,
+      "text": "Related links: Brand & Positioning; Community & Expansion",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 183,
+      "text": "H2: A couple of practical questions",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 184,
+      "text": "H3: Can you help with social media and content?",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 185,
+      "text": "Yes. Content and social strategy sit within this service. We agree the channels, deliverables and level of day-to-day involvement your business needs.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 186,
+      "text": "H3: How do you measure progress?",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 187,
+      "text": "We agree measures around the objective and the information available. These might include enquiries, bookings, ticket sales, repeat visits or the time needed to manage activity. We keep the reporting relevant to the work.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 188,
+      "text": "H2: Where is growth getting stuck?",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 189,
+      "text": "Tell us what is happening in the business and what you want to improve.",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 190,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 194,
+      "text": "Eyebrow: Venue & Space Development",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 195,
+      "text": "H1: Make the space work for the experience.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 196,
+      "text": "A venue needs to work for the people visiting and the team running it. We connect the concept with the layout, processes and practical requirements behind the operation.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 197,
+      "text": "We can help shape a new use for a space, improve an established venue or organise the work required for its next stage.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 199,
+      "text": "H2: Understand how the venue needs to function.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 200,
+      "text": "You may have a promising space without a clear operating plan, a venue that is difficult to run consistently or an opportunity to introduce a new offer.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 201,
+      "text": "We look at how people move through the space, how the team works and what the concept needs to deliver. The recommendations should make sense commercially and in day-to-day use.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 203,
+      "text": "H2: What we work on",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 204,
+      "text": "H3: Space development and process design",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 205,
+      "text": "Exploring how a space can support the offer, then mapping the processes around it. This can include arrival, service, booking journeys and the way different uses fit together.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 206,
+      "text": "H3: Venue management",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 207,
+      "text": "Coordinating the people, processes and day-to-day priorities behind the venue's operation. We establish the responsibilities, reporting and working relationship with the venue team before taking on delivery.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 208,
+      "text": "H3: Operational structure",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 209,
+      "text": "Clarifying who is responsible for what, how decisions are made and how the team prepares, delivers and reviews its work.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 210,
+      "text": "H3: Infrastructure planning",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 211,
+      "text": "Identifying the practical requirements behind the concept and coordinating the relevant specialists where the project calls for them.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 213,
+      "text": "H2: A venue the team can run with confidence.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 214,
+      "text": "Depending on the brief, the work may include an operating framework, process maps, a phased development plan or a clearer structure for management and reporting.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 215,
+      "text": "We connect these decisions with the programme, positioning and customer offer so the venue works as one business.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 216,
+      "text": "Related links: Programming & Experience; Growth & Revenue Strategy",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 218,
+      "text": "H2: A couple of practical questions",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 219,
+      "text": "H3: Can you help before a venue opens?",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 220,
+      "text": "Yes. Early involvement can help establish the concept, operating requirements and priorities before delivery gathers pace. We agree the work around the stage the project has reached.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 221,
+      "text": "H3: Can you work alongside our existing venue team?",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 222,
+      "text": "Yes. We establish where support is needed and how our role fits with the people already responsible for the venue.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 223,
+      "text": "H2: What does your space need to become?",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 224,
+      "text": "Tell us about the venue, the opportunity and the practical challenges you need to work through.",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 225,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 229,
+      "text": "Eyebrow: Brand & Positioning",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 230,
+      "text": "H1: Be clear about what makes people choose you.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 231,
+      "text": "A strong brand gives people a clear sense of what to expect and why it matters to them. We help hospitality businesses and cultural projects define that position and express it consistently.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 232,
+      "text": "The work connects the idea behind the business with its audience, communication and real-world experience.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 234,
+      "text": "H2: Give the business a clear direction.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 235,
+      "text": "You might be developing a new concept, reaching a different audience or finding that the way you present the business no longer reflects what it has become.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 236,
+      "text": "We look at the offer, its context and the people it needs to reach. That creates a basis for decisions about identity, language, creative work and the experience itself.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 238,
+      "text": "H2: What we work on",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 239,
+      "text": "H3: Brand strategy and alignment",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 240,
+      "text": "Clarifying the proposition, audience and principles behind the brand, then checking how they connect with the business and its ambitions.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 241,
+      "text": "H3: Creative direction",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 242,
+      "text": "Setting a coherent direction for the way the brand looks and communicates, and guiding the people creating its assets.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 243,
+      "text": "H3: Cultural identity",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 244,
+      "text": "Understanding the references, communities and values that give a project its character, so its expression has a credible connection to the people behind it.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 245,
+      "text": "H3: Market positioning",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 246,
+      "text": "Establishing where the offer sits, how it differs from alternatives and what gives the intended audience a reason to care.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 248,
+      "text": "H2: Give the content something clear to say.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 249,
+      "text": "Positioning should guide the subjects you talk about, the language you use and the experience your imagery communicates. We turn that direction into useful guidance for the people producing content.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 250,
+      "text": "For content planning, campaigns and ongoing delivery, explore Growth & Revenue Strategy.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 252,
+      "text": "H2: A direction people can use.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 253,
+      "text": "The agreed work may include a positioning statement, audience priorities, a messaging framework or a creative brief. The purpose is to give your team a clear basis for decisions across the business.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 254,
+      "text": "H3: Do we need a complete rebrand?",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 255,
+      "text": "That depends on the problem. We look at what is already working and identify what needs to change before recommending the extent of the work.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 256,
+      "text": "H3: Can you work with our designer or existing agency?",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 257,
+      "text": "Yes. We can establish the strategy and creative direction alongside the people responsible for delivery, with clear roles and a shared brief.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 258,
+      "text": "H2: What should people understand about your business?",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 259,
+      "text": "Let's get clear on the offer, the audience and the direction.",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 260,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 264,
+      "text": "Eyebrow: Community & Expansion",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 265,
+      "text": "H1: Build the relationships that support what comes next.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 266,
+      "text": "Hospitality and culture depend on people choosing to take part. We help businesses and projects understand their audiences, build relevant partnerships and plan their next stage of growth.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 267,
+      "text": "The work starts with the character of the project and the relationships that already give it value.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 269,
+      "text": "H2: Grow with a clear understanding of who it is for.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 270,
+      "text": "You may want to reach a new audience, develop a partnership or take an established concept into another setting. Each brings questions about relevance, resources and how the experience will change.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 271,
+      "text": "We help work through those questions before activity expands, so the plan reflects the people, place and purpose involved.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 273,
+      "text": "H2: What we work on",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 274,
+      "text": "H3: Audience development",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 275,
+      "text": "Understanding who is already involved, who could be and what might help them take part. We connect those insights with the offer, programme and communication.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 276,
+      "text": "H3: Strategic partnerships",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 277,
+      "text": "Identifying organisations and collaborators with a useful shared purpose. We help shape the proposition, responsibilities and practical value of working together.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 278,
+      "text": "H3: Cultural strategy",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 279,
+      "text": "Giving a project direction that reflects its context, communities and ambitions. We connect that purpose with the programme and the work needed to deliver it.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 280,
+      "text": "H3: Market expansion",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 281,
+      "text": "Assessing a new audience, location or format, then setting out the considerations and steps needed to develop the opportunity responsibly.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 283,
+      "text": "H2: A reason to grow and a plan for doing it.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 284,
+      "text": "The agreed work may include audience priorities, a partnership proposition, a cultural programme framework or a phased expansion plan.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 285,
+      "text": "We look at what the opportunity asks of the business as well as what it could offer. Programming, operations and commercial planning need to support the direction.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 286,
+      "text": "Related links: Programming & Experience; Brand & Positioning",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 288,
+      "text": "H2: A couple of practical questions",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 289,
+      "text": "H3: Can you help us reach people beyond our current audience?",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 290,
+      "text": "Yes. We can explore who the offer is relevant to and what may need to change in the programme, experience or communication to reach them.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 291,
+      "text": "H3: Can you support a new location or format?",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 292,
+      "text": "We can help assess the opportunity and shape a practical plan. The scope depends on the concept, available resources and what you need us to deliver.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 293,
+      "text": "H2: What could your next chapter look like?",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 294,
+      "text": "Tell us about the people you want to reach and the opportunity you want to explore.",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 295,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 299,
+      "text": "H1: Clear thinking. Work that gets done.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 300,
+      "text": "We take time to understand the business behind the brief, establish what needs to happen and bring the right people together to deliver it.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 301,
+      "text": "You should know what we're recommending, why it matters and who is responsible at every stage.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 303,
+      "text": "H2: Start with the real situation.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 304,
+      "text": "We listen to the people involved, review the information available and look at how the business or project works in practice. We want to understand the ambition, the pressures and what has already been tried.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 305,
+      "text": "H2: Agree the priorities.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 306,
+      "text": "We identify where the work will be most useful and explain our recommendations. Together, we establish the scope, responsibilities, budget and measures of progress.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 307,
+      "text": "H2: Put the plan into practice.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 308,
+      "text": "We organise the agreed work and coordinate the people delivering it. Where a project needs specialist support, we bring that into a clear structure, with Triple Down accountable for our remit.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 309,
+      "text": "H2: Review and move forward.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 310,
+      "text": "We review the work against the objective, share what has been learned and recommend the next steps. The reporting should help you make decisions about the business.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 312,
+      "text": "H2: Support that fits the brief.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 313,
+      "text": "H3: Strategy and planning",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 314,
+      "text": "For a clear direction before you commit to delivery. We help define the opportunity, priorities and practical plan.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 315,
+      "text": "H3: A defined project",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 316,
+      "text": "For a specific piece of work with agreed objectives and responsibilities, such as a concept, programme, campaign or venue development brief.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 317,
+      "text": "H3: Ongoing support",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 318,
+      "text": "For work that needs continued attention across planning, delivery and review. We agree the areas we will manage and how we will work with your team.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 320,
+      "text": "H2: You work with Triple Down.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 321,
+      "text": "We stay responsible for the work we agree to manage, including the specialists we bring into that scope. You get a clear point of contact and a team that explains its decisions.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 322,
+      "text": "When something needs further research or specialist advice, we say so and organise the next step. When a problem arises, we explain what it means and how we propose to resolve it.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 324,
+      "text": "H2: Before we start",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 325,
+      "text": "H3: Do we need a finished brief?",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 326,
+      "text": "No. Tell us what you're working on and what you want to improve. We can help clarify the brief before agreeing the work.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 327,
+      "text": "H3: Can you work alongside our existing team?",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 328,
+      "text": "Yes. We establish where our involvement adds value and how responsibilities fit together, whether that means working with your venue team, internal marketing team or external partners.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 329,
+      "text": "H3: Can we commission one part of the offer?",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 330,
+      "text": "Yes. A defined piece of work can be the right starting point. We will also explain where other parts of the business affect it, so the recommendations make sense in context.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 331,
+      "text": "H3: How is the work priced?",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 332,
+      "text": "We put forward a scope and fee based on what the project requires. The proposal sets out the work, responsibilities and any additional costs to agree before delivery begins.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 333,
+      "text": "H2: Let's establish the right starting point.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 334,
+      "text": "Tell us where you are now and where you want to get to.",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 335,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 344,
+      "text": "H1: Culture-led. Commercially minded. Built to deliver.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 345,
+      "text": "We're Triple Down, a hospitality and events agency based in Leicester.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 346,
+      "text": "We work with the people behind venues, brands, festivals and cultural projects, connecting creative ideas with the structure needed to make them work.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 347,
+      "text": "Our experience comes from being part of the industry. We understand the decisions that shape a programme, the demands of running a room and the work that happens before anyone arrives.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 349,
+      "text": "H2: Growth should strengthen what people care about.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 350,
+      "text": "The character of a venue or event comes from its people, ideas and community. As the business develops, that character needs to be supported by clear decisions and a workable operation.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 351,
+      "text": "We help bring those things together. Our work can span positioning, programming, operations, marketing and partnerships, always with an understanding of the wider business.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 352,
+      "text": "We take culture seriously. We take the budget, the process and the detail seriously too.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 354,
+      "text": "H2: Why Triple Down?",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 355,
+      "text": "To double down is to commit. Triple Down means going one better: taking ownership, working through the detail and seeing the job through.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 356,
+      "text": "That is the standard we bring to the people and projects we work with.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 357,
+      "text": "H2: What that means in practice",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 358,
+      "text": "H3: We work with people.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 359,
+      "text": "We listen to the people closest to the business, respect their knowledge and bring specialists into a shared plan.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 360,
+      "text": "H3: We explain the thinking.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 361,
+      "text": "Our recommendations have a reason behind them. We make that reasoning clear so you can assess the direction and make informed decisions.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 362,
+      "text": "H3: We follow through.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 363,
+      "text": "We take responsibility for the work within our scope, stay close to the detail and address problems as they arise.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 364,
+      "text": "H3: We think beyond the next event.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 365,
+      "text": "The immediate work should contribute to a business or project that can keep developing. That means considering the processes and relationships needed after launch.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 367,
+      "text": "H2: The people behind the work.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 368,
+      "text": "We bring together experience across hospitality, music, events and communication. Our work is shaped by practical involvement in the industry and a shared commitment to doing the job properly.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 375,
+      "text": "H2: Have something worth building?",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 376,
+      "text": "Let's talk about the business, the people and what needs to happen next.",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 377,
+      "text": "Primary button: Talk to us",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 378,
+      "text": "Secondary link: Explore our projects",
+      "uses": [
+        {
+          "route": "about/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 382,
+      "text": "H1: Our clients.",
+      "uses": [
+        {
+          "route": "clients/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 383,
+      "text": "The venues, hospitality businesses and cultural projects we work with.",
+      "uses": [
+        {
+          "route": "clients/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 384,
+      "text": "Client names: Merchants Yard / Moonshine Speakeasy / Daal & Bass / Doppler Studio / Doppler Radio",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 385,
+      "text": "Closing line: See what we've been working on together.",
+      "uses": [
+        {
+          "route": "clients/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 386,
+      "text": "Link: Explore our projects",
+      "uses": [
+        {
+          "route": "clients/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 390,
+      "text": "H1: Projects.",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 391,
+      "text": "Stories from our work across hospitality, events and culture. The brief, the thinking and the details that bring each project together.",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 392,
+      "text": "Category: Websites / Copywriting",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 393,
+      "text": "Client: Moonshine Speakeasy",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 394,
+      "text": "Title: Moonshine: a website that feels like the venue",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 395,
+      "text": "Excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search.",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 396,
+      "text": "Link: Read the project",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 397,
+      "text": "Closing H2: Have a project in mind?",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 398,
+      "text": "Tell us what you're working towards and where you need support.",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 399,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "projects/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 402,
+      "text": "Client: Moonshine Speakeasy",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 403,
+      "text": "Category: Websites / Copywriting",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 404,
+      "text": "Project focus: Bespoke website design and build; full copy rewrite; customer journey; SEO objectives.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 405,
+      "text": "H1: Moonshine: a website that feels like the venue",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 406,
+      "text": "Moonshine has a distinct character. Cocktails, live music and late nights in an intimate Leicester setting. Its website needed to give people a sense of that experience before they arrived.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 407,
+      "text": "We designed and built a bespoke website for the venue, with a complete design overhaul and a full rewrite of the copy. The brief was to create a more premium, on-brand presence, make the customer journey easier to navigate and support its visibility in search.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 408,
+      "text": "H2: The guest experience starts online",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 409,
+      "text": "For a hospitality business, the website is part of the welcome. It helps people decide whether a venue feels right for them, what kind of visit to plan and what they need to know before booking.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 410,
+      "text": "That matters at Moonshine, where guests can arrive with quite different plans. Someone coming for a live performance needs different information from a group arranging drinks or a person enquiring about private hire. Each should be able to recognise the experience they are looking for.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 411,
+      "text": "H2: Bringing the design and words together",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 412,
+      "text": "The project covered both the design and the copy, so we could develop them as one connected experience.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 413,
+      "text": "The design needed to carry Moonshine's character through the site, giving visitors a consistent sense of the place as they explored its different offers.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 414,
+      "text": "The rewrite had an equally practical job. The language needed to carry the atmosphere, explain the different offers and make the next step clear. An introduction to the speakeasy, an event listing and a private-hire enquiry all serve different purposes, but they should still feel like the same business speaking.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 415,
+      "text": "That balance shaped the copy: enough personality to reflect Moonshine, with the clarity people need to plan a visit.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 416,
+      "text": "H2: Helping people find their kind of night",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 417,
+      "text": "The new site brings together the programme, table bookings, brunch and private hire, with dedicated routes for the different ways people use the venue.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 418,
+      "text": "The What's On page lets visitors explore events by category and search by artist or genre. The table-booking page explains the different areas of Moonshine, helping guests understand their options before choosing where to sit. Private hire has its own information and enquiry route for people planning an occasion.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 419,
+      "text": "Those details connect the appeal of the venue with the decisions a guest needs to make. The website can introduce the experience and help someone take the next step, whether that is choosing a performance, arranging a table or discussing an event.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 420,
+      "text": "H2: Giving search a place in the brief",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 421,
+      "text": "Improving SEO was an objective alongside the design and customer journey. The content needed to describe the venue and its offer clearly, with Moonshine's Leicester location and different experiences easy to understand, while keeping its own tone of voice.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 422,
+      "text": "The completed project gives Moonshine a bespoke website with a fully reworked design and rewritten copy. It brings the venue's identity and practical visitor information together in a more considered online experience.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 423,
+      "text": "Link: Visit the Moonshine website",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 424,
+      "text": "Planning a new website for your venue or hospitality business? Tell us what you want people to experience and what the website needs to help them do.",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 425,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 429,
+      "text": "H1: Tell us what you're working on.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 430,
+      "text": "A new idea, an established business or a challenge you need to work through. Tell us where you are now and what you want to achieve.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 431,
+      "text": "You don't need a finished brief. A useful starting point is what you are building, what needs to change and where you could use support.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 432,
+      "text": "Direct email label: Prefer to email?",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 433,
+      "text": "Email: [APPROVED ENQUIRY EMAIL]",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 434,
+      "text": "Location line: Based in Leicester.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 436,
+      "text": "Project help text: A few lines about the business, the opportunity and what you want to achieve is enough to start.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 437,
+      "text": "Timing help text: An approximate date is fine, or let us know if you're still exploring.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 438,
+      "text": "Budget help text: If you have a working range, share it here. It's fine if this is still being worked out.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 439,
+      "text": "Privacy text: We'll use the details you share to respond to your enquiry. Read our privacy notice for information about how we handle personal data.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 440,
+      "text": "Submit button: Send enquiry",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 441,
+      "text": "Form states",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 442,
+      "text": "Sending button: Sending...",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 443,
+      "text": "Missing name: Please enter your name.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 444,
+      "text": "Missing email: Please enter your email address.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 445,
+      "text": "Invalid email: Please check your email address.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 446,
+      "text": "Missing message: Please tell us a little about the project.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 447,
+      "text": "Error summary: Please check the highlighted fields.",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 448,
+      "text": "Failed submission: Your enquiry hasn't been sent. Please try again, or email us at [APPROVED ENQUIRY EMAIL].",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 450,
+      "text": "H1: Thanks for getting in touch.",
+      "uses": [
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 451,
+      "text": "We've received your enquiry. We'll review the details and get back to you to discuss the next step.",
+      "uses": [
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 452,
+      "text": "In the meantime, you can explore our projects.",
+      "uses": [
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 453,
+      "text": "Primary link: Explore our projects",
+      "uses": [
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 454,
+      "text": "Secondary link: Back to the homepage",
+      "uses": [
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 456,
+      "text": "",
+      "uses": [
+        {
+          "route": "contact/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 460,
+      "text": "Closing heading: Let's talk about what comes next.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 461,
+      "text": "Button: Talk to us",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 462,
+      "text": "Agency description: Triple Down is a culture-led hospitality and events agency based in Leicester. We connect programming, brand, operations and marketing with a clear plan for growth.",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 463,
+      "text": "Explore: Clients / Projects / Services / How we work / About / Contact",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 464,
+      "text": "Services: Programming & Experience / Growth & Revenue Strategy / Venue & Space Development / Brand & Positioning / Community & Expansion",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 467,
+      "text": "Copyright: © [CURRENT YEAR] [APPROVED LEGAL OR TRADING NAME]",
+      "uses": [
+        {
+          "route": "",
+          "kind": "visible"
+        },
+        {
+          "route": "services/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/programming-experience/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/growth-revenue-strategy/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/venue-space-development/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/brand-positioning/",
+          "kind": "visible"
+        },
+        {
+          "route": "services/community-expansion/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-we-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "about/",
+          "kind": "visible"
+        },
+        {
+          "route": "clients/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/",
+          "kind": "visible"
+        },
+        {
+          "route": "projects/moonshine-website/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "contact/thanks/",
+          "kind": "visible"
+        },
+        {
+          "route": "privacy/",
+          "kind": "visible"
+        },
+        {
+          "route": "cookies/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/moonshine/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/merchants-yard/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/daal-bass/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/beastwang/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/doppler/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/at-one/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/wang-records/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/audrey/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/sophy/",
+          "kind": "visible"
+        },
+        {
+          "route": "experience/digin/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 470,
+      "text": "H1: That page isn't here.",
+      "uses": [
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 471,
+      "text": "The link may have changed. You can head back to the homepage, explore our projects or get in touch.",
+      "uses": [
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 472,
+      "text": "Primary link: Back to the homepage",
+      "uses": [
+        {
+          "route": "404/",
+          "kind": "visible"
+        },
+        {
+          "route": "404/",
+          "kind": "visible"
+        }
+      ]
+    },
+    {
+      "block": 473,
+      "text": "Secondary links: Explore our projects / Talk to us",
+      "uses": [
+        {
+          "route": "404/",
+          "kind": "visible"
+        }
+      ]
+    }
+  ],
+  "heldBlocks": [
+    369,
+    370,
+    371,
+    372,
+    373
+  ],
+  "pending": [
+    {
+      "id": 598,
+      "text": "Final public business name/legal entity for footer and privacy information.",
+      "status": "pending",
+      "relatedBlockIds": [
+        467,
+        468
+      ],
+      "placeholderBlockIds": [
+        467,
+        468
+      ]
+    },
+    {
+      "id": 599,
+      "text": "Final domain and enquiry email address.",
+      "status": "pending",
+      "relatedBlockIds": [
+        433,
+        448
+      ],
+      "placeholderBlockIds": [
+        433,
+        448
+      ]
+    },
+    {
+      "id": 600,
+      "text": "Geographic coverage beyond Leicester, if Triple Down wants to state this publicly.",
+      "status": "pending",
+      "relatedBlockIds": []
+    },
+    {
+      "id": 601,
+      "text": "Team names, public job titles and approved biographies for the About page.",
+      "status": "pending",
+      "relatedBlockIds": [
+        366,
+        367,
+        368,
+        369
+      ],
+      "placeholderBlockIds": [
+        369
+      ]
+    },
+    {
+      "id": 602,
+      "text": "Basis and wording for any numerical experience claims, including 500+ events, 100+ headline artists and the 3,000-capacity sold-out show.",
+      "status": "pending",
+      "relatedBlockIds": [
+        370,
+        371,
+        372,
+        373
+      ]
+    },
+    {
+      "id": 603,
+      "text": "Whether the Brand, Experience & Growth Blueprint should be named as a public offer and where it sits within the customer journey.",
+      "status": "pending",
+      "relatedBlockIds": [
+        336,
+        337,
+        338,
+        339,
+        340
+      ]
+    },
+    {
+      "id": 604,
+      "text": "Approved Moonshine website screenshots and any collaborator credits for the first Projects article.",
+      "status": "pending",
+      "relatedBlockIds": [
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425
+      ]
+    },
+    {
+      "id": 605,
+      "text": "The next project story to publish after Moonshine, once Triple Down's exact remit and publishable evidence are confirmed.",
+      "status": "pending",
+      "relatedBlockIds": [
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399
+      ]
+    }
+  ]
+}

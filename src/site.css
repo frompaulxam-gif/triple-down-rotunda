@@ -349,7 +349,7 @@ body.agency-site {
   top: auto;
   left: 50%;
   width: 0;
-  height: 0;
+  height: 1px;
   margin-top: 140px;
   margin-bottom: 350px;
   transform-origin: 0 0;
@@ -401,6 +401,9 @@ body.agency-site {
 }
 
 .gallery-stage :is(.gallery-pause, .motion-toggle, #motion-toggle, #pause-gallery) {
+  width: auto;
+  flex: 0 0 auto;
+  white-space: nowrap;
   min-height: 44px;
   padding: 8px 12px;
   font-size: 12px;
@@ -1352,7 +1355,7 @@ body.agency-site {
 
   .gallery-stage .gallery-nav #pause-gallery {
     width: auto;
-    max-width: 72px;
+    max-width: none;
     padding: 4px 8px;
     font-size: 10px;
     line-height: 1.4;

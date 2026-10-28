@@ -1,0 +1,20 @@
+{
+  "name": "tripledown-orbit-enquiries",
+  "main": "enquiry-worker.mjs",
+  "account_id": "be8daeb89d40360597623ce3dd102b4d",
+  "compatibility_date": "2026-10-28",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "ratelimits": [
+    {
+      "name": "ENQUIRY_LIMITER",
+      "namespace_id": "2026102801",
+      "simple": { "limit": 3, "period": 60 }
+    },
+    {
+      "name": "GLOBAL_LIMITER",
+      "namespace_id": "2026102802",
+      "simple": { "limit": 30, "period": 60 }
+    }
+  ]
+}

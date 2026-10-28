@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "beastwang",
+    "name": "Beastwang",
+    "line": "Independent dance music culture, built from the ground up.",
+    "category": "Music & events",
+    "image": "dimension-assets/beastwang.webp",
+    "logo": {
+      "image": "dimension-assets/beastwang-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "Crowd at a Beastwang dance music event."
+  },
+  {
+    "slug": "doppler",
+    "name": "Doppler",
+    "line": "A home for underground music, radio and creative community.",
+    "category": "Venue & radio",
+    "image": "dimension-assets/doppler.webp",
+    "logo": {
+      "image": "dimension-assets/doppler-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "DJs and audience at Doppler Studio."
+  },
+  {
+    "slug": "at-one",
+    "name": "At One",
+    "line": "House, techno and disco with a considered club experience.",
+    "category": "Music & events",
+    "image": "dimension-assets/at-one.webp",
+    "logo": {
+      "image": "dimension-assets/at-one-logo-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "Colourful balloons above the At One dancefloor."
+  },
+  {
+    "slug": "wang-records",
+    "name": "Wang Records",
+    "line": "An independent label taking UK club culture beyond the dancefloor.",
+    "category": "Record label",
+    "image": "dimension-assets/wang-records.webp",
+    "logo": {
+      "image": "dimension-assets/wang-records-display.webp",
+      "treatment": "invert"
+    },
+    "alt": "Stelahr record artwork from Wang Records."
+  },
+  {
+    "slug": "audrey",
+    "name": "Audrey",
+    "line": "From an ambitious idea to a distinctive hospitality experience.",
+    "category": "Hospitality",
+    "image": "dimension-assets/audrey.webp",
+    "logo": {
+      "image": "dimension-assets/audrey-logo-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "Cocktails photographed for Audrey."
+  },
+  {
+    "slug": "sophy",
+    "name": "Sophy",
+    "line": "A cocktail bar shaped through mood, music and memorable design.",
+    "category": "Hospitality",
+    "image": "dimension-assets/sophy.webp",
+    "logo": {
+      "image": "dimension-assets/sophy-logo-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "Guests inside Sophy cocktail bar."
+  },
+  {
+    "slug": "digin",
+    "name": "Dig In",
+    "line": "A food concept explored through branding and visual storytelling.",
+    "category": "Food & identity",
+    "image": "dimension-assets/digin.webp",
+    "logo": {
+      "image": "dimension-assets/dig-in.svg",
+      "treatment": "dark"
+    },
+    "alt": "Food photography for Dig In."
+  },
+  {
+    "slug": "moonshine",
+    "name": "Moonshine",
+    "line": "Cocktails, live music and late nights in Leicester.",
+    "category": "Hospitality & music",
+    "image": "dimension-assets/moonshine.webp",
+    "logo": {
+      "image": "dimension-assets/moonshine-display.webp",
+      "treatment": ""
+    },
+    "alt": "Live singer and guests beside the Moonshine mural and sign."
+  },
+  {
+    "slug": "merchants-yard",
+    "name": "Merchants Yard",
+    "line": "A seasonal gathering place, brought to life through the Winter Tipi.",
+    "category": "Hospitality",
+    "image": "dimension-assets/merchants-yard.webp",
+    "logo": {
+      "image": "dimension-assets/merchants-yard.svg",
+      "treatment": "dark"
+    },
+    "alt": "Warmly lit Winter Tipi at Merchants Yard at night."
+  },
+  {
+    "slug": "daal-bass",
+    "name": "Daal & Bass",
+    "line": "South Asian music culture, from the supermarket aisle to the dancefloor.",
+    "category": "Culture & music",
+    "image": "dimension-assets/daal-and-bass.webp",
+    "logo": {
+      "image": "dimension-assets/daal-and-bass-display.webp",
+      "treatment": "dark"
+    },
+    "alt": "Manara performing in a supermarket for Daal & Bass Aisle by Aisle."
+  }
+]

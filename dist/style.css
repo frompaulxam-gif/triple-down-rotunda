@@ -36,8 +36,8 @@ dialog{color:var(--ink);border:0;padding:0;background:white}dialog::backdrop{bac
 .gallery-status button{margin-inline:auto}.gallery-status>.status-kind{display:none}
 .card-caption .client-logo[data-brand="moonshine"]{filter:none;mix-blend-mode:screen}
 
-/* Keep case study photos sharp; motion blur belongs to the client logo reel. */
-.project-card > .card-photo{filter:none;transform:none}
+/* Blur only the planar photo, preserving the depth of the ring and fitted logos. */
+.project-card > .card-photo{filter:var(--card-photo-filter,none);transform:scale(1.025)}
 .project-card .card-caption{padding:30px 12px 12px;gap:0}
 .project-card .card-caption .name{display:block;width:100%;min-width:0}
 .project-card .card-caption .client-logo{display:block;width:100%;max-width:100%;height:30px;max-height:30px;object-fit:contain;object-position:left center;margin:0}
@@ -49,3 +49,5 @@ dialog{color:var(--ink);border:0;padding:0;background:white}dialog::backdrop{bac
 @media(prefers-reduced-motion:reduce){.project-card > .card-photo{filter:none}}
 
 .in-intro .gallery-status{opacity:0;animation:none}
+
+.motion-filters{position:fixed;pointer-events:none;overflow:hidden}

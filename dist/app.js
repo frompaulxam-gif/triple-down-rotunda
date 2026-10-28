@@ -9,33 +9,51 @@
   let angle = 0, target = 0, selected = 0, radius = 410, cardW = 190, cardH = 250;
   let raf = 0, lastTime = 0, startTime = performance.now(), intro = !reduced.matches;
   let drag = null, dragged = false, snapTimer = 0, returnFocus = null, currentProject = 0;
-  let lastInteract=performance.now()+4400, keyboardMode=false, lockupAnimations=[], introTimer=0;
+  let lastInteract=performance.now()+5000, keyboardMode=false, lockupAnimations=[], introTimer=0, lastVisualRotation=null;
   const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const mod = (n,m) => ((n%m)+m)%m;
   const logo = (p,cls='brand-logo') => p.logo ? `<img class="client-logo ${cls}" data-brand="${p.slug}" src="${p.logo}" alt="${escape(p.title)}">` : `<span class="plain-wordmark">${escape(p.title)}</span>`;
   const cardLogo=p=>logo(p.cardLogo?{...p,logo:p.cardLogo}:p);
-  const introDuration=4400;
-  const reel=$('#logo-reel'),cross=$('.intro-cross');
+  const introDuration=5000;
+  const introPasses=2,introSteps=count*introPasses;
+  const reel=$('#logo-reel'),cross=$('.intro-cross'),photoBlurNode=$('#card-directional-blur');
+  let lastBlurValue='',lastBlurEnabled=null;
   let reelSlot=100;
   function finishLockup(){document.body.classList.remove('in-intro');$('#intro-lockup').hidden=true;}
   function cancelIntro(){clearTimeout(introTimer);lockupAnimations.forEach(a=>a.cancel());finishLockup();}
-  function updateBrandReel(elapsed){
-    const p=Math.max(0,Math.min((elapsed-1120)/2100,1));
-    // Smootherstep gives the reel a still start, rising speed, and a gradual stop.
-    const travel=p*p*p*(p*(p*6-15)+10);
-    const speed=16*p*p*(1-p)*(1-p);
-    reel.style.transform=`translateY(${-travel*(count*3-1)*reelSlot}px)`;
-    reel.style.filter=`blur(${(speed*3.2).toFixed(2)}px)`;
-    cross.style.filter=`blur(${(speed*.8).toFixed(2)}px)`;
+  function introMotion(elapsed){
+    const t=(elapsed-1120)/1000;
+    const initial=2.5,peak=18,read=1,ramp=.7,cruise=.2,brake=.8;
+    const rawDistance=initial*read+(initial+peak)*ramp/2+peak*cruise+peak*brake/2;
+    const scale=introSteps/rawDistance;
+    let distance=0,speed=0;
+    if(t>0&&t<=read){distance=initial*t;speed=initial;}
+    else if(t>read&&t<=read+ramp){
+      const q=(t-read)/ramp;
+      distance=initial*read+ramp*(initial*q+(peak-initial)*(q*q*q-.5*q*q*q*q));
+      speed=initial+(peak-initial)*q*q*(3-2*q);
+    }else if(t>read+ramp&&t<=read+ramp+cruise){
+      distance=initial*read+(initial+peak)*ramp/2+peak*(t-read-ramp);speed=peak;
+    }else if(t>read+ramp+cruise&&t<read+ramp+cruise+brake){
+      const q=(t-read-ramp-cruise)/brake;
+      distance=initial*read+(initial+peak)*ramp/2+peak*cruise+peak*brake*(q-q*q*q+.5*q*q*q*q);
+      speed=peak*(1-q*q*(3-2*q));
+    }else if(t>=read+ramp+cruise+brake){distance=rawDistance;}
+    return {distance:distance*scale,speed:speed*scale,normalisedSpeed:speed/peak};
+  }
+  function updateBrandReel(motion){
+    reel.style.transform=`translateY(${-motion.distance*reelSlot}px)`;
+    reel.style.filter=`blur(${(motion.normalisedSpeed*3.2).toFixed(2)}px)`;
+    cross.style.filter=`blur(${(motion.normalisedSpeed*.8).toFixed(2)}px)`;
   }
   function brandIntro(){
     if(reduced.matches){finishLockup();return;}
     document.body.classList.add('in-intro');
     const mobile=innerWidth<701,at=ms=>ms/introDuration;
     reelSlot=mobile?80:100;
-    const brands=Array.from({length:3},()=>projects).flat();
+    const brands=[...Array.from({length:introPasses},()=>projects).flat(),projects[0]];
     reel.innerHTML=brands.map(p=>`<div class="intro-logo">${logo(p,'')}</div>`).join('');
-    reel.dataset.cycles='3';updateBrandReel(0);
+    reel.dataset.cycles=String(introPasses);reel.dataset.steps=String(introSteps);updateBrandReel(introMotion(0));
     const header=$('.header .wordmark img').getBoundingClientRect(),fly=$('.intro-tdg');
     Object.assign(fly.style,{left:header.x+'px',top:header.y+'px',width:header.width+'px',height:header.height+'px'});
     const scale=mobile?2:2.7,rowY=innerHeight*.29;
@@ -49,21 +67,21 @@
       {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(250)},
       {transform:centred,opacity:1,filter:'invert(1) blur(0px)',offset:at(380),easing:'cubic-bezier(.22,1,.36,1)'},
       {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(760)},
-      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(3750),easing:'cubic-bezier(.22,1,.36,1)'},
+      {transform:left,opacity:1,filter:'invert(1) blur(0px)',offset:at(4330),easing:'cubic-bezier(.22,1,.36,1)'},
       {transform:'translate(0,0) scale(1)',opacity:1,filter:'invert(1) blur(0px)',offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     lockupAnimations.push(cross.animate([
       {opacity:0,transform:'translateX(-8px)',offset:0},
       {opacity:0,transform:'translateX(-8px)',offset:at(720),easing:'ease-out'},
       {opacity:1,transform:'translateX(0)',offset:at(860)},
-      {opacity:1,transform:'translateX(0)',offset:at(3350),easing:'ease-out'},
-      {opacity:0,transform:'translateY(-5px)',offset:at(3580)},
+      {opacity:1,transform:'translateX(0)',offset:at(3920),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-5px)',offset:at(4160)},
       {opacity:0,offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     lockupAnimations.push($('.logo-window').animate([
       {opacity:0,offset:0},{opacity:0,offset:at(800),easing:'ease-out'},{opacity:1,offset:at(860)},
-      {opacity:1,transform:'translateY(0)',filter:'blur(0px)',offset:at(3350),easing:'ease-out'},
-      {opacity:0,transform:'translateY(-9px)',filter:'blur(3px)',offset:at(3580)},
+      {opacity:1,transform:'translateY(0)',filter:'blur(0px)',offset:at(3920),easing:'ease-out'},
+      {opacity:0,transform:'translateY(-9px)',filter:'blur(3px)',offset:at(4160)},
       {opacity:0,offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     const textTarget=$('.header .logo-type').getBoundingClientRect(),name=$('.intro-name');
@@ -72,9 +90,9 @@
     const textPose=`translate(${textX}px,${textY}px) scale(${scale})`;
     lockupAnimations.push(name.animate([
       {opacity:0,transform:textPose,filter:'blur(4px)',offset:0},
-      {opacity:0,transform:`translate(${textX}px,${textY+8}px) scale(${scale})`,filter:'blur(4px)',offset:at(3400),easing:'ease-out'},
-      {opacity:1,transform:textPose,filter:'blur(0px)',offset:at(3660)},
-      {opacity:1,transform:textPose,offset:at(3750),easing:'cubic-bezier(.22,1,.36,1)'},
+      {opacity:0,transform:`translate(${textX}px,${textY+8}px) scale(${scale})`,filter:'blur(4px)',offset:at(3960),easing:'ease-out'},
+      {opacity:1,transform:textPose,filter:'blur(0px)',offset:at(4220)},
+      {opacity:1,transform:textPose,offset:at(4330),easing:'cubic-bezier(.22,1,.36,1)'},
       {opacity:1,transform:'translate(0,0) scale(1)',offset:1}
     ],{duration:introDuration,fill:'both',easing:'linear'}));
     introTimer=setTimeout(finishLockup,introDuration);
@@ -116,17 +134,25 @@
     let spread=1,spin=0;
     if(intro){
       const elapsed=t-startTime,p=Math.min(elapsed/introDuration,1);
-      const ease=1-Math.pow(1-p,4);
-      spread=.25+.75*ease;
-      const cruiseEnd=3220,deceleration=introDuration-cruiseEnd,speed=.85;
-      spin=elapsed<cruiseEnd ? (cruiseEnd-elapsed)*speed+speed*deceleration/3 : speed*deceleration/3*Math.pow(1-Math.min((elapsed-cruiseEnd)/deceleration,1),3);
-      updateBrandReel(elapsed);
+      const motion=introMotion(elapsed);
+      // The reel and ring share one clock. The ring waits, then turns three times faster.
+      spread=.72+.28*Math.min(motion.distance/4,1);
+      spin=-motion.distance*step*3;
+      updateBrandReel(motion);
       if(p===1){intro=false;finishLockup();}
     }
     const idle=!intro&&!drag&&!dialog.open&&!about.open&&index.hidden&&!reduced.matches&&performance.now()-lastInteract>1800&&!(keyboardMode&&stage.contains(document.activeElement));
     if(idle)target-=.028*dt;
     angle+=(target-angle)*(reduced.matches?1:1-Math.pow(.84,dt));
     if(Math.abs(target-angle)<.005)angle=target;
+    const rotation=angle+spin;
+    const velocity=lastVisualRotation===null?0:Math.abs(mod(rotation-lastVisualRotation+180,360)-180)/dt;
+    lastVisualRotation=rotation;
+    const photoBlur=reduced.matches?0:Math.min(8,Math.max(0,velocity-.07)*.55);
+    const blurValue=`${photoBlur.toFixed(2)} ${Math.min(.3,photoBlur*.04).toFixed(2)}`;
+    if(blurValue!==lastBlurValue){photoBlurNode.setAttribute('stdDeviation',blurValue);lastBlurValue=blurValue;}
+    const blurEnabled=photoBlur>.05;
+    if(blurEnabled!==lastBlurEnabled){ring.style.setProperty('--card-photo-filter',blurEnabled?'url(#card-motion-filter)':'none');lastBlurEnabled=blurEnabled;}
     cards.forEach((el,i)=>{
       const theta=(i*step+angle+spin)*Math.PI/180;
       const cos=Math.cos(theta),sin=Math.sin(theta),r=radius*spread;
@@ -140,7 +166,7 @@
     if(!reduced.matches || intro || Math.abs(target-angle)>.005)wake();
   }
   function wake(){if(!raf)raf=requestAnimationFrame(draw);}
-  function stopIntro(){lastInteract=performance.now();if(intro){intro=false;angle=target;cancelIntro();}}
+  function stopIntro(){lastInteract=performance.now();if(intro){intro=false;angle=target;cancelIntro();lastVisualRotation=null;}}
   function move(d){stopIntro();target=Math.round(target/step)*step+d*step;wake();}
   function snap(){target=Math.round(target/step)*step;wake();}
   stage.addEventListener('wheel',e=>{
@@ -204,7 +230,7 @@
   dialog.addEventListener('close',()=>{history.replaceState(null,'',location.pathname+location.search);target=-currentProject*step+Math.round((angle+currentProject*step)/360)*360;wake();returnFocus?.focus({preventScroll:true});});
   $('#about-button').onclick=()=>about.showModal();$('.close-about').onclick=()=>about.close();
   about.addEventListener('click',e=>{if(e.target===about){const r=about.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right)about.close();}});
-  reduced.addEventListener('change',()=>{if(reduced.matches){intro=false;angle=target;cancelIntro();}wake();});
+  reduced.addEventListener('change',()=>{if(reduced.matches){intro=false;angle=target;cancelIntro();lastVisualRotation=null;}wake();});
   window.addEventListener('resize',size);brandIntro();size();status();
   const hash=location.hash.slice(1),hashIndex=projects.findIndex(x=>x.slug===hash);
   if(hashIndex>=0){intro=false;cancelIntro();target=angle=-hashIndex*step;openProject(hashIndex);}

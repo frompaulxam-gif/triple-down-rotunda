@@ -14,8 +14,21 @@
   if(form){
     const errors=document.querySelector('#form-errors'),status=form.querySelector('.form-status'),button=form.querySelector('button[type="submit"]');
     const endpoint=form.dataset.endpoint;
-    let nonce=null,busy=false;
-    async function fetchNonce(){if(!endpoint)return;const r=await fetch(new URL('/nonce',endpoint),{mode:'cors',credentials:'omit',cache:'no-store'});if(!r.ok)throw new Error('nonce');const data=await r.json();nonce=data.nonce;}
+    let nonce=null,busy=false,completed=false;
+    const retryableCodes=new Set(['content_type','body_too_large','invalid_json','invalid_fields','nonce_invalid','nonce_expired','rate_limited','not_configured','origin_denied','https_required','not_found','method_not_allowed','preflight_denied']);
+    async function requestJson(url,options,timeoutMs){
+      const controller=new AbortController();let timer;
+      try{return await Promise.race([
+        (async()=>{const response=await fetch(url,{...options,signal:controller.signal});return {response,result:await response.json()};})(),
+        new Promise((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(new Error('request timeout'));},timeoutMs);})
+      ]);}finally{clearTimeout(timer);}
+    }
+    async function fetchNonce(){
+      if(!endpoint)return;
+      const {response,result}=await requestJson(new URL('/nonce',endpoint),{mode:'cors',credentials:'omit',cache:'no-store'},10000);
+      if(!response.ok||result?.ok!==true||!/^\d{13}\.[0-9a-f-]{36}\.[A-Za-z0-9_-]{43}$/.test(result.nonce))throw new Error('nonce');
+      nonce=result.nonce;
+    }
     function showErrors(fields,message){
       form.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'));
       form.querySelectorAll('.field-error').forEach(el=>el.textContent='');
@@ -25,7 +38,7 @@
       errors.hidden=false;errors.focus();
     }
     form.addEventListener('submit',async e=>{
-      e.preventDefault();if(busy)return;
+      e.preventDefault();if(busy||completed||button.disabled)return;
       status.textContent='';const data=new FormData(form),fields={};const name=String(data.get('name')||'').trim(),email=String(data.get('email')||'').trim(),message=String(data.get('message')||'').trim();
       if(!name)fields.name='Please enter your name.';
       if(!email)fields.email='Please enter your email address.';else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))fields.email='Please check your email address.';
@@ -38,14 +51,19 @@
         await fetchNonce();
         attemptId=String(nonce).split('.')[1]||'';
         const payload={name,email,message,business:String(data.get('business')||'').trim(),profile:String(data.get('profile')||'').trim(),services:data.getAll('services'),timing:String(data.get('timing')||'').trim(),budget:String(data.get('budget')||'').trim(),website:String(data.get('website_confirm')||''),nonce};
-        const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),30000);
-        let response;try{attempted=true;response=await fetch(new URL('/enquiry',endpoint),{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',body:JSON.stringify(payload),signal:controller.signal});}finally{clearTimeout(timer);}
-        const result=await response.json().catch(()=>({}));
-        if(!response.ok||!result.ok){if(result.fields){showErrors(result.fields);return;}if(result.error==='delivery_not_confirmed'||result.error==='nonce_used'){uncertain=true;showErrors({},`We could not confirm delivery. Please email ${config.email} and mention that you tried the form. Reference: ${result.id||attemptId}. Avoid resending until the result is checked.`);return;}attempted=false;showErrors({},result.message||`Your enquiry hasn't been sent. Please try again, or email us at ${config.email}.`);return;}
-        sessionStorage.setItem('tdg-enquiry-receipt',JSON.stringify({id:result.id||'',time:Date.now()}));
-        location.assign(config.thanks);
+        attempted=true;
+        const {response,result}=await requestJson(new URL('/enquiry',endpoint),{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',body:JSON.stringify(payload)},30000);
+        if(!response.ok||result?.ok!==true||result.id!==attemptId){
+          if(result?.ok===false&&retryableCodes.has(result.error)){attempted=false;if(result.fields)showErrors(result.fields);else showErrors({},result.message||`Your enquiry hasn't been sent. Please try again, or email us at ${config.email}.`);return;}
+          uncertain=true;showErrors({},`We could not confirm delivery. Please email ${config.email} and mention that you tried the form. Reference: ${attemptId}. Avoid resending until the result is checked.`);return;
+        }
+        completed=true;
+        let receiptSaved=false;try{sessionStorage.setItem('tdg-enquiry-receipt',JSON.stringify({id:result.id,time:Date.now()}));receiptSaved=true;}catch{}
+        const received="Thanks for getting in touch. We've received your enquiry. We'll review the details and get back to you to discuss the next step.";
+        if(receiptSaved){try{location.assign(config.thanks);}catch{status.textContent=received;}}
+        else status.textContent=received;
       }catch{uncertain=attempted;showErrors({},uncertain?`We could not confirm delivery. Please email ${config.email} and mention that you tried the form. Reference: ${attemptId}. Avoid resending until the result is checked.`:`Your enquiry hasn't been sent. Please try again, or email us at ${config.email}.`);nonce=null;}
-      finally{busy=false;button.disabled=uncertain;button.textContent=uncertain?'Check delivery before retrying':'Send enquiry';}
+      finally{busy=false;button.disabled=uncertain||completed;button.textContent=completed?'Enquiry sent':uncertain?'Check delivery before retrying':'Send enquiry';}
     });
   }
   const thanks=document.querySelector('#thanks-heading');

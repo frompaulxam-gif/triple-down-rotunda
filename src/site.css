@@ -409,6 +409,11 @@ body.agency-site {
 }
 
 .agency-site .work-index {
+  margin: 0;
+  width: auto;
+  max-width: none;
+  max-height: none;
+  border: 0;
   inset: calc(var(--site-header-height) + 8px) var(--site-gutter) 24px;
 }
 
@@ -1590,3 +1595,5 @@ body.agency-site {
 
 .project-dialog .project-top .wordmark{mix-blend-mode:normal}
 .project-dialog .project-top .wordmark img{filter:invert(1)}
+
+.agency-site .work-index::backdrop { background: rgba(255,255,255,.94); }

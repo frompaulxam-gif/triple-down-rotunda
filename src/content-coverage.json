@@ -5276,9 +5276,10 @@
     }
   ],
   "footerLinks": {
-    "status": "pending",
-    "remaining": [
-      "Approved LinkedIn and Instagram account URLs."
-    ]
+    "status": "intentionally-omitted",
+    "confirmed": [
+      "Paul confirmed that Triple Down has no LinkedIn or Instagram accounts yet. Omit social links until genuine accounts exist."
+    ],
+    "remaining": []
   }
 }

@@ -8,7 +8,7 @@
 .home-page .service-chapter-title{font:400 clamp(90px,11vw,190px)/.78 'TDG Chapter','League Gothic',Impact,sans-serif;color:#fff;text-transform:uppercase;max-width:1000px;margin:0;text-shadow:0 2px 24px #0005;text-wrap:balance}
 .service-chapter-choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:155px;background:#101010}
 .service-chapter-choices[hidden]{display:none}
-.service-chapter-choice{border:0;border-right:1px solid #59524b;border-top:1px solid #59524b;border-radius:0;background:#101010;color:#c4c0ba;text-align:left;padding:20px clamp(12px,1.5vw,26px);cursor:pointer;font:400 clamp(28px,2.5vw,44px)/.9 'TDG Chapter','League Gothic',Impact,sans-serif;text-transform:uppercase;transition:background .2s,color .2s}
+.service-chapter-choice{scroll-margin-top:calc(var(--site-header-height) + 8px);scroll-margin-bottom:8px;border:0;border-right:1px solid #59524b;border-top:1px solid #59524b;border-radius:0;background:#101010;color:#c4c0ba;text-align:left;padding:20px clamp(12px,1.5vw,26px);cursor:pointer;font:400 clamp(28px,2.5vw,44px)/.9 'TDG Chapter','League Gothic',Impact,sans-serif;text-transform:uppercase;transition:background .2s,color .2s}
 .service-chapter-choice:last-child{border-right:0}
 .service-chapter-choice:hover,.service-chapter-choice.is-active{background:#e9e4d9;color:#111}
 .service-chapter-choice:focus-visible{outline:2px solid currentColor;outline-offset:-3px}

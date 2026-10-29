@@ -18,7 +18,7 @@
       details[i].hidden=!active;
       details[i].inert=!active;
     });
-    if(focus)buttons[index].focus({preventScroll:true});
+    if(focus)buttons[index].focus();
   }
   buttons.forEach((button,index)=>{
     button.addEventListener('click',()=>select(index));

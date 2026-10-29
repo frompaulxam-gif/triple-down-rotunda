@@ -1,0 +1,86 @@
+{
+  "sourceSha256": "a0b9d7aebd859eaa22cffee5208dc61765d862b4cd8afcb0dc05df37e81b6943",
+  "reviewedOn": "2026-10-29",
+  "intentionalChanges": [
+    {
+      "block": 33,
+      "renderedText": "What we do",
+      "reason": "Paul requested the photographic services chapter with five buttons instead of the previous whole-business section. The original service descriptions and links remain available."
+    }
+  ],
+  "confirmations": [
+    {
+      "id": 598,
+      "status": "pending",
+      "remaining": [
+        "Final legal or trading name and required business details."
+      ]
+    },
+    {
+      "id": 599,
+      "status": "partially-confirmed",
+      "confirmed": [
+        "Preview enquiries go to systems@tripledown.group.",
+        "Temporary sender tripledown@morecro.com approved.",
+        "Browser-form delivery verified in the approved inbox."
+      ],
+      "remaining": [
+        "Final production domain and permanent sending identity."
+      ]
+    },
+    {
+      "id": 600,
+      "status": "held",
+      "remaining": [
+        "Any geographic coverage beyond Leicester; no wider coverage claim published."
+      ]
+    },
+    {
+      "id": 601,
+      "status": "partially-confirmed",
+      "confirmed": [
+        "Paul, Nico and Chelsea approved as displayed team names."
+      ],
+      "remaining": [
+        "Public roles and approved biographies."
+      ]
+    },
+    {
+      "id": 602,
+      "status": "held",
+      "remaining": [
+        "Evidence and approval for optional numerical experience claims; these claims remain omitted."
+      ]
+    },
+    {
+      "id": 603,
+      "status": "held",
+      "remaining": [
+        "Whether Blueprint is an approved named public offer; optional module remains omitted."
+      ]
+    },
+    {
+      "id": 604,
+      "status": "partially-confirmed",
+      "confirmed": [
+        "Existing Moonshine screenshots, including cookie notices, approved for the article."
+      ],
+      "remaining": [
+        "Any collaborator credits to publish."
+      ]
+    },
+    {
+      "id": 605,
+      "status": "pending",
+      "remaining": [
+        "Next new editorial project story with confirmed remit and publishable evidence."
+      ]
+    }
+  ],
+  "footerLinks": {
+    "status": "pending",
+    "remaining": [
+      "Approved LinkedIn and Instagram account URLs."
+    ]
+  }
+}

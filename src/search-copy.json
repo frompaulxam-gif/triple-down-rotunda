@@ -1,0 +1,189 @@
+{
+  "address": "84 High Street, 3rd Floor, Leicester, LE1 5YP",
+  "price": "Venue audit from £2,500, taken off your first month if we work together.",
+  "referrals": [
+    "Google search",
+    "ChatGPT, Claude or another AI",
+    "Instagram or TikTok",
+    "Recommended by someone",
+    "Saw our work at a venue",
+    "Other"
+  ],
+  "faq": [
+    [
+      "How much does a bar or restaurant marketing agency cost in Leicester?",
+      "Our venue audit starts at £2,500. Launch campaigns and ongoing support are priced around the work each venue needs. We agree the scope and fee before starting."
+    ],
+    [
+      "Who does nightlife and events marketing in Leicester?",
+      "Triple Down Group works with clubs, promoters, bars and event venues in Leicester. Nico Singh’s experience includes Beastwang, Forbidden Forest and the programme at Merchants Yard."
+    ],
+    [
+      "Do you work with multi-site groups across the East Midlands?",
+      "Yes. We work with independent venues and groups of two to five sites across the East Midlands. We look at bookings, content and trading patterns for each site."
+    ],
+    [
+      "Are you there on the night, or just planning?",
+      "We’re there on event days. We work alongside venue staff on programming, licensing and safety, then feed what happened in the room into the next event."
+    ],
+    [
+      "What does the venue audit include and what does it cost?",
+      "We review your brand, programme, marketing and operations, then give you a plan for what to change first. Venue audit from £2,500, taken off your first month if we work together."
+    ]
+  ],
+  "audiences": {
+    "nightlife-events-marketing-leicester/": {
+      "heading": "Nightlife & events marketing agency, Leicester",
+      "intro": "For late-night bars, clubs, promoters and event venues that want more people through the door and a night that runs well once they arrive.",
+      "sections": [
+        [
+          "From announcement to sold-out night",
+          "We plan the line-up, ticket releases, campaign creative and paid social around the room you need to fill. Our work includes selling out 500-capacity nights through the campaign alone."
+        ],
+        [
+          "On the ground",
+          "At Merchants Yard we programme courtyard sessions, book performers and work with the venue team on event days. For club shows we plan staffing, licensing and safety with the people running the room."
+        ],
+        [
+          "The shows behind the work",
+          "Nico built Beastwang across more than 180 events, selling out the 3,000-capacity O2 Academy Leicester and setting its bar spend record. At Forbidden Forest he programmed a 5,000-capacity stage across four sold-out editions."
+        ]
+      ],
+      "cases": [
+        "beastwang",
+        "forbidden-forest",
+        "merchants-yard"
+      ],
+      "services": [
+        0,
+        1
+      ],
+      "quote": "vijay"
+    },
+    "hospitality-marketing-leicester/": {
+      "heading": "Bar & restaurant marketing agency, Leicester",
+      "intro": "For independent bars, restaurants and groups of two to five sites in Leicester and across the East Midlands.",
+      "sections": [
+        [
+          "Give guests a reason to book",
+          "We review the booking journey, the events calendar and the places guests find you. At Moonshine that means making tables, brunch and private hire easy to discover and book."
+        ],
+        [
+          "Bring quieter nights into the week",
+          "We build social content and programming around real reasons to visit. At Merchants Yard that includes courtyard sessions, screenings and the winter programme."
+        ],
+        [
+          "Open with an audience",
+          "For Audrey, Nico developed the concept, built the brand and recruited the team. Weekend tables were already booked three months ahead of opening."
+        ]
+      ],
+      "cases": [
+        "moonshine",
+        "merchants-yard",
+        "audrey"
+      ],
+      "services": [
+        1,
+        3
+      ],
+      "quote": "nik"
+    }
+  },
+  "meta": {
+    "": [
+      "Hospitality, Nightlife & Events Agency, Leicester | Triple Down",
+      "Leicester agency for bars, venues and nightlife, founded by Nico Singh. 500+ events, a 3,000-capacity sell-out. Brand, programming, marketing, operations."
+    ],
+    "nightlife-events-marketing-leicester/": [
+      "Nightlife & Events Marketing Agency, Leicester | Triple Down",
+      "Event campaigns, ticket sales and programming for Leicester clubs, late-night bars and promoters, from the team behind 180+ Beastwang events."
+    ],
+    "hospitality-marketing-leicester/": [
+      "Bar & Restaurant Marketing Agency, Leicester | Triple Down",
+      "Bookings, social, content and quiet-night trade for Leicester bars, restaurants and multi-site groups. Clients include Merchants Yard and Moonshine."
+    ],
+    "work/": [
+      "Hospitality & Nightlife Case Studies, Leicester | Triple Down",
+      "Venue launches, programming and marketing results from Merchants Yard, Moonshine, Audrey, Beastwang and Forbidden Forest."
+    ],
+    "work/merchants-yard/": [
+      "Merchants Yard Leicester: Venue Launch Case Study | Triple Down",
+      "How Triple Down helped launch a Leicester courtyard venue, from concept and summer programming to brand, guest experience and live operations."
+    ],
+    "work/moonshine/": [
+      "Moonshine Leicester: Bookings & Content Case Study | Triple Down",
+      "Booking journeys, social content and guest experience for Moonshine, a Leicester speakeasy with cocktails, live music and late nights."
+    ],
+    "work/audrey/": [
+      "Audrey Leicester: Bar Launch Case Study | Triple Down",
+      "Concept, build, brand and launch of a Leicester cocktail bar booked out three months before opening."
+    ],
+    "places/": [
+      "Events & Place Activation, Leicester & East Midlands | Triple Down",
+      "Events, programming and activation for developers, shopping centres, councils and universities, including licensing and safety on the day."
+    ],
+    "about/": [
+      "Nico Singh, Founder | Triple Down Group, Leicester",
+      "14 years in Leicester's music and night-time economy: Beastwang, Wang Records, Doppler, Audrey, Daal & Bass and Forbidden Forest."
+    ],
+    "how-i-work/": [
+      "How I Work: Venue Audit to Ongoing Partnership | Triple Down",
+      "How projects run, from a fixed-fee venue audit to launches and monthly partnership, with on-site support on event days."
+    ],
+    "contact/": [
+      "Contact Triple Down Group | Leicester Hospitality Agency",
+      "Tell Nico what you're working on. Venue audits, launches and ongoing support for bars, venues and places in Leicester and the East Midlands."
+    ],
+    "work/beastwang/": [
+      "Beastwang: O2 Academy Leicester Sell-Out | Triple Down",
+      "How Nico built a Leicester audience through Beastwang and sold out the 3,000-capacity O2 Academy, setting a record for bar spend."
+    ],
+    "work/forbidden-forest/": [
+      "Forbidden Forest: Festival Stage Programming | Triple Down",
+      "How Nico programmed a 5,000-capacity stage across four sold-out editions of Forbidden Forest."
+    ],
+    "notes/": [
+      "Notes from the Room | Triple Down",
+      "Quarterly notes from Nico Singh on running venues, programming nights and working in Leicester’s hospitality industry."
+    ]
+  },
+  "orbitAlt": {
+    "at-one": [
+      "Stage lights above the crowd at At One",
+      "Balloons above the At One dancefloor"
+    ],
+    "audrey": [
+      "Preparing cocktails at Audrey, Leicester",
+      "Inside Audrey cocktail bar in Leicester"
+    ],
+    "beastwang": [
+      "Stage lighting at a Beastwang event",
+      "The audience at a Beastwang show"
+    ],
+    "daal-bass": [
+      "Aisle by Aisle live performance for Daal & Bass",
+      "Bally-M portrait for Daal & Bass"
+    ],
+    "doppler": [
+      "Microphone at Doppler Studio, Leicester",
+      "Performer at Doppler Studio"
+    ],
+    "merchants-yard": [
+      "Guests in the Merchants Yard courtyard in summer",
+      "Inside the winter tipi at Merchants Yard"
+    ],
+    "moonshine": [
+      "The room at Moonshine Speakeasy, Leicester",
+      "The cocktail bar at Moonshine"
+    ],
+    "sophy": [
+      "Cocktail served at Sophy, Leicester",
+      "Party at Sophy, Leicester"
+    ],
+    "wang-records": [
+      "Record held up for Wang Records",
+      "Chrome artwork for Wang Records"
+    ]
+  }
+}
+

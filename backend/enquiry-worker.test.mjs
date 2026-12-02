@@ -83,7 +83,7 @@ async function freshEnquiry(worker, bindings = env(), changes = {}) {
   const nonceResponse = await worker.fetch(request('/nonce'), bindings);
   assert.equal(nonceResponse.status, 200);
   const { nonce } = await nonceResponse.json();
-  return { name: 'Test visitor', email: 'visitor@example.com', message: 'A genuine enquiry in UTF-8: café and £500.', website: '', nonce, ...changes };
+  return { name: 'Test visitor', formVersion:2, business:'Demo venue',businessType:'Bar or restaurant',stage:'Open and want to grow', email: 'visitor@example.com', message: 'A genuine enquiry in UTF-8: café and £500.', website: '', nonce, ...changes };
 }
 
 test('fragmented multiline SMTP dialogue sends UTF-8 text only to the fixed recipient and succeeds after final 250', async () => {
@@ -99,7 +99,7 @@ test('fragmented multiline SMTP dialogue sends UTF-8 text only to the fixed reci
   assert.equal(mock.connections[0].address.port, 465);
   assert.equal(mock.connections[0].options.secureTransport, 'on');
   assert.ok(mock.writes.includes('MAIL FROM:<tripledown@morecro.com>\r\n'));
-  assert.deepEqual(mock.writes.filter(value => value.startsWith('RCPT TO:')), ['RCPT TO:<systems@tripledown.group>\r\n']);
+  assert.deepEqual(mock.writes.filter(value => value.startsWith('RCPT TO:')), ['RCPT TO:<nico@tripledown.group>\r\n']);
   const mime = mock.writes.find(value => value.startsWith('From:'));
   assert.match(mime, /Reply-To: visitor@example.com\r\n/);
   assert.match(mime, /Subject: \[TEST\] Triple Down website form delivery test\r\n/);

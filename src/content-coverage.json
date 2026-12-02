@@ -3,7 +3,9 @@
     "filename": "Triple_Down_Website_Copy_and_Content_Structure.docx",
     "sha256": "a0b9d7aebd859eaa22cffee5208dc61765d862b4cd8afcb0dc05df37e81b6943"
   },
-  "routes": [
+  "founderRevision": "November founder templates before December edits",
+  "edition": "December 2026 audiences supplement",
+  "founderTemplateRoutes": [
     "dist/v2/index.html",
     "dist/v2/services/index.html",
     "dist/v2/services/programming-experience/index.html",
@@ -11,26 +13,82 @@
     "dist/v2/services/venue-space-development/index.html",
     "dist/v2/services/brand-positioning/index.html",
     "dist/v2/services/community-expansion/index.html",
-    "dist/v2/how-we-work/index.html",
     "dist/v2/about/index.html",
-    "dist/v2/clients/index.html",
-    "dist/v2/projects/index.html",
     "dist/v2/projects/moonshine-website/index.html",
     "dist/v2/contact/index.html",
+    "dist/v2/places/index.html",
+    "dist/v2/work/index.html",
+    "dist/v2/how-i-work/index.html",
+    "dist/v2/notes/index.html",
+    "dist/v2/nightlife-events-marketing-leicester/index.html",
+    "dist/v2/hospitality-marketing-leicester/index.html",
     "dist/v2/contact/thanks/index.html",
     "dist/v2/privacy/index.html",
     "dist/v2/cookies/index.html",
     "dist/v2/404/index.html",
-    "dist/v2/experience/moonshine/index.html",
-    "dist/v2/experience/merchants-yard/index.html",
-    "dist/v2/experience/daal-bass/index.html",
-    "dist/v2/experience/beastwang/index.html",
-    "dist/v2/experience/doppler/index.html",
+    "dist/v2/work/merchants-yard/index.html",
+    "dist/v2/work/moonshine/index.html",
+    "dist/v2/work/audrey/index.html",
+    "dist/v2/work/doppler/index.html",
+    "dist/v2/work/daal-bass/index.html",
+    "dist/v2/work/beastwang/index.html",
+    "dist/v2/work/wang-records/index.html",
+    "dist/v2/work/at-one/index.html",
+    "dist/v2/work/sophy/index.html",
+    "dist/v2/work/forbidden-forest/index.html"
+  ],
+  "routes": [
+    "dist/v2/404/index.html",
+    "dist/v2/90-second-check/index.html",
+    "dist/v2/about/index.html",
+    "dist/v2/brands/index.html",
+    "dist/v2/clients/index.html",
+    "dist/v2/contact/index.html",
+    "dist/v2/contact/thanks/index.html",
+    "dist/v2/cookies/index.html",
     "dist/v2/experience/at-one/index.html",
-    "dist/v2/experience/wang-records/index.html",
     "dist/v2/experience/audrey/index.html",
+    "dist/v2/experience/beastwang/index.html",
+    "dist/v2/experience/daal-bass/index.html",
+    "dist/v2/experience/digin/index.html",
+    "dist/v2/experience/doppler/index.html",
+    "dist/v2/experience/forbidden-forest/index.html",
+    "dist/v2/experience/merchants-yard/index.html",
+    "dist/v2/experience/moonshine/index.html",
     "dist/v2/experience/sophy/index.html",
-    "dist/v2/experience/digin/index.html"
+    "dist/v2/experience/wang-records/index.html",
+    "dist/v2/hospitality-marketing-leicester/index.html",
+    "dist/v2/how-i-work/index.html",
+    "dist/v2/how-we-work/index.html",
+    "dist/v2/index.html",
+    "dist/v2/nightlife-events-marketing-leicester/index.html",
+    "dist/v2/notes/index.html",
+    "dist/v2/places/index.html",
+    "dist/v2/privacy/index.html",
+    "dist/v2/projects/index.html",
+    "dist/v2/projects/moonshine-website/index.html",
+    "dist/v2/services/brand-positioning/index.html",
+    "dist/v2/services/community-expansion/index.html",
+    "dist/v2/services/growth-revenue-strategy/index.html",
+    "dist/v2/services/index.html",
+    "dist/v2/services/programming-experience/index.html",
+    "dist/v2/services/venue-space-development/index.html",
+    "dist/v2/thanks/brands-places/index.html",
+    "dist/v2/thanks/other/index.html",
+    "dist/v2/thanks/venues/index.html",
+    "dist/v2/venues/index.html",
+    "dist/v2/work/at-one/index.html",
+    "dist/v2/work/audrey/index.html",
+    "dist/v2/work/beastwang/index.html",
+    "dist/v2/work/daal-and-bass/index.html",
+    "dist/v2/work/daal-bass/index.html",
+    "dist/v2/work/doppler/index.html",
+    "dist/v2/work/forbidden-forest/index.html",
+    "dist/v2/work/index.html",
+    "dist/v2/work/merchants-yard/index.html",
+    "dist/v2/work/moonshine/index.html",
+    "dist/v2/work/sophy/index.html",
+    "dist/v2/work/wang-records/index.html"
   ],
   "visibleBlocks": [
     {
@@ -206,30 +264,6 @@
           "kind": "visible"
         },
         {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
           "route": "about/",
           "kind": "visible"
         },
@@ -251,54 +285,6 @@
         },
         {
           "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
           "kind": "visible"
         },
         {
@@ -347,6 +333,150 @@
         },
         {
           "route": "contact/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "places/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "how-i-work/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "notes/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "nightlife-events-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
+          "kind": "visible"
+        },
+        {
+          "route": "hospitality-marketing-leicester/",
           "kind": "visible"
         },
         {
@@ -446,403 +576,243 @@
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/moonshine/",
+          "route": "work/merchants-yard/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/merchants-yard/",
+          "route": "work/moonshine/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/daal-bass/",
+          "route": "work/audrey/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/beastwang/",
+          "route": "work/doppler/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/doppler/",
+          "route": "work/daal-bass/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/at-one/",
+          "route": "work/beastwang/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/wang-records/",
+          "route": "work/wang-records/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/audrey/",
+          "route": "work/at-one/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/sophy/",
+          "route": "work/sophy/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         },
         {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 14,
-      "text": "Eyebrow: A culture-led hospitality and events agency",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 15,
-      "text": "H1: Hospitality isn't one department. Neither are we.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 16,
-      "text": "We help venues, hospitality brands, festivals and cultural projects grow by connecting programming, operations, marketing and commercial strategy.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 17,
-      "text": "From the first idea to the systems behind it, we bring the thinking and practical experience to make things happen.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 18,
-      "text": "Primary button: Talk to us",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 19,
-      "text": "Secondary link: Explore our projects",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 20,
-      "text": "Supporting brand line: Structure. Strategy. Systems. For serious growth.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 22,
-      "text": "H2: Who we work with.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 23,
-      "text": "Venues, hospitality businesses and cultural projects with something worth building.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 24,
-      "text": "Link: View our clients",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 26,
-      "text": "H2: Behind the projects.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 27,
-      "text": "A closer look at the briefs, ideas and decisions behind the work we deliver.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 28,
-      "text": "Featured title: Moonshine: a website that feels like the venue",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 29,
-      "text": "Featured excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 30,
-      "text": "Article link: Read the project",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 31,
-      "text": "Section link: Explore our projects",
-      "uses": [
-        {
-          "route": "",
+          "route": "work/forbidden-forest/",
           "kind": "visible"
         }
       ]
@@ -851,16 +821,6 @@
       "block": 33,
       "text": "H2: The whole business in view.",
       "renderedText": "What we do",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 34,
-      "text": "A programme affects the audience. The audience shapes the offer. The operation determines how well it all works. We connect those decisions across five areas.",
       "uses": [
         {
           "route": "",
@@ -971,146 +931,6 @@
     {
       "block": 45,
       "text": "Link: Explore our services",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 47,
-      "text": "H2: We understand what it takes to run the room.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 48,
-      "text": "Our experience comes from working in hospitality, music and events. We've booked artists, delivered programmes and dealt with the detail that sits behind the doors opening.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 49,
-      "text": "That experience shapes our advice. We consider the audience, the budget, the team and how an idea will work in practice. Then we take responsibility for the work we've agreed to deliver.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 50,
-      "text": "Link: Meet Triple Down",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 52,
-      "text": "H2: For people building places and experiences that matter.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 53,
-      "text": "We work with hospitality businesses, venue teams, festivals, brands and cultural projects. You might be shaping a new concept, improving an established operation or deciding how to grow.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 54,
-      "text": "Our approach also supports venue groups, cultural organisations and place partners bringing several teams and priorities together. We establish the objective, the people involved and the responsibilities needed to move the work forward.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 55,
-      "text": "Whatever the starting point, we look at the business behind the brief and the people it needs to work for.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 57,
-      "text": "H2: A clear plan. People who follow it through.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 58,
-      "text": "We establish what needs to change, explain our recommendations and agree the work required. From there, we bring together the right people, manage delivery and review progress with you.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 59,
-      "text": "Link: How we work",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 60,
-      "text": "H2: What are you working towards?",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 61,
-      "text": "Tell us about the business, the idea or the challenge. We'll help work out the right next step.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 62,
-      "text": "Button: Talk to us",
       "uses": [
         {
           "route": "",
@@ -3009,41 +2829,11 @@
       ]
     },
     {
-      "block": 299,
-      "text": "H1: Clear thinking. Work that gets done.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 300,
-      "text": "We take time to understand the business behind the brief, establish what needs to happen and bring the right people together to deliver it.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 301,
-      "text": "You should know what we're recommending, why it matters and who is responsible at every stage.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
       "block": 303,
       "text": "H2: Start with the real situation.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3053,7 +2843,7 @@
       "text": "We listen to the people involved, review the information available and look at how the business or project works in practice. We want to understand the ambition, the pressures and what has already been tried.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3063,7 +2853,7 @@
       "text": "H2: Agree the priorities.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3073,7 +2863,7 @@
       "text": "We identify where the work will be most useful and explain our recommendations. Together, we establish the scope, responsibilities, budget and measures of progress.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3083,7 +2873,7 @@
       "text": "H2: Put the plan into practice.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3093,7 +2883,7 @@
       "text": "We organise the agreed work and coordinate the people delivering it. Where a project needs specialist support, we bring that into a clear structure, with Triple Down accountable for our remit.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3103,7 +2893,7 @@
       "text": "H2: Review and move forward.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3113,107 +2903,7 @@
       "text": "We review the work against the objective, share what has been learned and recommend the next steps. The reporting should help you make decisions about the business.",
       "uses": [
         {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 312,
-      "text": "H2: Support that fits the brief.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 313,
-      "text": "H3: Strategy and planning",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 314,
-      "text": "For a clear direction before you commit to delivery. We help define the opportunity, priorities and practical plan.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 315,
-      "text": "H3: A defined project",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 316,
-      "text": "For a specific piece of work with agreed objectives and responsibilities, such as a concept, programme, campaign or venue development brief.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 317,
-      "text": "H3: Ongoing support",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 318,
-      "text": "For work that needs continued attention across planning, delivery and review. We agree the areas we will manage and how we will work with your team.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 320,
-      "text": "H2: You work with Triple Down.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 321,
-      "text": "We stay responsible for the work we agree to manage, including the specialists we bring into that scope. You get a clear point of contact and a team that explains its decisions.",
-      "uses": [
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 322,
-      "text": "When something needs further research or specialist advice, we say so and organise the next step. When a problem arises, we explain what it means and how we propose to resolve it.",
-      "uses": [
-        {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3223,7 +2913,7 @@
       "text": "H2: Before we start",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3233,7 +2923,7 @@
       "text": "H3: Do we need a finished brief?",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3243,7 +2933,7 @@
       "text": "No. Tell us what you're working on and what you want to improve. We can help clarify the brief before agreeing the work.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3253,7 +2943,7 @@
       "text": "H3: Can you work alongside our existing team?",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3263,7 +2953,7 @@
       "text": "Yes. We establish where our involvement adds value and how responsibilities fit together, whether that means working with your venue team, internal marketing team or external partners.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3273,7 +2963,7 @@
       "text": "H3: Can we commission one part of the offer?",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3283,7 +2973,7 @@
       "text": "Yes. A defined piece of work can be the right starting point. We will also explain where other parts of the business affect it, so the recommendations make sense in context.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3293,17 +2983,17 @@
       "text": "H3: How is the work priced?",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
     },
     {
       "block": 332,
-      "text": "We put forward a scope and fee based on what the project requires. The proposal sets out the work, responsibilities and any additional costs to agree before delivery begins.",
+      "text": "Venue audit from £2,500, taken off your first month if we work together. For launches and ongoing partnerships, we agree the scope and fee before work begins.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3313,7 +3003,7 @@
       "text": "H2: Let's establish the right starting point.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3323,7 +3013,7 @@
       "text": "Tell us where you are now and where you want to get to.",
       "uses": [
         {
-          "route": "how-we-work/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -3333,429 +3023,7 @@
       "text": "Button: Talk to us",
       "uses": [
         {
-          "route": "how-we-work/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 344,
-      "text": "H1: Culture-led. Commercially minded. Built to deliver.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 345,
-      "text": "We're Triple Down, a hospitality and events agency based in Leicester.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 346,
-      "text": "We work with the people behind venues, brands, festivals and cultural projects, connecting creative ideas with the structure needed to make them work.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 347,
-      "text": "Our experience comes from being part of the industry. We understand the decisions that shape a programme, the demands of running a room and the work that happens before anyone arrives.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 349,
-      "text": "H2: Growth should strengthen what people care about.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 350,
-      "text": "The character of a venue or event comes from its people, ideas and community. As the business develops, that character needs to be supported by clear decisions and a workable operation.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 351,
-      "text": "We help bring those things together. Our work can span positioning, programming, operations, marketing and partnerships, always with an understanding of the wider business.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 352,
-      "text": "We take culture seriously. We take the budget, the process and the detail seriously too.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 354,
-      "text": "H2: Why Triple Down?",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 355,
-      "text": "To double down is to commit. Triple Down means going one better: taking ownership, working through the detail and seeing the job through.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 356,
-      "text": "That is the standard we bring to the people and projects we work with.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 357,
-      "text": "H2: What that means in practice",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 358,
-      "text": "H3: We work with people.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 359,
-      "text": "We listen to the people closest to the business, respect their knowledge and bring specialists into a shared plan.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 360,
-      "text": "H3: We explain the thinking.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 361,
-      "text": "Our recommendations have a reason behind them. We make that reasoning clear so you can assess the direction and make informed decisions.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 362,
-      "text": "H3: We follow through.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 363,
-      "text": "We take responsibility for the work within our scope, stay close to the detail and address problems as they arise.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 364,
-      "text": "H3: We think beyond the next event.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 365,
-      "text": "The immediate work should contribute to a business or project that can keep developing. That means considering the processes and relationships needed after launch.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 367,
-      "text": "H2: The people behind the work.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 368,
-      "text": "We bring together experience across hospitality, music, events and communication. Our work is shaped by practical involvement in the industry and a shared commitment to doing the job properly.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 375,
-      "text": "H2: Have something worth building?",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 376,
-      "text": "Let's talk about the business, the people and what needs to happen next.",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 377,
-      "text": "Primary button: Talk to us",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 378,
-      "text": "Secondary link: Explore our projects",
-      "uses": [
-        {
-          "route": "about/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 382,
-      "text": "H1: Our clients.",
-      "uses": [
-        {
-          "route": "clients/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 383,
-      "text": "The venues, hospitality businesses and cultural projects we work with.",
-      "uses": [
-        {
-          "route": "clients/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 384,
-      "text": "Client names: Merchants Yard / Moonshine Speakeasy / Daal & Bass / Doppler Studio / Doppler Radio",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 385,
-      "text": "Closing line: See what we've been working on together.",
-      "uses": [
-        {
-          "route": "clients/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 386,
-      "text": "Link: Explore our projects",
-      "uses": [
-        {
-          "route": "clients/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 390,
-      "text": "H1: Projects.",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 391,
-      "text": "Stories from our work across hospitality, events and culture. The brief, the thinking and the details that bring each project together.",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 392,
-      "text": "Category: Websites / Copywriting",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 393,
-      "text": "Client: Moonshine Speakeasy",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 394,
-      "text": "Title: Moonshine: a website that feels like the venue",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 395,
-      "text": "Excerpt: A bespoke website for Moonshine Speakeasy, bringing a complete design overhaul and full copy rewrite together to reflect the venue's character, help guests plan their visit and support its visibility in search.",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 396,
-      "text": "Link: Read the project",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 397,
-      "text": "Closing H2: Have a project in mind?",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 398,
-      "text": "Tell us what you're working towards and where you need support.",
-      "uses": [
-        {
-          "route": "projects/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 399,
-      "text": "Button: Talk to us",
-      "uses": [
-        {
-          "route": "projects/",
+          "route": "how-i-work/",
           "kind": "visible"
         }
       ]
@@ -4001,196 +3269,6 @@
       ]
     },
     {
-      "block": 429,
-      "text": "H1: Tell us what you're working on.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 430,
-      "text": "A new idea, an established business or a challenge you need to work through. Tell us where you are now and what you want to achieve.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 431,
-      "text": "You don't need a finished brief. A useful starting point is what you are building, what needs to change and where you could use support.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 432,
-      "text": "Direct email label: Prefer to email?",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 433,
-      "text": "Email: [APPROVED ENQUIRY EMAIL]",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 434,
-      "text": "Location line: Based in Leicester.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 436,
-      "text": "Project help text: A few lines about the business, the opportunity and what you want to achieve is enough to start.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 437,
-      "text": "Timing help text: An approximate date is fine, or let us know if you're still exploring.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 438,
-      "text": "Budget help text: If you have a working range, share it here. It's fine if this is still being worked out.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 439,
-      "text": "Privacy text: We'll use the details you share to respond to your enquiry. Read our privacy notice for information about how we handle personal data.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 440,
-      "text": "Submit button: Send enquiry",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 441,
-      "text": "Form states",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 442,
-      "text": "Sending button: Sending...",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 443,
-      "text": "Missing name: Please enter your name.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 444,
-      "text": "Missing email: Please enter your email address.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 445,
-      "text": "Invalid email: Please check your email address.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 446,
-      "text": "Missing message: Please tell us a little about the project.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 447,
-      "text": "Error summary: Please check the highlighted fields.",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 448,
-      "text": "Failed submission: Your enquiry hasn't been sent. Please try again, or email us at [APPROVED ENQUIRY EMAIL].",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
       "block": 450,
       "text": "H1: Thanks for getting in touch.",
       "uses": [
@@ -4214,10 +3292,6 @@
       "block": 452,
       "text": "In the meantime, you can explore our projects.",
       "uses": [
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
         {
           "route": "contact/thanks/",
           "kind": "visible"
@@ -4248,808 +3322,6 @@
         },
         {
           "route": "contact/thanks/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 456,
-      "text": "",
-      "uses": [
-        {
-          "route": "contact/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 460,
-      "text": "Closing heading: Let's talk about what comes next.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 461,
-      "text": "Button: Talk to us",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 462,
-      "text": "Agency description: Triple Down is a culture-led hospitality and events agency based in Leicester. We connect programming, brand, operations and marketing with a clear plan for growth.",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 463,
-      "text": "Explore: Clients / Projects / Services / How we work / About / Contact",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 464,
-      "text": "Services: Programming & Experience / Growth & Revenue Strategy / Venue & Space Development / Brand & Positioning / Community & Expansion",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
-          "kind": "visible"
-        }
-      ]
-    },
-    {
-      "block": 467,
-      "text": "Copyright: © [CURRENT YEAR] [APPROVED LEGAL OR TRADING NAME]",
-      "uses": [
-        {
-          "route": "",
-          "kind": "visible"
-        },
-        {
-          "route": "services/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/programming-experience/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/growth-revenue-strategy/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/venue-space-development/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/brand-positioning/",
-          "kind": "visible"
-        },
-        {
-          "route": "services/community-expansion/",
-          "kind": "visible"
-        },
-        {
-          "route": "how-we-work/",
-          "kind": "visible"
-        },
-        {
-          "route": "about/",
-          "kind": "visible"
-        },
-        {
-          "route": "clients/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/",
-          "kind": "visible"
-        },
-        {
-          "route": "projects/moonshine-website/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/",
-          "kind": "visible"
-        },
-        {
-          "route": "contact/thanks/",
-          "kind": "visible"
-        },
-        {
-          "route": "privacy/",
-          "kind": "visible"
-        },
-        {
-          "route": "cookies/",
-          "kind": "visible"
-        },
-        {
-          "route": "404/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/moonshine/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/merchants-yard/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/daal-bass/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/beastwang/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/doppler/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/at-one/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/wang-records/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/audrey/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/sophy/",
-          "kind": "visible"
-        },
-        {
-          "route": "experience/digin/",
           "kind": "visible"
         }
       ]

@@ -3,17 +3,19 @@
   "concept": "Orbit",
   "previewOrigin": "https://frompaulxam-gif.github.io",
   "previewBase": "/triple-down-rotunda-preview/v2/",
-  "enquiryEmail": "systems@tripledown.group",
-  "formEndpoint": "https://tripledown-orbit-enquiries.raspy-waterfall-454f.workers.dev",
-  "formMode": "connected_verified",
+  "enquiryEmail": "nico@tripledown.group",
+  "formEndpoint": "",
+  "formMode": "local_review",
   "team": [
     "Paul",
     "Nico",
     "Chelsea"
   ],
-  "socialLinks": {},
-  "legalEntity": "",
-  "productionDomain": "",
+  "socialLinks": {
+    "instagram": "https://www.instagram.com/tripledown.group/"
+  },
+  "legalEntity": "Nico Events Ltd",
+  "productionDomain": "https://www.tripledown.group",
   "indexable": false,
   "moonshine": {
     "url": "https://moonshineleicester.co.uk",
@@ -24,5 +26,15 @@
     ],
     "credits": [],
     "screenshotDate": "2026-10-23"
-  }
+  },
+  "publicPhone": "+447875283468",
+  "ga4MeasurementId": "G-VMYKN4SXJS",
+  "founderLinkedIn": "https://uk.linkedin.com/in/nico-singh-7b0508b2",
+  "airtableEnquiries": {
+    "baseId": null,
+    "tableId": null
+  },
+  "googleSiteVerification": "JK5VNXLIL6s1nq9mMBVKWIrHi6DDBVYJ7S1KIVkUNUY",
+  "bingSiteVerification": "0E4BF5F9FA214C607B05D3A2A441EAB7",
+  "publicPhoneDisplay": "07875 283468"
 }

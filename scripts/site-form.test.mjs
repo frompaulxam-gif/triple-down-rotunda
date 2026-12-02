@@ -21,12 +21,12 @@ function harness(post,{storageBlocked=false,nonceResponse,values={},manualTimers
   const button=new Element(),errors=new Element(),status=new Element(),form=new Element();
   button.disabled=true;
   form.dataset={endpoint:'https://enquiry.example'};
-  const fields={name:'Paul',email:'paul@example.com',message:'A real project enquiry',...values};
+  const fields={name:'Paul',email:'paul@example.com',message:'A real project enquiry',business:'Demo venue',businessType:'Bar or restaurant',stage:'Open and want to grow',...values};
   const inputs=Object.fromEntries(Object.keys(fields).map(key=>[key,new Element()]));
   form.elements={namedItem:name=>inputs[name]};
   form.querySelector=selector=>selector.includes('submit')?button:status;
   form.querySelectorAll=()=>[];
-  const config=new Element();config.textContent=JSON.stringify({email:'systems@tripledown.group',home:'../',thanks:'thanks/'});
+  const config=new Element();config.textContent=JSON.stringify({email:'nico@tripledown.group',home:'../',thanks:'thanks/'});
   const document={querySelector:selector=>({'#site-config':config,'.enquiry-form':form,'#form-errors':errors}[selector]||null),querySelectorAll:()=>[],createElement:()=>new Element()};
   const requests=[],stored=new Map(),navigations=[],timers=new Map();let timerID=0;
   const context={document,HTMLElement:Element,URL,AbortController,setTimeout:manualTimers?(fn,ms)=>{timers.set(++timerID,{fn,ms});return timerID;}:setTimeout,clearTimeout:manualTimers?id=>timers.delete(id):clearTimeout,Date,location:{href:'https://site.example/contact/',assign:url=>navigations.push(url)},sessionStorage:{setItem:(key,value)=>{if(storageBlocked)throw new Error('blocked');stored.set(key,value);},getItem:key=>stored.get(key)||null},FormData:class{get(key){return fields[key]||'';}getAll(){return [];}},fetch:async(url,options)=>{requests.push({url:String(url),options});if(String(url).endsWith('/nonce'))return nonceResponse||{ok:true,json:async()=>({ok:true,nonce})};return post;}};
@@ -57,7 +57,7 @@ test('a known pre-send validation rejection allows a corrected retry',async()=>{
 });
 test('blocked session storage cannot turn a confirmed send into a retry',async()=>{
   const h=harness({ok:true,json:async()=>({ok:true,id})},{storageBlocked:true});await h.submit();await h.submit();
-  assert.match(h.status.textContent,/received your enquiry/);assert.equal(h.button.textContent,'Enquiry sent');assert.equal(h.button.disabled,true);assert.equal(h.requests.length,2);
+  assert.match(h.status.textContent,/two working days/);assert.equal(h.button.textContent,'Enquiry sent');assert.equal(h.button.disabled,true);assert.equal(h.requests.length,2);
 });
 test('local required-field errors do not contact the delivery service',async()=>{
   const h=harness(null,{values:{name:'',email:'invalid',message:''}});await h.submit();

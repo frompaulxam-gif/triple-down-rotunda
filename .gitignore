@@ -6,3 +6,9 @@ node_modules/
 *.log
 
 .wrangler/
+
+.venv/
+__pycache__/
+
+# Private editorial brief. The public build uses site-copy.txt.
+src/december/audiences.txt

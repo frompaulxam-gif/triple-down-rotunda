@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The 90-second check | Triple Down Group</title>
+<meta name="description" content="Swipe through a few problems, tell us who you are, and Nico will send back where he'd start and a ballpark cost within two working days.">
+<link rel="canonical" href="https://www.tripledown.group/90-second-check">
+<style>
+/* =========================================================
+   MATCH THE SITE HERE. Change these values only.
+   ========================================================= */
+:root {
+  --bg: #ffffff;            /* page background */
+  --surface: #ffffff;       /* cards and panels */
+  --text: #161616;          /* main text */
+  --muted: #6b6b6b;         /* secondary text */
+  --line: #e4e2dd;          /* borders */
+  --accent: #161616;        /* main buttons, progress bar */
+  --accent-text: #ffffff;   /* text on main buttons */
+  --yes: #1f7a4d;           /* "That's us" */
+  --no: #9a3b32;            /* "Not us" */
+  --focus: #2f6fed;         /* keyboard focus ring */
+  --radius: 16px;
+  --font-body: "Pack Archivo", Arial, sans-serif;
+  --font-heading: "Pack Bespoke", Georgia, serif;
+}
+/* ========================================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-body); font-size: 17px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 560px; margin: 0 auto; padding: 20px 20px 48px; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.top { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-bottom: 8px; }
+.back {
+  background: none; border: 0; padding: 10px 0; font: inherit; font-size: 15px; color: var(--muted);
+  cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+}
+.back:hover { color: var(--text); }
+.step-label { font-size: 13px; color: var(--muted); letter-spacing: .02em; }
+h1, h2 { font-family: var(--font-heading); font-weight: 650; letter-spacing: -0.02em; line-height: 1.15; margin: 8px 0 10px; }
+h1 { font-size: 32px; }
+h2 { font-size: 26px; }
+p.lead { color: var(--muted); margin: 0 0 24px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.screen[hidden] { display: none !important; }
+.screen { display: flex; flex-direction: column; flex: 1; }
+
+/* Step 1 */
+.group { margin: 0 0 20px; border: 0; padding: 0; }
+.group legend { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 8px; padding: 0; }
+.opt {
+  display: block; width: 100%; text-align: left; font: inherit; color: var(--text);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 14px 16px; margin: 0 0 8px; cursor: pointer; transition: border-color .15s, transform .1s;
+}
+.opt:hover { border-color: var(--text); }
+.opt:active { transform: scale(.99); }
+
+/* Progress */
+.progress { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 4px 0 20px; }
+.progress span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+
+/* Cards */
+.stack { position: relative; height: 300px; margin: 8px 0 20px; touch-action: pan-y; }
+.card {
+  position: absolute; inset: 0; background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,.06);
+  display: flex; align-items: center; justify-content: center; padding: 28px;
+  text-align: center; font-size: 25px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25;
+  user-select: none; -webkit-user-select: none; cursor: grab;
+  transition: transform .25s ease, opacity .25s ease;
+}
+.card.behind { transform: scale(.95) translateY(12px); opacity: .6; cursor: default; }
+.card.dragging { transition: none; cursor: grabbing; }
+.card .stamp {
+  position: absolute; top: 18px; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 8px; border: 2px solid; opacity: 0;
+}
+.card .stamp.yes { left: 18px; color: var(--yes); border-color: var(--yes); }
+.card .stamp.no { right: 18px; color: var(--no); border-color: var(--no); }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.btn {
+  font: inherit; font-weight: 600; border-radius: 12px; padding: 15px 16px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text); text-align: center; text-decoration: none; display: inline-block;
+}
+.btn.no { color: var(--no); border-color: currentColor; }
+.btn.yes { color: var(--yes); border-color: currentColor; }
+.btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); width: 100%; }
+.btn[disabled] { opacity: .6; cursor: progress; }
+.hint { text-align: center; font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+/* Forms */
+label.f { display: block; font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+label.f .opt-tag { font-weight: 400; color: var(--muted); }
+input[type=text], input[type=email], select, textarea {
+  width: 100%; font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; margin: 0 0 16px;
+}
+textarea { min-height: 140px; resize: vertical; }
+input:focus, select:focus, textarea:focus { border-color: var(--text); outline: none; box-shadow: 0 0 0 3px rgba(47,111,237,.25); }
+.err { color: var(--no); font-size: 14px; margin: -10px 0 14px; }
+.hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.privacy { font-size: 13px; color: var(--muted); margin: 4px 0 18px; }
+.privacy a, .lead a, .alert a { color: inherit; }
+.alert {
+  background: #fff4f2; border: 1px solid #f0c9c3; color: #7a2a22; border-radius: 12px;
+  padding: 12px 14px; font-size: 15px; margin: 0 0 16px;
+}
+.thanks-actions { display: grid; gap: 10px; margin-top: 8px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (min-width: 640px) {
+  .wrap { padding-top: 48px; }
+  h1 { font-size: 40px; }
+  .stack { height: 320px; }
+  .card { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .progress span { transition: none; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- STEP 1: business type -->
+  <section class="screen" id="s-type" aria-labelledby="h-type">
+    <div class="top">
+      <a class="back" href="/">&larr; Back to site</a>
+      <span class="step-label">Step 1 of 3</span>
+    </div>
+    <h1 id="h-type">The 90-second check</h1>
+    <p class="lead">Tell us what kind of business it is, then swipe through a few problems. Nico will send back where he'd start and a ballpark cost.</p>
+    <h2 style="font-size:20px;margin-top:0">What kind of business is it?</h2>
+    <div id="type-groups"></div>
+  </section>
+
+  <!-- STEP 2a: cards -->
+  <section class="screen" id="s-cards" hidden aria-labelledby="h-cards">
+    <div class="top">
+      <button class="back" type="button" id="cards-back">&larr; Back</button>
+      <span class="step-label">Step 2 of 3</span>
+    </div>
+    <h2 id="h-cards">Does this sound like you?</h2>
+    <div class="progress" role="progressbar" aria-label="Cards answered" aria-valuemin="0" id="progress"><span></span></div>
+    <p class="step-label" id="card-count" style="margin:-10px 0 0"></p>
+    <div class="stack" id="stack"></div>
+    <div class="choices">
+      <button class="btn no" type="button" id="btn-no">Not us</button>
+      <button class="btn yes" type="button" id="btn-yes">That's us</button>
+    </div>
+    <p class="hint">Swipe right for "That's us", left for "Not us". Arrow keys work too.</p>
+    <p class="sr" aria-live="polite" id="live"></p>
+  </section>
+
+  <!-- STEP 2b: free text for "Something else" -->
+  <section class="screen" id="s-other" hidden aria-labelledby="h-other">
+    <div class="top">
+      <button class="back" type="button" id="other-back">&larr; Back</button>
+      <span class="step-label">Step 2 of 3</span>
+    </div>
+    <h2 id="h-other">Tell us a bit more</h2>
+    <form id="other-form" novalidate>
+      <label class="f" for="other-text">In a sentence or two, what's going on and what do you need?</label>
+      <textarea id="other-text" maxlength="1500" required></textarea>
+      <p class="err" id="other-err" hidden>Add a line or two so Nico knows where to start.</p>
+      <button class="btn primary" type="submit">Next</button>
+    </form>
+  </section>
+
+  <!-- STEP 3: details -->
+  <section class="screen" id="s-details" hidden aria-labelledby="h-details">
+    <div class="top">
+      <button class="back" type="button" id="details-back">&larr; Back</button>
+      <span class="step-label">Step 3 of 3</span>
+    </div>
+    <h2 id="h-details">Where should Nico send it?</h2>
+    <p class="lead">He'll reply within two working days.</p>
+    <div class="alert" id="send-error" role="alert" hidden>That didn't go through. Your answers are still here, so please try again. If it keeps happening, email <a href="mailto:nico@tripledown.group">nico@tripledown.group</a>.</div>
+    <form id="details-form" novalidate>
+      <label class="f" for="f-name">Your name</label>
+      <input type="text" id="f-name" name="name" autocomplete="name" maxlength="120">
+
+      <label class="f" for="f-email">Email</label>
+      <input type="email" id="f-email" name="email" autocomplete="email" required maxlength="200">
+      <p class="err" id="email-err" hidden>Add an email address so Nico can reply.</p>
+
+      <label class="f" for="f-biz">Business name <span class="opt-tag">(optional)</span></label>
+      <input type="text" id="f-biz" name="business_name" autocomplete="organization" maxlength="200">
+
+      <label class="f" for="f-web">Website or Instagram <span class="opt-tag">(optional)</span></label>
+      <input type="text" id="f-web" name="website" maxlength="300" placeholder="e.g. yourvenue.co.uk or @yourvenue">
+
+      <label class="f" for="f-heard">How did you hear about us? <span class="opt-tag">(optional)</span></label>
+      <select id="f-heard" name="heard">
+        <option value="">Choose one</option>
+        <option>Google search</option>
+        <option>ChatGPT, Claude or another AI</option>
+        <option>Instagram or TikTok</option>
+        <option>Recommended by someone</option>
+        <option>Saw our work at a venue</option>
+        <option>Other</option>
+      </select>
+
+      <div class="hp" aria-hidden="true">
+        <label for="f-company-fax">Leave this empty</label>
+        <input type="text" id="f-company-fax" name="company_fax" tabindex="-1" autocomplete="off">
+      </div>
+
+      <p class="privacy">We only use your details to reply to this. See our <a href="/privacy">privacy notice</a> and <a href="/cookies/">cookie notice</a>.</p>
+      <button class="btn primary" type="submit" id="send-btn">Send it to Nico</button>
+    </form>
+  </section>
+
+  <!-- STEP 4: thank you -->
+  <section class="screen" id="s-thanks" hidden aria-labelledby="h-thanks">
+    <div class="top">
+      <a class="back" href="/">&larr; Back to site</a>
+      <span class="step-label">Done</span>
+    </div>
+    <h2 id="h-thanks" tabindex="-1">Thanks, we've got it.</h2>
+    <p class="lead">Nico will send back where he'd start and a ballpark cost within two working days.</p>
+    <div class="thanks-actions">
+      <a class="btn primary" href="https://calendar.app.google/VRyBJY5JzBiygf1QA" target="_blank" rel="noopener">Book a call</a>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  /* The page only knows this webhook address. Do not change it. */
+  var WEBHOOK_URL = window.tdgSite.quiz;
+  var STORE_KEY = "td_90s_check_v1";
+
+  /* Business types. "slug" is what ?type= uses. */
+  var TYPES = [
+    { slug: "bar-restaurant",   label: "Bar or restaurant",                      group: "venues", door: "Venues", deck: "Venue" },
+    { slug: "club-music-venue", label: "Club or music venue",                    group: "venues", door: "Venues", deck: "Venue" },
+    { slug: "hotel-group",      label: "Hotel or hospitality group (2+ sites)",  group: "venues", door: "Venues", deck: "Hospitality and sites" },
+    { slug: "promoter",         label: "Promoter or event series",               group: "venues", door: "Venues", deck: "Events and promoters" },
+    { slug: "consumer-brand",   label: "Consumer brand",                         group: "brands", door: "Brands", deck: "Brands" },
+    { slug: "brand-agency",     label: "Agency working for a brand",             group: "brands", door: "Brands", deck: "Brands" },
+    { slug: "developer",        label: "Developer, landlord or shopping centre", group: "places", door: "Places", deck: "Places" },
+    { slug: "council-bid-uni",  label: "Council, BID or university",             group: "places", door: "Places", deck: "Places" },
+    { slug: "cultural-festival",label: "Cultural organisation or festival",      group: "places", door: "Places", deck: "Places" },
+    { slug: "other",            label: "Something else",                         group: "other",  door: "Other",  deck: "Other" }
+  ];
+  var GROUPS = [
+    { key: "venues", label: "Venues & hospitality" },
+    { key: "brands", label: "Brands" },
+    { key: "places", label: "Places" },
+    { key: "other",  label: "" }
+  ];
+
+  /* Cards. "tag" is hidden from visitors and goes to Airtable. */
+  var DECKS = {
+    "Venue": [
+      ["Weeknights are dead, weekends carry everything.", "Programming"],
+      ["We post, but it doesn't fill the room.", "Social"],
+      ["Nobody's making proper content of our nights.", "Content"],
+      ["We've tried ads and wasted money.", "Paid ads"],
+      ["We've got a mailing list we never use.", "Email/SMS"],
+      ["Event nights feel thrown together on the day.", "On site"],
+      ["Our crowd is getting older, not replaced.", "Programming"],
+      ["We can't tell what's actually making money.", "Audit"],
+      ["Private hire enquiries are slow and patchy.", "Paid ads"],
+      ["I'm doing the marketing myself at 2am.", "Social"]
+    ],
+    "Hospitality and sites": [
+      ["Every site does its own thing online.", "Social"],
+      ["One site flies, the others struggle.", "Audit"],
+      ["Head office can't see what marketing works.", "Audit"],
+      ["Site managers are too busy to post.", "Content"],
+      ["Every site runs a different events calendar.", "Programming"],
+      ["Guest data sits unused across our sites.", "Email/SMS"],
+      ["Ad spend is split and nobody owns it.", "Paid ads"],
+      ["We're opening a new site and need it busy.", "On site"],
+      ["Our brand feels corporate, not a night out.", "Content"]
+    ],
+    "Events and promoters": [
+      ["Tickets only sell in the last 48 hours.", "Paid ads"],
+      ["Early birds don't move anymore.", "Email/SMS"],
+      ["Our socials only wake up before events.", "Social"],
+      ["We've no decent footage of our nights.", "Content"],
+      ["Ad cost per ticket keeps going up.", "Paid ads"],
+      ["Same crowd every time, no new faces.", "Programming"],
+      ["Booking the right artists feels like guesswork.", "Programming"],
+      ["We need a proper venue partner.", "Programming"],
+      ["Show days are chaos behind the scenes.", "On site"]
+    ],
+    "Brands": [
+      ["We can't reach a younger, culture-led crowd.", "Events and programmes"],
+      ["Activations look good but nobody turns up.", "Events and programmes"],
+      ["Our content looks too much like ads.", "Content from the room"],
+      ["We don't know which artists to work with.", "Artists and community partners"],
+      ["Venue partnerships feel purely transactional.", "Artists and community partners"],
+      ["Launch events cost a lot, prove little.", "Events and programmes"],
+      ["Licensing and safety on the day worries us.", "Licensing and safety"],
+      ["We want a presence outside London.", "Events and programmes"],
+      ["Our agency does digital, not live.", "Events and programmes"]
+    ],
+    "Places": [
+      ["The space is empty after 6pm.", "Events and programmes"],
+      ["We need footfall, not one-off stunts.", "Events and programmes"],
+      ["Young people don't see it as theirs.", "Artists and community partners"],
+      ["Local creatives aren't part of the plan.", "Artists and community partners"],
+      ["We've got funding but no programme.", "Events and programmes"],
+      ["Events stall over licensing and safety worries.", "Licensing and safety"],
+      ["We can't show impact to funders.", "Content from the room"],
+      ["Our festival needs new audiences.", "Artists and community partners"],
+      ["Nobody's documenting what happens here.", "Content from the room"]
+    ]
+  };
+
+  /* ---------- state (kept in this tab so nothing is lost) ---------- */
+  var state = { type: null, answers: [], other: "", details: {}, ref: null, sent: false };
+  function save() { try { sessionStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
+  function load() {
+    try { var s = JSON.parse(sessionStorage.getItem(STORE_KEY) || "null"); if (s && typeof s === "object") state = Object.assign(state, s); } catch (e) {}
+  }
+  function typeBySlug(slug) { for (var i = 0; i < TYPES.length; i++) if (TYPES[i].slug === slug) return TYPES[i]; return null; }
+  function current() { return typeBySlug(state.type); }
+  function deck() { var t = current(); return t && DECKS[t.deck] ? DECKS[t.deck] : []; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var screens = ["s-type", "s-cards", "s-other", "s-details", "s-thanks"];
+  function show(id) {
+    screens.forEach(function (s) { $(s).hidden = (s !== id); });
+    window.scrollTo(0, 0);
+    var h = $(id).querySelector("h1, h2");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+  }
+
+  /* ---------- step 1 ---------- */
+  var filterGroup = null; // set by ?type=venues / brands / places
+  function renderTypes() {
+    var wrap = $("type-groups"); wrap.innerHTML = "";
+    GROUPS.forEach(function (g) {
+      if (filterGroup && g.key !== filterGroup) return;
+      var fs = document.createElement("fieldset"); fs.className = "group";
+      if (g.label) { var lg = document.createElement("legend"); lg.textContent = g.label; fs.appendChild(lg); }
+      TYPES.filter(function (t) { return t.group === g.key; }).forEach(function (t) {
+        var b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = t.label;
+        b.addEventListener("click", function () { chooseType(t.slug); });
+        fs.appendChild(b);
+      });
+      wrap.appendChild(fs);
+    });
+    if (filterGroup) {
+      var all = document.createElement("button"); all.type = "button"; all.className = "back"; all.textContent = "Show all business types";
+      all.addEventListener("click", function () { filterGroup = null; renderTypes(); });
+      wrap.appendChild(all);
+    }
+  }
+  function chooseType(slug) {
+    if (state.type !== slug) { state.answers = []; state.other = ""; }
+    state.type = slug; save();
+    if (slug === "other") { $("other-text").value = state.other || ""; show("s-other"); }
+    else if (state.answers.length >= deck().length) { goDetails(); }
+    else { renderCard(); show("s-cards"); }
+  }
+
+  /* ---------- step 2: cards ---------- */
+  var stack = $("stack");
+  function renderCard() {
+    var d = deck(), i = state.answers.length;
+    if (i >= d.length) { goDetails(); return; }
+    stack.innerHTML = "";
+    if (i + 1 < d.length) stack.appendChild(makeCard(d[i + 1][0], true));
+    var c = makeCard(d[i][0], false); stack.appendChild(c); attachDrag(c);
+    var bar = $("progress"); bar.setAttribute("aria-valuemax", d.length); bar.setAttribute("aria-valuenow", i);
+    bar.firstElementChild.style.width = (i / d.length * 100) + "%";
+    $("card-count").textContent = "Card " + (i + 1) + " of " + d.length;
+  }
+  function makeCard(text, behind) {
+    var c = document.createElement("div"); c.className = "card" + (behind ? " behind" : "");
+    if (behind) c.setAttribute("aria-hidden", "true");
+    c.innerHTML = '<span class="stamp yes">That\'s us</span><span class="stamp no">Not us</span>';
+    var t = document.createElement("span"); t.textContent = text; c.appendChild(t);
+    return c;
+  }
+  var busy = false;
+  function answer(yes) {
+    var d = deck(), i = state.answers.length;
+    if (busy || i >= d.length) return;
+    busy = true;
+    var c = stack.querySelector(".card:not(.behind)");
+    $("live").textContent = (yes ? "That's us: " : "Not us: ") + d[i][0];
+    state.answers.push(!!yes); save();
+    if (c) {
+      c.style.transform = "translateX(" + (yes ? 140 : -140) + "%) rotate(" + (yes ? 18 : -18) + "deg)";
+      c.style.opacity = "0";
+    }
+    setTimeout(function () { busy = false; renderCard(); }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 220);
+  }
+  function attachDrag(c) {
+    var startX = 0, startY = 0, dx = 0, active = false, yesS = c.querySelector(".stamp.yes"), noS = c.querySelector(".stamp.no");
+    c.addEventListener("pointerdown", function (e) {
+      active = true; startX = e.clientX; startY = e.clientY; dx = 0; c.classList.add("dragging");
+      try { c.setPointerCapture(e.pointerId); } catch (err) {}
+    });
+    c.addEventListener("pointermove", function (e) {
+      if (!active) return;
+      dx = e.clientX - startX;
+      if (Math.abs(e.clientY - startY) > Math.abs(dx) * 1.5 && Math.abs(dx) < 10) return;
+      c.style.transform = "translateX(" + dx + "px) rotate(" + (dx / 20) + "deg)";
+      yesS.style.opacity = Math.max(0, Math.min(1, dx / 100));
+      noS.style.opacity = Math.max(0, Math.min(1, -dx / 100));
+    });
+    function end() {
+      if (!active) return; active = false; c.classList.remove("dragging");
+      if (dx > 90) answer(true);
+      else if (dx < -90) answer(false);
+      else { c.style.transform = ""; yesS.style.opacity = 0; noS.style.opacity = 0; }
+    }
+    c.addEventListener("pointerup", end); c.addEventListener("pointercancel", end);
+  }
+  $("btn-yes").addEventListener("click", function () { answer(true); });
+  $("btn-no").addEventListener("click", function () { answer(false); });
+  document.addEventListener("keydown", function (e) {
+    if ($("s-cards").hidden) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    if (e.key === "ArrowRight") { e.preventDefault(); answer(true); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); answer(false); }
+  });
+  $("cards-back").addEventListener("click", function () {
+    if (state.answers.length > 0) { state.answers.pop(); save(); renderCard(); }
+    else { show("s-type"); }
+  });
+
+  /* ---------- step 2b: other ---------- */
+  $("other-back").addEventListener("click", function () { state.other = $("other-text").value; save(); show("s-type"); });
+  $("other-text").addEventListener("input", function () { state.other = this.value; save(); });
+  $("other-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = $("other-text").value.trim();
+    $("other-err").hidden = v.length >= 5;
+    if (v.length < 5) { $("other-text").focus(); return; }
+    state.other = v; save(); goDetails();
+  });
+
+  /* ---------- step 3: details ---------- */
+  var fields = { name: "f-name", email: "f-email", business_name: "f-biz", website: "f-web", heard: "f-heard" };
+  function goDetails() {
+    Object.keys(fields).forEach(function (k) { if (state.details[k] != null) $(fields[k]).value = state.details[k]; });
+    show("s-details");
+  }
+  Object.keys(fields).forEach(function (k) {
+    $(fields[k]).addEventListener("input", function () { state.details[k] = this.value; save(); });
+    $(fields[k]).addEventListener("change", function () { state.details[k] = this.value; save(); });
+  });
+  $("details-back").addEventListener("click", function () {
+    $("send-error").hidden = true;
+    if (state.type === "other") { show("s-other"); return; }
+    if (state.answers.length > 0) state.answers.pop();
+    save(); renderCard(); show("s-cards");
+  });
+
+  function makeRef() {
+    var c = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", s = "";
+    for (var i = 0; i < 6; i++) s += c.charAt(Math.floor(Math.random() * c.length));
+    return "90S-" + s;
+  }
+  function buildPayload() {
+    var t = current(), d = deck(), yes = [], no = [], tags = [];
+    d.forEach(function (card, i) {
+      if (state.answers[i] === true) { yes.push(card[0] + " [" + card[1] + "]"); if (tags.indexOf(card[1]) < 0) tags.push(card[1]); }
+      else if (state.answers[i] === false) no.push(card[0]);
+    });
+    if (!state.ref) { state.ref = makeRef(); save(); }
+    var p = {
+      ref: state.ref,
+      business_type: t.label, door: t.door, deck: t.deck,
+      name: (state.details.name || "").trim(),
+      email: (state.details.email || "").trim(),
+      business_name: (state.details.business_name || "").trim(),
+      website: (state.details.website || "").trim(),
+      heard: state.details.heard || "",
+      cards_yes: yes.join("\n"), cards_no: no.join("\n"), services: tags,
+      other_details: t.slug === "other" ? (state.other || "").trim() : "",
+      page: location.href
+    };
+    var hp = $("f-company-fax").value;
+    if (hp) p.hp = hp; // only sent when a bot fills it in
+    return p;
+  }
+  function trackSuccess(door, deckName) {
+    window.packReviewConversion?.("ninety_second_check_submit", door, deckName);
+  }
+  var sending = false;
+  $("details-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (sending || state.sent) return;
+    Object.keys(fields).forEach(function (k) { state.details[k] = $(fields[k]).value; });
+    save();
+    var email = (state.details.email || "").trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    $("email-err").hidden = ok;
+    if (!ok) { $("f-email").focus(); return; }
+
+    var payload = buildPayload();
+    var btn = $("send-btn");
+    sending = true; btn.disabled = true; btn.textContent = "Sending..."; $("send-error").hidden = true;
+
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+
+    window.tdgSite.submit(WEBHOOK_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (res) {
+      clearTimeout(timer);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (reply) {
+      if (!reply || reply.ok !== true) throw new Error("Unconfirmed");
+      trackSuccess(payload.door, payload.deck);
+      try { sessionStorage.removeItem(STORE_KEY); } catch (e) {}
+      state.sent = true;
+      show("s-thanks");
+    }).catch(function () {
+      clearTimeout(timer);
+      $("send-error").hidden = false;
+      $("send-error").scrollIntoView({ block: "center" });
+    }).then(function () {
+      sending = false; btn.disabled = false; btn.textContent = "Send it to Nico";
+    });
+  });
+
+  /* ---------- start ---------- */
+  load();
+  if (state.sent) { state = { type: null, answers: [], other: "", details: {}, ref: null, sent: false }; }
+  var q = (new URLSearchParams(location.search).get("type") || "").toLowerCase().trim();
+  var doorParam = { venues: "venues", venue: "venues", hospitality: "venues", brands: "brands", brand: "brands", places: "places", place: "places" }[q];
+  renderTypes();
+  if (q && typeBySlug(q)) {
+    chooseType(q);
+  } else if (doorParam) {
+    filterGroup = doorParam; renderTypes(); show("s-type");
+  } else if (state.type && typeBySlug(state.type)) {
+    // pick up where they left off in this tab
+    if (state.type === "other") { $("other-text").value = state.other || ""; show("s-other"); }
+    else if (state.answers.length >= deck().length) { goDetails(); }
+    else if (state.answers.length >= deck().length) { goDetails(); }
+    else { renderCard(); show("s-cards"); }
+  }
+})();
+</script>
+<footer class="pack-quiz-foot"><a href="/privacy/">Privacy</a> · <a href="/cookies/">Cookies</a> · <a href="/cookies/#cookie-settings" data-cookie-settings>Cookie settings</a></footer></body>
+</html>

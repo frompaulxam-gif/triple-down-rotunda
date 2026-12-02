@@ -1,12 +1,13 @@
 import { connect } from 'cloudflare:sockets';
 
 const ALLOWED_ORIGINS = new Set([
+  'https://www.tripledown.group',
   'https://frompaulxam-gif.github.io',
   'http://127.0.0.1:4173',
   'http://localhost:4173',
 ]);
 const SENDER = 'tripledown@morecro.com';
-const RECIPIENT = 'systems@tripledown.group';
+const RECIPIENT = 'nico@tripledown.group';
 const MAX_BODY_BYTES = 16 * 1024;
 const NONCE_TTL_MS = 10 * 60 * 1000;
 const usedNonces = new Map(); // Best-effort replay protection in this isolate only.
@@ -79,7 +80,7 @@ export function validateEnquiry(input) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) {
     throw new FormError(400, 'invalid_fields', 'Check the enquiry details.');
   }
-  const allowed = new Set(['name', 'email', 'message', 'business', 'profile', 'services', 'timing', 'budget', 'website', 'nonce', 'test']);
+  const allowed = new Set(['name', 'email', 'message', 'formVersion', 'phone', 'businessType', 'stage', 'business', 'profile', 'services', 'timing', 'budget', 'referral', 'website', 'nonce', 'test']);
   if (Object.keys(input).some(key => !allowed.has(key))) {
     throw new FormError(400, 'invalid_fields', 'The enquiry contains an unsupported field.');
   }
@@ -101,10 +102,18 @@ export function validateEnquiry(input) {
   out.name = text('name', 100, true);
   out.email = text('email', 254, true);
   out.message = text('message', 8000, true, true);
-  out.business = text('business', 160);
+  const founderForm = input.formVersion === 2;
+  if (input.formVersion !== undefined && !founderForm) fields.formVersion = 'Unsupported form version.';
+  out.business = text('business', 160, founderForm);
+  out.phone = text('phone', 50);
+  out.businessType = text('businessType', 100, founderForm);
+  out.stage = text('stage', 100, founderForm);
   out.profile = text('profile', 160);
   out.timing = text('timing', 120);
   out.budget = text('budget', 120);
+  out.referral = text('referral', 100);
+  const referralChoices = ['Google search','ChatGPT, Claude or another AI','Instagram or TikTok','Recommended by someone','Saw our work at a venue','Other'];
+  if (out.referral && !referralChoices.includes(out.referral)) fields.referral = 'Choose a listed referral source.';
   out.nonce = text('nonce', 256, true);
   const email = out.email;
   const local = email.slice(0, email.indexOf('@'));
@@ -164,7 +173,7 @@ async function consumeNonce(nonce, origin, secret) {
 
 async function applyLimits(request, env, operation) {
   if (!env.ENQUIRY_LIMITER?.limit || !env.GLOBAL_LIMITER?.limit) {
-    throw new FormError(503, 'not_configured', 'The enquiry service is not ready. Please email systems@tripledown.group.');
+    throw new FormError(503, 'not_configured', 'The enquiry service is not ready. Please email nico@tripledown.group.');
   }
   const address = request.headers.get('cf-connecting-ip') || 'local-development';
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', encoder.encode(address)));
@@ -181,8 +190,9 @@ export function createMessage(enquiry, id) {
     enquiry.test ? 'LABELLED TEST: Triple Down website form delivery.' : 'New enquiry from the Triple Down website.',
     '', `Reference: ${id}`, `Name: ${enquiry.name}`, `Email: ${enquiry.email}`,
     `Business: ${enquiry.business || 'Not supplied'}`, `Business profile: ${enquiry.profile || 'Not supplied'}`,
+    `Phone: ${enquiry.phone || 'Not supplied'}`, `Business type: ${enquiry.businessType}`, `Business stage: ${enquiry.stage}`,
     `Services: ${enquiry.services.join(', ') || 'Not supplied'}`, `Timing: ${enquiry.timing || 'Not supplied'}`,
-    `Budget: ${enquiry.budget || 'Not supplied'}`, '', 'Message:', enquiry.message,
+    `Budget: ${enquiry.budget || 'Not supplied'}`, `How did you hear about us? ${enquiry.referral || 'Not supplied'}`, '', 'Message:', enquiry.message,
     '', 'The submitted email is set as Reply-To. No marketing subscription was created.',
   ].join('\r\n').replace(/\r?\n/g, '\r\n');
   const encoded = base64(encoder.encode(body)).match(/.{1,76}/g)?.join('\r\n') || '';
@@ -289,7 +299,7 @@ export default {
       const expected = url.pathname === '/nonce' ? 'GET' : 'POST';
       if (request.method !== expected) return response(origin, 405, { ok: false, error: 'method_not_allowed', message: 'This request method is not allowed.' }, { Allow: `${expected}, OPTIONS` });
       if (!env.SMTP_USERNAME || !env.SMTP_PASSWORD || /[\r\n\0]/.test(env.SMTP_USERNAME + env.SMTP_PASSWORD)) {
-        throw new FormError(503, 'not_configured', 'The enquiry service is not ready. Please email systems@tripledown.group.');
+        throw new FormError(503, 'not_configured', 'The enquiry service is not ready. Please email nico@tripledown.group.');
       }
       await applyLimits(request, env, url.pathname);
       if (url.pathname === '/nonce') return response(origin, 200, { ok: true, ...await issueNonce(origin, env.SMTP_PASSWORD) });
@@ -298,10 +308,10 @@ export default {
       const attemptId = enquiry.nonce.split('.')[1];
       let id;
       try { id = await sendEnquiry(enquiry, env, attemptId); }
-      catch { const error = new FormError(502, 'delivery_not_confirmed', 'We could not confirm sending. Please email systems@tripledown.group and mention that you tried the form.');error.id=attemptId;throw error; }
+      catch { const error = new FormError(502, 'delivery_not_confirmed', 'We could not confirm sending. Please email nico@tripledown.group and mention that you tried the form.');error.id=attemptId;throw error; }
       return response(origin, 200, { ok: true, id });
     } catch (error) {
-      if (!(error instanceof FormError)) error = new FormError(503, 'temporarily_unavailable', 'The enquiry service is temporarily unavailable. Please email systems@tripledown.group.');
+      if (!(error instanceof FormError)) error = new FormError(503, 'temporarily_unavailable', 'The enquiry service is temporarily unavailable. Please email nico@tripledown.group.');
       return response(origin, error.status, { ok: false, error: error.code, message: error.message, ...(error.fields ? { fields: error.fields } : {}), ...(error.id ? { id: error.id } : {}) }, error.status === 429 ? { 'Retry-After': '60' } : {});
     }
   },
